@@ -1,0 +1,64 @@
+# Chạy bộ xử lý dữ liệu mỗi ngày lúc 3 giờ 30 sáng giờ Việt Nam.
+# Có thể bấm chạy tay ở thẻ Actions -> "Cập nhật dữ liệu hằng ngày" -> "Run workflow".
+# Nếu có bước lỗi (mất mạng, nguồn hỏng), không ghi gì cả: gói cũ được giữ nguyên.
+name: Cập nhật dữ liệu hằng ngày
+
+on:
+  schedule:
+    - cron: "30 20 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cap-nhat-du-lieu
+  cancel-in-progress: false
+
+jobs:
+  cap-nhat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Lấy mã trong kho
+        uses: actions/checkout@v4
+
+      - name: Cài Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Cài công cụ đọc OpenStreetMap
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q osmium-tool
+          pip install -q -r xu_ly/requirements.txt
+
+      - name: Tải file OpenStreetMap Việt Nam (Geofabrik)
+        run: |
+          mkdir -p tam
+          URL=https://download.geofabrik.de/asia/vietnam-latest.osm.pbf
+          curl -fsSL --retry 5 --retry-delay 60 -o tam/vietnam.osm.pbf "$URL"
+          curl -fsSL --retry 5 --retry-delay 60 -o tam/vietnam.md5 "$URL.md5"
+          echo "$(cut -d' ' -f1 tam/vietnam.md5)  tam/vietnam.osm.pbf" | md5sum -c -
+          ls -lh tam/vietnam.osm.pbf
+
+      - name: Xử lý dữ liệu
+        run: python xu_ly/cap_nhat.py --pbf tam/vietnam.osm.pbf
+
+      - name: Ghi kết quả vào kho
+        run: |
+          git config user.name "muoi-cap-nhat"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add du_lieu bao_cao
+          if git diff --cached --quiet; then
+            echo "Không có gì thay đổi."
+          else
+            git commit -q -m "Cập nhật dữ liệu $(TZ=Asia/Ho_Chi_Minh date +%F)"
+            git push
+          fi
+
+      - name: Tóm tắt
+        if: always()
+        run: |
+          if [ -f bao_cao/do_phu_toc_do.md ]; then cat bao_cao/do_phu_toc_do.md >> "$GITHUB_STEP_SUMMARY"; fi
