@@ -398,12 +398,13 @@ def doc_tuyen(dia_chi):
     m = re.search(r"km\s*(\d+)\s*(?:\+\s*(\d+))?", s)
     if m:
         km = int(m.group(1)) + (int(m.group(2)) / 1000 if m.group(2) else 0)
-    m = re.search(r"\b(?:quoc lo|ql)\s*(?:so\s*)?(\d+[a-z]?)\b", s)
-    if m:
-        return "ql" + m.group(1), "Quốc lộ " + m.group(1).upper(), km
+    ql = re.search(r"\b(?:quoc lo|ql)\s*(?:so\s*)?(\d+[a-z]?)\b", s)
     m = re.search(r"cao toc\s+([a-z0-9 \-]+)", s)
+    if ql and not (m and m.start() < ql.start()):
+        so = re.sub(r"^(\d+)a$", r"\1", ql.group(1))   # QL1A, QL2A, QL6A là QL1, QL2, QL6 trên bản đồ
+        return "ql" + so, "Quốc lộ " + so.upper(), km
     if m:
-        dau = re.split(r"\b(?:huong|km|doan|tai|thuoc)\b", m.group(1))[0]
+        dau = re.split(r"\b(?:huong|km|doan|tai|thuoc|dia ban)\b", m.group(1))[0]
         seg = [x.replace(" ", "") for x in dau.split("-") if x.strip()]
         goc = re.search(r"(?i)cao tốc\s+([^,(]+)", dia_chi)
         ten = "Cao tốc " + (goc.group(1).strip() if goc else dau.strip())
@@ -418,6 +419,23 @@ def doc_tuyen(dia_chi):
         ma = chuan_hoa_ten(ten) if len(ten) >= 4 else ""
         return (ma, "Đường " + ten.title(), km) if ma else (None, None, km)
     return None, None, km
+
+
+# Tên tỉnh, thành đứng một mình không đủ phân biệt cao tốc (nhiều tuyến cùng đi qua một tỉnh).
+CHUNG_CHUNG = {"hanoi", "tphanoi", "ninhbinh", "namdinh", "hanam", "haiphong", "phutho", "tuyenquang",
+               "hoabinh", "langson", "bacgiang", "thainguyen", "laocai", "thanhhoa", "quoclo45", "ql45"}
+
+
+def doan_cao_toc(dia_chi):
+    """Các đoạn trong tên cao tốc: 'Pháp Vân - Cầu Giẽ - Ninh Bình' -> {'phapvan', 'caugie', 'ninhbinh'}."""
+    m = re.search(r"cao toc\s+([a-z0-9 \-]+)", bo_dau(dia_chi))
+    if not m:
+        return set()
+    dau = re.split(r"\b(?:huong|km|doan|tai|thuoc|dia ban)\b", m.group(1))[0]
+    doan = [x.replace(" ", "") for x in dau.split("-") if x.strip()]
+    cap = {a + b for a, b in zip(doan, doan[1:]) if len(a) >= 4 and len(b) >= 4}   # hai đoạn liền nhau
+    le = {x for x in doan if len(x) >= 5} - CHUNG_CHUNG
+    return cap | le
 
 
 def gom_tuyen(dong, doc):
@@ -438,11 +456,13 @@ def gom_tuyen(dong, doc):
         loai = r.get("loai") if r.get("loai") in UU_TIEN_LOAI else "giam_sat"
         t["loai"][loai] = t["loai"].get(loai, 0) + 1
         t["nguon"].add(r["_nguon"])
+        if ma.startswith("ct:"):
+            t.setdefault("doan", set()).update(doan_cao_toc(r.get("dia_chi", "")))
     ket_qua = []
     for t in sorted(tuyen.values(), key=lambda x: -x["so_vi_tri"]):
         if t["ma"].startswith("ct:"):
-            goc = t["ma"][3:]
-            ten_bd = [k for k in doc.cao_toc if goc and goc in k]
+            doan = t.pop("doan", set())
+            ten_bd = [k for k in doc.cao_toc if any(x in k for x in doan)]
             t["ref_osm"] = sorted({x for k in ten_bd for x in doc.cao_toc[k]})
             t["ten_osm"] = sorted(ten_bd)
             t["tren_ban_do"] = bool(ten_bd)
@@ -623,6 +643,7 @@ def main():
                        "App nhắc theo tuyến, không đặt điểm.",
             "tuyen": tuyen,
             "khong_ro_tuyen": khong_ro_tuyen,
+            "cao_toc_tren_ban_do": {k: sorted(v) for k, v in sorted(doc.cao_toc.items())},
         })
         muc_luc.append({"ma": kv["ma"], "ten": kv["ten"], "ten_cu": kv["ten_cu"],
                         "tep": f"du_lieu/{kv['ma']}/camera.json", "sha256": sha,
