@@ -38,10 +38,19 @@ jobs:
         run: |
           mkdir -p tam
           URL=https://download.geofabrik.de/asia/vietnam-latest.osm.pbf
-          curl -fsSL --retry 5 --retry-delay 60 -o tam/vietnam.osm.pbf "$URL"
-          curl -fsSL --retry 5 --retry-delay 60 -o tam/vietnam.md5 "$URL.md5"
-          echo "$(cut -d' ' -f1 tam/vietnam.md5)  tam/vietnam.osm.pbf" | md5sum -c -
-          ls -lh tam/vietnam.osm.pbf
+          # Thử tối đa 6 lần, mỗi lần cách 2 phút (máy chủ đôi khi từ chối kết nối).
+          for lan in 1 2 3 4 5 6; do
+            if curl -fsSL --retry 3 --retry-all-errors --retry-delay 30 -o tam/vietnam.osm.pbf "$URL" \
+              && curl -fsSL --retry 3 --retry-all-errors --retry-delay 30 -o tam/vietnam.md5 "$URL.md5" \
+              && echo "$(cut -d' ' -f1 tam/vietnam.md5)  tam/vietnam.osm.pbf" | md5sum -c -; then
+              ls -lh tam/vietnam.osm.pbf
+              exit 0
+            fi
+            echo "Lần $lan chưa tải được, chờ 2 phút rồi thử lại."
+            sleep 120
+          done
+          echo "Không tải được file OpenStreetMap. Giữ nguyên gói cũ."
+          exit 1
 
       - name: Xử lý dữ liệu
         run: python xu_ly/cap_nhat.py --pbf tam/vietnam.osm.pbf
