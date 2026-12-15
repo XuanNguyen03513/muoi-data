@@ -1,6 +1,6 @@
 {
- "phien_ban": 202612160320,
- "cap_nhat_luc": "2026-12-16T03:20+07:00",
+ "phien_ban": 202612160504,
+ "cap_nhat_luc": "2026-12-16T05:04+07:00",
  "du_lieu_osm_ngay": "2026-12-14T21:21:21Z",
  "khu_vuc": [
   {
@@ -8,7 +8,7 @@
    "ten": "Thành phố Hà Nội",
    "ten_cu": [],
    "tep": "du_lieu/ha-noi/camera.json",
-   "sha256": "f090ab617a745ec6dc670f9b7d8062f5e43f38a193f62ee228dda37bb0901c6f",
+   "sha256": "0452e8513101a7b2fb52abe9163a20bd09eb7932f7975ffd8b856ab3265f5c4f",
    "so_camera": 299
   },
   {
@@ -18,7 +18,7 @@
     "Hà Giang"
    ],
    "tep": "du_lieu/tuyen-quang/camera.json",
-   "sha256": "bb669faa8c1f230ca681d1181aed6a15a5a89ef77def9d147387632a4f275526",
+   "sha256": "a1320a391c7af8a61669183bbce2fece7bb4369bb2253b003bfdc1efe0da631f",
    "so_camera": 0
   },
   {
@@ -29,7 +29,7 @@
     "Hòa Bình"
    ],
    "tep": "du_lieu/phu-tho/camera.json",
-   "sha256": "0762382b1e27f7f6ee45e22f1c2a0c4fd4ebb3edd39803ea4bfa09fcfc94c90a",
+   "sha256": "ebb0accce3bb805b1db505619ef46d51c01340fdad7dbe6d2f81ffaa5933c9dc",
    "so_camera": 3
   },
   {
@@ -40,7 +40,7 @@
     "Nam Định"
    ],
    "tep": "du_lieu/ninh-binh/camera.json",
-   "sha256": "7248d0f3f706e8fb772bba80d0a0a2d441ba05f95b4731f423c12168bd03606c",
+   "sha256": "40c77a26dedb5529362b446f62e564c3434e7cbb7f2e4729e9e66efb04bfb834",
    "so_camera": 0
   }
  ]
