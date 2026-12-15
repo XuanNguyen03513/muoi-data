@@ -13,8 +13,14 @@ cũng phải chia sẻ theo ODbL.
 
 ## Dữ liệu từ nguồn khác
 
-Mỗi camera ghi rõ nguồn trong trường `nguon`. Dữ liệu từ cơ quan nhà nước và từ diễn đàn
-chỉ đưa vào khi được phép dùng lại; nguồn nào không rõ quyền thì không đưa vào kho công khai.
+Mỗi camera ghi rõ nguồn trong trường `nguon`. Từ các nguồn khác, kho chỉ lấy thông tin
+vị trí camera (sự việc thực tế: ở đâu, đội CSGT nào, ghi lỗi gì) và luôn ghi nguồn.
+Không lấy dữ liệu của ứng dụng dẫn đường thương mại (Vietmap, Waze, GoFa...).
+Nếu chủ một nguồn yêu cầu gỡ, kho sẽ gỡ.
+
+## Nguồn phụ
+
+Thư mục `nguon/` có danh sách lấy từ trang tổng hợp (kiemtraphatnguoi.com). Các điểm này được gắn nguồn và mức tin cậy Thấp cho tới khi có nguồn thứ hai hoặc chủ dự án xác nhận.
 
 ## Mã chương trình
 
