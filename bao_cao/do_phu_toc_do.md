@@ -1,6 +1,6 @@
 # Độ phủ giới hạn tốc độ trên OpenStreetMap
 
-Lần chạy: 2026-12-16T02:56+07:00. Dữ liệu OSM tính đến: 2026-12-14T21:21:21Z.
+Lần chạy: 2026-12-16T03:20+07:00. Dữ liệu OSM tính đến: 2026-12-14T21:21:21Z.
 
 "Đường chính" gồm cao tốc, quốc lộ và đường cấp 1 đến cấp 3. Đoạn nào thiếu giới hạn, app dùng mức mặc định theo loại đường và gắn nhãn "ước tính".
 
@@ -8,8 +8,8 @@ Lần chạy: 2026-12-16T02:56+07:00. Dữ liệu OSM tính đến: 2026-12-14T2
 
 - Đường chính có giới hạn tốc độ: **39.8%**
 - Tất cả loại đường: **10.9%**
-- Camera trong gói: **36** (Cao 0, Vừa 1, Thấp 35)
-- Nguồn phụ: 226 dòng, định vị được 101, chưa định vị được 125
+- Camera trong gói: **299** (Cao 167, Vừa 116, Thấp 16)
+- Nguồn phụ: 697 dòng, định vị được 385, chưa định vị được 312
 - Camera OSM không còn so với hôm trước: 0
 
 | Loại đường | Tổng km | Km có giới hạn | Tỷ lệ |
@@ -23,7 +23,7 @@ Lần chạy: 2026-12-16T02:56+07:00. Dữ liệu OSM tính đến: 2026-12-14T2
 | Đường khu dân cư | 17847.3 | 582.7 | 3.3% |
 | Ngõ, phố ưu tiên đi bộ | 21.0 | 0.4 | 1.9% |
 
-Lý do chưa định vị được: địa chỉ không đủ để định vị: 35; không thấy tên đường trên bản đồ: 27; ghi theo cây số, chưa định vị được: 58; hai đường không cắt nhau trên bản đồ: 5
+Lý do chưa định vị được: hai đường cắt nhau ở nhiều nơi, không biết chỗ nào: 11; địa chỉ không đủ để định vị: 64; không thấy tên đường trên bản đồ: 122; hai đường không cắt nhau trên bản đồ: 32; ghi theo cây số, chưa định vị được: 83
 
 ## Tỉnh Tuyên Quang
 
