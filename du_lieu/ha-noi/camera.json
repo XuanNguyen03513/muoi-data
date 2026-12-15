@@ -1,13 +1,70 @@
 {
- "phien_ban": 202612160029,
- "cap_nhat_luc": "2026-12-16T00:29+07:00",
+ "phien_ban": 202612160200,
+ "cap_nhat_luc": "2026-12-16T02:00+07:00",
  "du_lieu_osm_ngay": "2026-12-14T21:21:21Z",
  "khu_vuc": "ha-noi",
  "ten": "Thành phố Hà Nội",
  "ten_cu": [],
- "so_camera": 1,
+ "so_camera": 9,
  "giay_phep": "Dữ liệu © những người đóng góp OpenStreetMap, giấy phép ODbL",
  "camera": [
+  {
+   "id": "osm-n13995843722",
+   "lat": 21.066467,
+   "lon": 105.906316,
+   "huong": null,
+   "loai": "toc_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "osm",
+     "ma": "n13995843722",
+     "ngay_thay_cuoi": "2026-12-16"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "tin_cay": "vua"
+  },
+  {
+   "id": "osm-n11890773916",
+   "lat": 20.781961,
+   "lon": 105.902144,
+   "huong": null,
+   "loai": "giam_sat",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "osm",
+     "ma": "n11890773916",
+     "ngay_thay_cuoi": "2026-12-16"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "osm-n14230993478",
+   "lat": 20.992303,
+   "lon": 105.841018,
+   "huong": null,
+   "loai": "giam_sat",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "osm",
+     "ma": "n14230993478",
+     "ngay_thay_cuoi": "2026-12-16"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "tin_cay": "thap"
+  },
   {
    "id": "osm-n14230993479",
    "lat": 20.980552,
@@ -19,6 +76,101 @@
     {
      "ten": "osm",
      "ma": "n14230993479",
+     "ngay_thay_cuoi": "2026-12-16"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "osm-n14230993480",
+   "lat": 20.970011,
+   "lon": 105.841232,
+   "huong": null,
+   "loai": "giam_sat",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "osm",
+     "ma": "n14230993480",
+     "ngay_thay_cuoi": "2026-12-16"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "osm-n14230993481",
+   "lat": 20.996052,
+   "lon": 105.862091,
+   "huong": null,
+   "loai": "giam_sat",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "osm",
+     "ma": "n14230993481",
+     "ngay_thay_cuoi": "2026-12-16"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "osm-n309819589",
+   "lat": 21.046129,
+   "lon": 105.782064,
+   "huong": null,
+   "loai": "giam_sat",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "osm",
+     "ma": "n309819589",
+     "ngay_thay_cuoi": "2026-12-16"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "osm-n4910377745",
+   "lat": 21.050395,
+   "lon": 105.781816,
+   "huong": null,
+   "loai": "giam_sat",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "osm",
+     "ma": "n4910377745",
+     "ngay_thay_cuoi": "2026-12-16"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "osm-n4910377746",
+   "lat": 21.050215,
+   "lon": 105.781335,
+   "huong": null,
+   "loai": "giam_sat",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "osm",
+     "ma": "n4910377746",
      "ngay_thay_cuoi": "2026-12-16"
     }
    ],

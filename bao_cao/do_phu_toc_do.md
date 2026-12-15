@@ -1,73 +1,73 @@
 # Độ phủ giới hạn tốc độ trên OpenStreetMap
 
-Lần chạy: 2026-12-16T00:29+07:00. Dữ liệu OSM tính đến: 2026-12-14T21:21:21Z.
+Lần chạy: 2026-12-16T02:00+07:00. Dữ liệu OSM tính đến: 2026-12-14T21:21:21Z.
 
 "Đường chính" gồm cao tốc, quốc lộ và đường cấp 1 đến cấp 3. Đoạn nào thiếu giới hạn, app dùng mức mặc định theo loại đường và gắn nhãn "ước tính".
 
 ## Thành phố Hà Nội
 
-- Đường chính có giới hạn tốc độ: **63.9%**
-- Tất cả loại đường: **42.0%**
-- Camera lấy từ OSM: 1 (giảm so với hôm trước: 0)
+- Đường chính có giới hạn tốc độ: **39.8%**
+- Tất cả loại đường: **10.9%**
+- Camera lấy từ OSM: 9 (giảm so với hôm trước: 0)
 
 | Loại đường | Tổng km | Km có giới hạn | Tỷ lệ |
 |---|---:|---:|---:|
-| Cao tốc | 45.1 | 35.7 | 79.1% |
-| Quốc lộ chính | 57.4 | 43.6 | 76.0% |
-| Đường cấp 1 | 201.1 | 123.7 | 61.5% |
-| Đường cấp 2 | 107.1 | 70.2 | 65.5% |
-| Đường cấp 3 | 187.1 | 108.4 | 58.0% |
-| Đường nhỏ | 4.5 | 0.1 | 3.2% |
-| Đường khu dân cư | 628.8 | 135.6 | 21.6% |
-| Ngõ, phố ưu tiên đi bộ | 0.8 | 0.3 | 41.4% |
+| Cao tốc | 407.7 | 355.1 | 87.1% |
+| Quốc lộ chính | 747.1 | 307.0 | 41.1% |
+| Đường cấp 1 | 986.9 | 429.0 | 43.5% |
+| Đường cấp 2 | 974.9 | 392.8 | 40.3% |
+| Đường cấp 3 | 1898.5 | 510.8 | 26.9% |
+| Đường nhỏ | 1007.5 | 34.1 | 3.4% |
+| Đường khu dân cư | 17847.3 | 582.7 | 3.3% |
+| Ngõ, phố ưu tiên đi bộ | 21.0 | 0.4 | 1.9% |
 
 ## Tỉnh Tuyên Quang
 
-- Đường chính có giới hạn tốc độ: **0.0%**
-- Tất cả loại đường: **0.0%**
+- Đường chính có giới hạn tốc độ: **4.7%**
+- Tất cả loại đường: **1.1%**
 - Camera lấy từ OSM: 0 (giảm so với hôm trước: 0)
 
 | Loại đường | Tổng km | Km có giới hạn | Tỷ lệ |
 |---|---:|---:|---:|
-| Cao tốc | 0.0 | 0.0 |  |
-| Quốc lộ chính | 5.6 | 0.0 | 0.0% |
-| Đường cấp 1 | 0.0 | 0.0 |  |
-| Đường cấp 2 | 61.0 | 0.0 | 0.0% |
-| Đường cấp 3 | 52.1 | 0.0 | 0.0% |
-| Đường nhỏ | 5.7 | 0.0 | 0.0% |
-| Đường khu dân cư | 114.3 | 0.0 | 0.0% |
+| Cao tốc | 123.8 | 121.0 | 97.7% |
+| Quốc lộ chính | 924.2 | 15.1 | 1.6% |
+| Đường cấp 1 | 366.3 | 6.4 | 1.7% |
+| Đường cấp 2 | 1121.7 | 58.0 | 5.2% |
+| Đường cấp 3 | 2073.5 | 15.3 | 0.7% |
+| Đường nhỏ | 4085.5 | 6.4 | 0.2% |
+| Đường khu dân cư | 10848.5 | 0.0 | 0.0% |
 | Ngõ, phố ưu tiên đi bộ | 0.0 | 0.0 |  |
 
 ## Tỉnh Phú Thọ
 
-- Đường chính có giới hạn tốc độ: **0.0%**
-- Tất cả loại đường: **0.0%**
+- Đường chính có giới hạn tốc độ: **9.4%**
+- Tất cả loại đường: **1.9%**
 - Camera lấy từ OSM: 0 (giảm so với hôm trước: 0)
 
 | Loại đường | Tổng km | Km có giới hạn | Tỷ lệ |
 |---|---:|---:|---:|
-| Cao tốc | 0.0 | 0.0 |  |
-| Quốc lộ chính | 33.6 | 0.0 | 0.0% |
-| Đường cấp 1 | 2.8 | 0.0 | 0.0% |
-| Đường cấp 2 | 12.7 | 0.0 | 0.0% |
-| Đường cấp 3 | 21.7 | 0.0 | 0.0% |
-| Đường nhỏ | 0.1 | 0.0 | 0.0% |
-| Đường khu dân cư | 1.8 | 0.0 | 0.0% |
-| Ngõ, phố ưu tiên đi bộ | 0.0 | 0.0 |  |
+| Cao tốc | 327.0 | 309.6 | 94.7% |
+| Quốc lộ chính | 723.4 | 19.3 | 2.7% |
+| Đường cấp 1 | 682.5 | 96.8 | 14.2% |
+| Đường cấp 2 | 1482.7 | 24.4 | 1.6% |
+| Đường cấp 3 | 2254.3 | 61.8 | 2.7% |
+| Đường nhỏ | 2715.7 | 0.9 | 0.0% |
+| Đường khu dân cư | 18677.9 | 3.9 | 0.0% |
+| Ngõ, phố ưu tiên đi bộ | 19.2 | 0.0 | 0.0% |
 
 ## Tỉnh Ninh Bình
 
-- Đường chính có giới hạn tốc độ: **0.0%**
-- Tất cả loại đường: **1.5%**
+- Đường chính có giới hạn tốc độ: **18.5%**
+- Tất cả loại đường: **3.6%**
 - Camera lấy từ OSM: 0 (giảm so với hôm trước: 0)
 
 | Loại đường | Tổng km | Km có giới hạn | Tỷ lệ |
 |---|---:|---:|---:|
-| Cao tốc | 0.0 | 0.0 |  |
-| Quốc lộ chính | 5.6 | 0.0 | 0.0% |
-| Đường cấp 1 | 15.3 | 0.0 | 0.0% |
-| Đường cấp 2 | 10.9 | 0.0 | 0.0% |
-| Đường cấp 3 | 32.9 | 0.0 | 0.0% |
-| Đường nhỏ | 0.0 | 0.0 |  |
-| Đường khu dân cư | 36.5 | 1.5 | 4.1% |
-| Ngõ, phố ưu tiên đi bộ | 0.0 | 0.0 |  |
+| Cao tốc | 180.2 | 166.8 | 92.6% |
+| Quốc lộ chính | 690.4 | 262.7 | 38.1% |
+| Đường cấp 1 | 607.0 | 155.8 | 25.7% |
+| Đường cấp 2 | 985.2 | 87.9 | 8.9% |
+| Đường cấp 3 | 1343.3 | 30.7 | 2.3% |
+| Đường nhỏ | 2054.6 | 8.5 | 0.4% |
+| Đường khu dân cư | 15346.5 | 58.1 | 0.4% |
+| Ngõ, phố ưu tiên đi bộ | 10.7 | 0.5 | 4.8% |

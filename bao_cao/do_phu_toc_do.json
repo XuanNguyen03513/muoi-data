@@ -1,73 +1,73 @@
 {
- "cap_nhat_luc": "2026-12-16T00:29+07:00",
+ "cap_nhat_luc": "2026-12-16T02:00+07:00",
  "du_lieu_osm_ngay": "2026-12-14T21:21:21Z",
  "khu_vuc": [
   {
    "ma": "ha-noi",
    "ten": "Thành phố Hà Nội",
-   "so_camera": 1,
+   "so_camera": 9,
    "da_mat": [],
    "do_phu": {
     "theo_loai": [
      {
       "loai": "motorway",
       "ten": "Cao tốc",
-      "km": 45.1,
-      "km_co_gioi_han": 35.7,
-      "phan_tram": 79.1
+      "km": 407.7,
+      "km_co_gioi_han": 355.1,
+      "phan_tram": 87.1
      },
      {
       "loai": "trunk",
       "ten": "Quốc lộ chính",
-      "km": 57.4,
-      "km_co_gioi_han": 43.6,
-      "phan_tram": 76.0
+      "km": 747.1,
+      "km_co_gioi_han": 307.0,
+      "phan_tram": 41.1
      },
      {
       "loai": "primary",
       "ten": "Đường cấp 1",
-      "km": 201.1,
-      "km_co_gioi_han": 123.7,
-      "phan_tram": 61.5
+      "km": 986.9,
+      "km_co_gioi_han": 429.0,
+      "phan_tram": 43.5
      },
      {
       "loai": "secondary",
       "ten": "Đường cấp 2",
-      "km": 107.1,
-      "km_co_gioi_han": 70.2,
-      "phan_tram": 65.5
+      "km": 974.9,
+      "km_co_gioi_han": 392.8,
+      "phan_tram": 40.3
      },
      {
       "loai": "tertiary",
       "ten": "Đường cấp 3",
-      "km": 187.1,
-      "km_co_gioi_han": 108.4,
-      "phan_tram": 58.0
+      "km": 1898.5,
+      "km_co_gioi_han": 510.8,
+      "phan_tram": 26.9
      },
      {
       "loai": "unclassified",
       "ten": "Đường nhỏ",
-      "km": 4.5,
-      "km_co_gioi_han": 0.1,
-      "phan_tram": 3.2
+      "km": 1007.5,
+      "km_co_gioi_han": 34.1,
+      "phan_tram": 3.4
      },
      {
       "loai": "residential",
       "ten": "Đường khu dân cư",
-      "km": 628.8,
-      "km_co_gioi_han": 135.6,
-      "phan_tram": 21.6
+      "km": 17847.3,
+      "km_co_gioi_han": 582.7,
+      "phan_tram": 3.3
      },
      {
       "loai": "living_street",
       "ten": "Ngõ, phố ưu tiên đi bộ",
-      "km": 0.8,
-      "km_co_gioi_han": 0.3,
-      "phan_tram": 41.4
+      "km": 21.0,
+      "km_co_gioi_han": 0.4,
+      "phan_tram": 1.9
      }
     ],
-    "phan_tram_duong_chinh": 63.9,
-    "phan_tram_tat_ca": 42.0
+    "phan_tram_duong_chinh": 39.8,
+    "phan_tram_tat_ca": 10.9
    }
   },
   {
@@ -80,49 +80,49 @@
      {
       "loai": "motorway",
       "ten": "Cao tốc",
-      "km": 0.0,
-      "km_co_gioi_han": 0.0,
-      "phan_tram": null
+      "km": 123.8,
+      "km_co_gioi_han": 121.0,
+      "phan_tram": 97.7
      },
      {
       "loai": "trunk",
       "ten": "Quốc lộ chính",
-      "km": 5.6,
-      "km_co_gioi_han": 0.0,
-      "phan_tram": 0.0
+      "km": 924.2,
+      "km_co_gioi_han": 15.1,
+      "phan_tram": 1.6
      },
      {
       "loai": "primary",
       "ten": "Đường cấp 1",
-      "km": 0.0,
-      "km_co_gioi_han": 0.0,
-      "phan_tram": null
+      "km": 366.3,
+      "km_co_gioi_han": 6.4,
+      "phan_tram": 1.7
      },
      {
       "loai": "secondary",
       "ten": "Đường cấp 2",
-      "km": 61.0,
-      "km_co_gioi_han": 0.0,
-      "phan_tram": 0.0
+      "km": 1121.7,
+      "km_co_gioi_han": 58.0,
+      "phan_tram": 5.2
      },
      {
       "loai": "tertiary",
       "ten": "Đường cấp 3",
-      "km": 52.1,
-      "km_co_gioi_han": 0.0,
-      "phan_tram": 0.0
+      "km": 2073.5,
+      "km_co_gioi_han": 15.3,
+      "phan_tram": 0.7
      },
      {
       "loai": "unclassified",
       "ten": "Đường nhỏ",
-      "km": 5.7,
-      "km_co_gioi_han": 0.0,
-      "phan_tram": 0.0
+      "km": 4085.5,
+      "km_co_gioi_han": 6.4,
+      "phan_tram": 0.2
      },
      {
       "loai": "residential",
       "ten": "Đường khu dân cư",
-      "km": 114.3,
+      "km": 10848.5,
       "km_co_gioi_han": 0.0,
       "phan_tram": 0.0
      },
@@ -134,8 +134,8 @@
       "phan_tram": null
      }
     ],
-    "phan_tram_duong_chinh": 0.0,
-    "phan_tram_tat_ca": 0.0
+    "phan_tram_duong_chinh": 4.7,
+    "phan_tram_tat_ca": 1.1
    }
   },
   {
@@ -148,62 +148,62 @@
      {
       "loai": "motorway",
       "ten": "Cao tốc",
-      "km": 0.0,
-      "km_co_gioi_han": 0.0,
-      "phan_tram": null
+      "km": 327.0,
+      "km_co_gioi_han": 309.6,
+      "phan_tram": 94.7
      },
      {
       "loai": "trunk",
       "ten": "Quốc lộ chính",
-      "km": 33.6,
-      "km_co_gioi_han": 0.0,
-      "phan_tram": 0.0
+      "km": 723.4,
+      "km_co_gioi_han": 19.3,
+      "phan_tram": 2.7
      },
      {
       "loai": "primary",
       "ten": "Đường cấp 1",
-      "km": 2.8,
-      "km_co_gioi_han": 0.0,
-      "phan_tram": 0.0
+      "km": 682.5,
+      "km_co_gioi_han": 96.8,
+      "phan_tram": 14.2
      },
      {
       "loai": "secondary",
       "ten": "Đường cấp 2",
-      "km": 12.7,
-      "km_co_gioi_han": 0.0,
-      "phan_tram": 0.0
+      "km": 1482.7,
+      "km_co_gioi_han": 24.4,
+      "phan_tram": 1.6
      },
      {
       "loai": "tertiary",
       "ten": "Đường cấp 3",
-      "km": 21.7,
-      "km_co_gioi_han": 0.0,
-      "phan_tram": 0.0
+      "km": 2254.3,
+      "km_co_gioi_han": 61.8,
+      "phan_tram": 2.7
      },
      {
       "loai": "unclassified",
       "ten": "Đường nhỏ",
-      "km": 0.1,
-      "km_co_gioi_han": 0.0,
+      "km": 2715.7,
+      "km_co_gioi_han": 0.9,
       "phan_tram": 0.0
      },
      {
       "loai": "residential",
       "ten": "Đường khu dân cư",
-      "km": 1.8,
-      "km_co_gioi_han": 0.0,
+      "km": 18677.9,
+      "km_co_gioi_han": 3.9,
       "phan_tram": 0.0
      },
      {
       "loai": "living_street",
       "ten": "Ngõ, phố ưu tiên đi bộ",
-      "km": 0.0,
+      "km": 19.2,
       "km_co_gioi_han": 0.0,
-      "phan_tram": null
+      "phan_tram": 0.0
      }
     ],
-    "phan_tram_duong_chinh": 0.0,
-    "phan_tram_tat_ca": 0.0
+    "phan_tram_duong_chinh": 9.4,
+    "phan_tram_tat_ca": 1.9
    }
   },
   {
@@ -216,62 +216,62 @@
      {
       "loai": "motorway",
       "ten": "Cao tốc",
-      "km": 0.0,
-      "km_co_gioi_han": 0.0,
-      "phan_tram": null
+      "km": 180.2,
+      "km_co_gioi_han": 166.8,
+      "phan_tram": 92.6
      },
      {
       "loai": "trunk",
       "ten": "Quốc lộ chính",
-      "km": 5.6,
-      "km_co_gioi_han": 0.0,
-      "phan_tram": 0.0
+      "km": 690.4,
+      "km_co_gioi_han": 262.7,
+      "phan_tram": 38.1
      },
      {
       "loai": "primary",
       "ten": "Đường cấp 1",
-      "km": 15.3,
-      "km_co_gioi_han": 0.0,
-      "phan_tram": 0.0
+      "km": 607.0,
+      "km_co_gioi_han": 155.8,
+      "phan_tram": 25.7
      },
      {
       "loai": "secondary",
       "ten": "Đường cấp 2",
-      "km": 10.9,
-      "km_co_gioi_han": 0.0,
-      "phan_tram": 0.0
+      "km": 985.2,
+      "km_co_gioi_han": 87.9,
+      "phan_tram": 8.9
      },
      {
       "loai": "tertiary",
       "ten": "Đường cấp 3",
-      "km": 32.9,
-      "km_co_gioi_han": 0.0,
-      "phan_tram": 0.0
+      "km": 1343.3,
+      "km_co_gioi_han": 30.7,
+      "phan_tram": 2.3
      },
      {
       "loai": "unclassified",
       "ten": "Đường nhỏ",
-      "km": 0.0,
-      "km_co_gioi_han": 0.0,
-      "phan_tram": null
+      "km": 2054.6,
+      "km_co_gioi_han": 8.5,
+      "phan_tram": 0.4
      },
      {
       "loai": "residential",
       "ten": "Đường khu dân cư",
-      "km": 36.5,
-      "km_co_gioi_han": 1.5,
-      "phan_tram": 4.1
+      "km": 15346.5,
+      "km_co_gioi_han": 58.1,
+      "phan_tram": 0.4
      },
      {
       "loai": "living_street",
       "ten": "Ngõ, phố ưu tiên đi bộ",
-      "km": 0.0,
-      "km_co_gioi_han": 0.0,
-      "phan_tram": null
+      "km": 10.7,
+      "km_co_gioi_han": 0.5,
+      "phan_tram": 4.8
      }
     ],
-    "phan_tram_duong_chinh": 0.0,
-    "phan_tram_tat_ca": 1.5
+    "phan_tram_duong_chinh": 18.5,
+    "phan_tram_tat_ca": 3.6
    }
   }
  ]
