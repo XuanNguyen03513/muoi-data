@@ -1,6 +1,9 @@
 # Chạy bộ xử lý dữ liệu mỗi ngày lúc 3 giờ 30 sáng giờ Việt Nam.
 # Có thể bấm chạy tay ở thẻ Actions -> "Cập nhật dữ liệu hằng ngày" -> "Run workflow".
-# Nếu có bước lỗi (mất mạng, nguồn hỏng), không ghi gì cả: gói cũ được giữ nguyên.
+#
+# Geofabrik hay chặn cả cụm máy của GitHub, nên bốn máy cùng thử tải.
+# Máy nào tải được thì cắt bốn tỉnh và gửi sang bước xử lý.
+# Không máy nào tải được thì không ghi gì cả: gói cũ được giữ nguyên.
 name: Cập nhật dữ liệu hằng ngày
 
 on:
@@ -16,44 +19,89 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  cap-nhat:
+  tai:
+    name: Tải bản đồ (máy ${{ matrix.may }})
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        may: [1, 2, 3, 4]
     steps:
       - name: Lấy mã trong kho
         uses: actions/checkout@v4
 
+      - name: Tải file OpenStreetMap Việt Nam (Geofabrik)
+        id: tai
+        run: |
+          mkdir -p tam
+          URL=https://download.geofabrik.de/asia/vietnam-latest.osm.pbf
+          for lan in 1 2 3; do
+            if curl -4 -fsSL --connect-timeout 20 --retry 2 --retry-all-errors --retry-delay 20 \
+                 -o tam/vietnam.osm.pbf "$URL" \
+              && curl -4 -fsSL --connect-timeout 20 --retry 2 --retry-all-errors --retry-delay 20 \
+                 -o tam/vietnam.md5 "$URL.md5" \
+              && echo "$(cut -d' ' -f1 tam/vietnam.md5)  tam/vietnam.osm.pbf" | md5sum -c -; then
+              ls -lh tam/vietnam.osm.pbf
+              echo "duoc=1" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            echo "Lần $lan chưa tải được, chờ 1 phút."
+            sleep 60
+          done
+          echo "::warning::Máy ${{ matrix.may }} bị Geofabrik từ chối, để máy khác lo."
+
       - name: Cài Python
+        if: steps.tai.outputs.duoc == '1'
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - name: Cài công cụ đọc OpenStreetMap
+        if: steps.tai.outputs.duoc == '1'
         run: |
           sudo apt-get update -q
           sudo apt-get install -y -q osmium-tool
           pip install -q -r xu_ly/requirements.txt
 
-      - name: Tải file OpenStreetMap Việt Nam (Geofabrik)
-        run: |
-          mkdir -p tam
-          URL=https://download.geofabrik.de/asia/vietnam-latest.osm.pbf
-          # Thử tối đa 6 lần, mỗi lần cách 2 phút (máy chủ đôi khi từ chối kết nối).
-          for lan in 1 2 3 4 5 6; do
-            if curl -fsSL --retry 3 --retry-all-errors --retry-delay 30 -o tam/vietnam.osm.pbf "$URL" \
-              && curl -fsSL --retry 3 --retry-all-errors --retry-delay 30 -o tam/vietnam.md5 "$URL.md5" \
-              && echo "$(cut -d' ' -f1 tam/vietnam.md5)  tam/vietnam.osm.pbf" | md5sum -c -; then
-              ls -lh tam/vietnam.osm.pbf
-              exit 0
-            fi
-            echo "Lần $lan chưa tải được, chờ 2 phút rồi thử lại."
-            sleep 120
-          done
-          echo "Không tải được file OpenStreetMap. Giữ nguyên gói cũ."
-          exit 1
+      - name: Cắt theo bốn tỉnh
+        if: steps.tai.outputs.duoc == '1'
+        run: python xu_ly/cap_nhat.py --pbf tam/vietnam.osm.pbf --chi-cat --tinh tam/tinh
+
+      - name: Gửi file đã cắt sang bước xử lý
+        if: steps.tai.outputs.duoc == '1'
+        uses: actions/upload-artifact@v4
+        with:
+          name: tinh-${{ matrix.may }}
+          path: tam/tinh/
+          retention-days: 1
+
+  xu-ly:
+    name: Xử lý và ghi vào kho
+    needs: tai
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Lấy mã trong kho
+        uses: actions/checkout@v4
+
+      - name: Nhận file đã cắt (của máy tải được đầu tiên)
+        uses: actions/download-artifact@v4
+        with:
+          pattern: tinh-*
+          merge-multiple: true
+          path: tam/tinh
+
+      - name: Cài Python và thư viện
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r xu_ly/requirements.txt
 
       - name: Xử lý dữ liệu
-        run: python xu_ly/cap_nhat.py --pbf tam/vietnam.osm.pbf
+        run: |
+          ls -lh tam/tinh
+          python xu_ly/cap_nhat.py --tinh tam/tinh
 
       - name: Ghi kết quả vào kho
         run: |
