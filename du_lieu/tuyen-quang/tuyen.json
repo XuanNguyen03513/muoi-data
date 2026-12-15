@@ -1,0 +1,134 @@
+{
+ "phien_ban": 202612160650,
+ "cap_nhat_luc": "2026-12-16T06:50+07:00",
+ "khu_vuc": "tuyen-quang",
+ "ghi_chu": "Tuyến có camera nhưng chưa biết vị trí chính xác (nguồn chỉ ghi số km). App nhắc theo tuyến, không đặt điểm.",
+ "tuyen": [
+  {
+   "ma": "ql2",
+   "ten": "Quốc lộ 2",
+   "so_vi_tri": 53,
+   "km": [
+    58.2,
+    60,
+    62.4,
+    62.8,
+    81.2,
+    84.4,
+    84.8,
+    119.6,
+    119.7,
+    119.8,
+    139,
+    145.7,
+    146,
+    146.2,
+    147,
+    147.1,
+    147.2,
+    161.4,
+    161.6,
+    162,
+    175.3,
+    175.5,
+    287.1
+   ],
+   "loai": {
+    "giam_sat": 15,
+    "toc_do": 38
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "ql4c",
+   "ten": "Quốc lộ 4C",
+   "so_vi_tri": 9,
+   "km": [
+    3.8,
+    3.9,
+    5.7,
+    5.8
+   ],
+   "loai": {
+    "toc_do": 9
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "ql2c",
+   "ten": "Quốc lộ 2C",
+   "so_vi_tri": 3,
+   "km": [
+    53
+   ],
+   "loai": {
+    "toc_do": 1,
+    "giam_sat": 2
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "ql3b",
+   "ten": "Quốc lộ 3B",
+   "so_vi_tri": 3,
+   "km": [
+    243.9
+   ],
+   "loai": {
+    "toc_do": 3
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "ql37",
+   "ten": "Quốc lộ 37",
+   "so_vi_tri": 2,
+   "km": [
+    185.7,
+    227.4
+   ],
+   "loai": {
+    "giam_sat": 1,
+    "toc_do": 1
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "ql34",
+   "ten": "Quốc lộ 34",
+   "so_vi_tri": 1,
+   "km": [
+    1.8
+   ],
+   "loai": {
+    "toc_do": 1
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  }
+ ],
+ "khong_ro_tuyen": 2
+}

@@ -1,0 +1,171 @@
+{
+ "phien_ban": 202612160650,
+ "cap_nhat_luc": "2026-12-16T06:50+07:00",
+ "khu_vuc": "ninh-binh",
+ "ghi_chu": "Tuyến có camera nhưng chưa biết vị trí chính xác (nguồn chỉ ghi số km). App nhắc theo tuyến, không đặt điểm.",
+ "tuyen": [
+  {
+   "ma": "ql45",
+   "ten": "Quốc lộ 45",
+   "so_vi_tri": 20,
+   "km": [
+    209,
+    263,
+    264.2,
+    269.9,
+    271,
+    283.8,
+    283.9,
+    284,
+    287.8,
+    289,
+    289.8,
+    289.9,
+    290.1,
+    297.9,
+    303,
+    303.6,
+    303.7,
+    315.5,
+    323.9,
+    324
+   ],
+   "loai": {
+    "toc_do": 20
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "ql1a",
+   "ten": "Quốc lộ 1A",
+   "so_vi_tri": 5,
+   "km": [
+    144.7,
+    222.4,
+    259.3,
+    260.6
+   ],
+   "loai": {
+    "toc_do": 5
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": false,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "ct:phapvancaugie",
+   "ten": "Cao tốc Pháp Vân - Cầu Giẽ - Ninh Bình",
+   "so_vi_tri": 4,
+   "km": [
+    209,
+    216,
+    216.5,
+    234
+   ],
+   "loai": {
+    "toc_do": 1,
+    "giam_sat": 3
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "ref_osm": [],
+   "ten_osm": [],
+   "tren_ban_do": false,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "ct:phapvancg",
+   "ten": "Cao tốc Pháp Vân - CG - CB - MS Địa bàn Tỉnh Ninh Bình",
+   "so_vi_tri": 4,
+   "km": [
+    209,
+    263,
+    269.9,
+    270.4
+   ],
+   "loai": {
+    "toc_do": 4
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "ref_osm": [],
+   "ten_osm": [],
+   "tren_ban_do": false,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "ql21b",
+   "ten": "Quốc lộ 21B",
+   "so_vi_tri": 3,
+   "km": [
+    73.5
+   ],
+   "loai": {
+    "toc_do": 3
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "479",
+   "ten": "Đường tỉnh 479",
+   "so_vi_tri": 3,
+   "km": [
+    3.5,
+    3.7
+   ],
+   "loai": {
+    "toc_do": 3
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "477",
+   "ten": "Đường tỉnh 477",
+   "so_vi_tri": 1,
+   "km": [
+    8.9
+   ],
+   "loai": {
+    "toc_do": 1
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "ql21",
+   "ten": "Quốc lộ 21",
+   "so_vi_tri": 1,
+   "km": [
+    129.1
+   ],
+   "loai": {
+    "toc_do": 1
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  }
+ ],
+ "khong_ro_tuyen": 20
+}

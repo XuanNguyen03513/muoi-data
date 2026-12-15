@@ -1,6 +1,6 @@
 {
- "phien_ban": 202612160504,
- "cap_nhat_luc": "2026-12-16T05:04+07:00",
+ "phien_ban": 202612160650,
+ "cap_nhat_luc": "2026-12-16T06:50+07:00",
  "du_lieu_osm_ngay": "2026-12-14T21:21:21Z",
  "khu_vuc": [
   {
@@ -8,8 +8,11 @@
    "ten": "Thành phố Hà Nội",
    "ten_cu": [],
    "tep": "du_lieu/ha-noi/camera.json",
-   "sha256": "0452e8513101a7b2fb52abe9163a20bd09eb7932f7975ffd8b856ab3265f5c4f",
-   "so_camera": 299
+   "sha256": "6f1cfe679a158128edd676483946da4b740d1dab147fdda3f2e172ae75d900a8",
+   "so_camera": 299,
+   "tep_tuyen": "du_lieu/ha-noi/tuyen.json",
+   "sha256_tuyen": "b02c50e5dfddb4f33509c8198a24cc25fd4df499788d07281404649305aa97df",
+   "so_tuyen": 12
   },
   {
    "ma": "tuyen-quang",
@@ -18,8 +21,11 @@
     "Hà Giang"
    ],
    "tep": "du_lieu/tuyen-quang/camera.json",
-   "sha256": "a1320a391c7af8a61669183bbce2fece7bb4369bb2253b003bfdc1efe0da631f",
-   "so_camera": 0
+   "sha256": "1a41c20fe0380d5f39f9c8b666e4495287f6cc3d1ef6cd9177d70625d045f7bd",
+   "so_camera": 0,
+   "tep_tuyen": "du_lieu/tuyen-quang/tuyen.json",
+   "sha256_tuyen": "68f985ba09d4d8bf0b4465b0f349a10da6857e34d443ea4d638681558412e737",
+   "so_tuyen": 6
   },
   {
    "ma": "phu-tho",
@@ -29,8 +35,11 @@
     "Hòa Bình"
    ],
    "tep": "du_lieu/phu-tho/camera.json",
-   "sha256": "ebb0accce3bb805b1db505619ef46d51c01340fdad7dbe6d2f81ffaa5933c9dc",
-   "so_camera": 3
+   "sha256": "e091e30d2ab95c24be31335b7583e1912c1f5fffc49553eae5cdf863f2b67c38",
+   "so_camera": 3,
+   "tep_tuyen": "du_lieu/phu-tho/tuyen.json",
+   "sha256_tuyen": "2c023e0cbea6ee7991d5e88981cb93bf8cad53e03d9d4d260b3f5be5244a55b6",
+   "so_tuyen": 24
   },
   {
    "ma": "ninh-binh",
@@ -40,8 +49,11 @@
     "Nam Định"
    ],
    "tep": "du_lieu/ninh-binh/camera.json",
-   "sha256": "40c77a26dedb5529362b446f62e564c3434e7cbb7f2e4729e9e66efb04bfb834",
-   "so_camera": 0
+   "sha256": "bed1f65d7dd13f4b6cec557d1b43a6f332b248f4622c69cd6ffa6fb3b6ae986a",
+   "so_camera": 0,
+   "tep_tuyen": "du_lieu/ninh-binh/tuyen.json",
+   "sha256_tuyen": "ae53bcaf4449549f0c3b5e85e2f7766da7ed88aa771e02f83eefd69dc177673d",
+   "so_tuyen": 8
   }
  ]
 }

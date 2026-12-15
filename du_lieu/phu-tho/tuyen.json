@@ -1,0 +1,450 @@
+{
+ "phien_ban": 202612160650,
+ "cap_nhat_luc": "2026-12-16T06:50+07:00",
+ "khu_vuc": "phu-tho",
+ "ghi_chu": "Tuyến có camera nhưng chưa biết vị trí chính xác (nguồn chỉ ghi số km). App nhắc theo tuyến, không đặt điểm.",
+ "tuyen": [
+  {
+   "ma": "ql2a",
+   "ten": "Quốc lộ 2A",
+   "so_vi_tri": 56,
+   "km": [
+    0.9,
+    4.5,
+    34.1,
+    111.0
+   ],
+   "loai": {
+    "toc_do": 56
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": false,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "ql2",
+   "ten": "Quốc lộ 2",
+   "so_vi_tri": 37,
+   "km": [
+    0.9,
+    4,
+    4.5,
+    15.3,
+    28.8,
+    34.1,
+    38.1,
+    75,
+    76.7,
+    83.9,
+    84,
+    84.1,
+    107.6
+   ],
+   "loai": {
+    "toc_do": 37
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "ql6",
+   "ten": "Quốc lộ 6",
+   "so_vi_tri": 20,
+   "km": [
+    39.5,
+    42.9,
+    68.2,
+    68.3,
+    80.4,
+    86.8,
+    102.4,
+    102.7,
+    102.8,
+    103.2,
+    130.4
+   ],
+   "loai": {
+    "giam_sat": 7,
+    "toc_do": 13
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "ql6a",
+   "ten": "Quốc lộ 6A",
+   "so_vi_tri": 20,
+   "km": [
+    40.2,
+    54.1,
+    64.1,
+    68.3,
+    83.4,
+    85.9,
+    86.0,
+    102.3,
+    103.2,
+    103.3,
+    103.6,
+    130.4,
+    866.0
+   ],
+   "loai": {
+    "giam_sat": 16,
+    "toc_do": 4
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": false,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "hochiminh",
+   "ten": "Đường Ho Chi Minh",
+   "so_vi_tri": 14,
+   "km": [
+    489.7,
+    493.2,
+    493.3,
+    500
+   ],
+   "loai": {
+    "giam_sat": 11,
+    "toc_do": 3
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "ql32c",
+   "ten": "Quốc lộ 32C",
+   "so_vi_tri": 9,
+   "km": [
+    1.5,
+    1.8,
+    20
+   ],
+   "loai": {
+    "toc_do": 9
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "310",
+   "ten": "Đường tỉnh 310",
+   "so_vi_tri": 7,
+   "km": [
+    7.9,
+    8.0,
+    8.1
+   ],
+   "loai": {
+    "toc_do": 7
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "ql12b",
+   "ten": "Quốc lộ 12B",
+   "so_vi_tri": 6,
+   "km": [
+    32.6,
+    68.0,
+    91.8,
+    92.7
+   ],
+   "loai": {
+    "toc_do": 3,
+    "giam_sat": 3
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "ql2d",
+   "ten": "Quốc lộ 2D",
+   "so_vi_tri": 6,
+   "km": [
+    47.3,
+    78.6
+   ],
+   "loai": {
+    "toc_do": 6
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "ql32",
+   "ten": "Quốc lộ 32",
+   "so_vi_tri": 4,
+   "km": [
+    67.3,
+    72
+   ],
+   "loai": {
+    "giam_sat": 1,
+    "toc_do": 3
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "nguyentatthanh",
+   "ten": "Đường Nguyen Tat Thanh",
+   "so_vi_tri": 3,
+   "km": [
+    2.1,
+    2.6
+   ],
+   "loai": {
+    "toc_do": 3
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "ql2c",
+   "ten": "Quốc lộ 2C",
+   "so_vi_tri": 3,
+   "km": [
+    9.8,
+    29,
+    46.5
+   ],
+   "loai": {
+    "toc_do": 3
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "314",
+   "ten": "Đường tỉnh 314",
+   "so_vi_tri": 2,
+   "km": [
+    8.9
+   ],
+   "loai": {
+    "toc_do": 2
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "tonducthang",
+   "ten": "Đường Ton Duc Thang",
+   "so_vi_tri": 2,
+   "km": [
+    16.2
+   ],
+   "loai": {
+    "toc_do": 2
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "323",
+   "ten": "Đường tỉnh 323",
+   "so_vi_tri": 2,
+   "km": [
+    50.4
+   ],
+   "loai": {
+    "toc_do": 2
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "tranh",
+   "ten": "Đường Tranh",
+   "so_vi_tri": 2,
+   "km": [
+    4
+   ],
+   "loai": {
+    "toc_do": 2
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": false,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "toducthang",
+   "ten": "Đường To Duc Thang",
+   "so_vi_tri": 1,
+   "km": [
+    16.2
+   ],
+   "loai": {
+    "toc_do": 1
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": false,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "ql70b",
+   "ten": "Quốc lộ 70B",
+   "so_vi_tri": 1,
+   "km": [
+    92
+   ],
+   "loai": {
+    "toc_do": 1
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "313",
+   "ten": "Đường tỉnh 313",
+   "so_vi_tri": 1,
+   "km": [
+    3
+   ],
+   "loai": {
+    "toc_do": 1
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "ql21a",
+   "ten": "Quốc lộ 21A",
+   "so_vi_tri": 1,
+   "km": [
+    87.5
+   ],
+   "loai": {
+    "giam_sat": 1
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": false,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "302",
+   "ten": "Đường tỉnh 302",
+   "so_vi_tri": 1,
+   "km": [
+    20.8
+   ],
+   "loai": {
+    "toc_do": 1
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "317g",
+   "ten": "Đường tỉnh 317G",
+   "so_vi_tri": 1,
+   "km": [
+    24.4
+   ],
+   "loai": {
+    "toc_do": 1
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "tranhvinhyen",
+   "ten": "Đường Tranh Vinh Yen",
+   "so_vi_tri": 1,
+   "km": [
+    4
+   ],
+   "loai": {
+    "toc_do": 1
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": false,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "ql21",
+   "ten": "Quốc lộ 21",
+   "so_vi_tri": 1,
+   "km": [
+    87.2
+   ],
+   "loai": {
+    "giam_sat": 1
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  }
+ ],
+ "khong_ro_tuyen": 46
+}

@@ -1,0 +1,246 @@
+{
+ "phien_ban": 202612160650,
+ "cap_nhat_luc": "2026-12-16T06:50+07:00",
+ "khu_vuc": "ha-noi",
+ "ghi_chu": "Tuyến có camera nhưng chưa biết vị trí chính xác (nguồn chỉ ghi số km). App nhắc theo tuyến, không đặt điểm.",
+ "tuyen": [
+  {
+   "ma": "thanglong",
+   "ten": "Đường Dai Lo Thang Long",
+   "so_vi_tri": 11,
+   "km": [
+    26.9,
+    29.6,
+    29.7
+   ],
+   "loai": {
+    "giam_sat": 4,
+    "den_do": 2,
+    "toc_do": 5
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "ct:hanoihaiphong",
+   "ten": "Cao tốc Hà Nội - Hải Phòng",
+   "so_vi_tri": 11,
+   "km": [
+    2,
+    2.5,
+    3,
+    3.4,
+    4,
+    10.5,
+    67.3,
+    74,
+    86,
+    87,
+    102
+   ],
+   "loai": {
+    "giam_sat": 8,
+    "toc_do": 2,
+    "den_do": 1
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "ref_osm": [
+    "CT.04"
+   ],
+   "ten_osm": [
+    "caotochanoihaiphong"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "langvanhoa",
+   "ten": "Đường Lang Van Hoa",
+   "so_vi_tri": 7,
+   "km": [
+    1.2,
+    1.3,
+    1.4
+   ],
+   "loai": {
+    "toc_do": 6,
+    "giam_sat": 1
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "ct:bacgianglangson",
+   "ten": "Cao tốc Bắc Giang - Lạng Sơn",
+   "so_vi_tri": 5,
+   "km": [
+    66,
+    74,
+    75,
+    87,
+    96
+   ],
+   "loai": {
+    "giam_sat": 2,
+    "toc_do": 3
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "ref_osm": [],
+   "ten_osm": [],
+   "tren_ban_do": false,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "hochiminh",
+   "ten": "Đường Ho Chi Minh",
+   "so_vi_tri": 3,
+   "km": [
+    414.9,
+    415.8,
+    416.8
+   ],
+   "loai": {
+    "giam_sat": 2,
+    "toc_do": 1
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "ql5",
+   "ten": "Quốc lộ 5",
+   "so_vi_tri": 2,
+   "km": [
+    3.5,
+    4.0
+   ],
+   "loai": {
+    "giam_sat": 2
+   },
+   "nguon": [
+    "cong_an_du_kien"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "vua"
+  },
+  {
+   "ma": "ql32",
+   "ten": "Quốc lộ 32",
+   "so_vi_tri": 1,
+   "km": [
+    30.7
+   ],
+   "loai": {
+    "giam_sat": 1
+   },
+   "nguon": [
+    "cong_an_du_kien"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "vua"
+  },
+  {
+   "ma": "419",
+   "ten": "Đường tỉnh 419",
+   "so_vi_tri": 1,
+   "km": [
+    10.4
+   ],
+   "loai": {
+    "giam_sat": 1
+   },
+   "nguon": [
+    "cong_an_du_kien"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "vua"
+  },
+  {
+   "ma": "ct:dailothanglonghanoi",
+   "ten": "Cao tốc Đại Lộ Thăng Long",
+   "so_vi_tri": 1,
+   "km": [
+    14.2
+   ],
+   "loai": {
+    "giam_sat": 1
+   },
+   "nguon": [
+    "cong_an_du_kien"
+   ],
+   "ref_osm": [],
+   "ten_osm": [],
+   "tren_ban_do": false,
+   "tin_cay": "vua"
+  },
+  {
+   "ma": "nhattannoibai",
+   "ten": "Đường Nhat Tan Noi Bai",
+   "so_vi_tri": 1,
+   "km": [
+    11.0
+   ],
+   "loai": {
+    "toc_do": 1
+   },
+   "nguon": [
+    "cong_an_du_kien"
+   ],
+   "tren_ban_do": false,
+   "tin_cay": "vua"
+  },
+  {
+   "ma": "thanglonghanoi",
+   "ten": "Đường Thang Long Ha Noi",
+   "so_vi_tri": 1,
+   "km": [
+    2.5
+   ],
+   "loai": {
+    "toc_do": 1
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": false,
+   "tin_cay": "thap"
+  },
+  {
+   "ma": "ct:hanoithainguyen",
+   "ten": "Cao tốc Hà Nội - Thái Nguyên",
+   "so_vi_tri": 1,
+   "km": [
+    56
+   ],
+   "loai": {
+    "toc_do": 1
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "ref_osm": [
+    "CT.07",
+    "CT.37"
+   ],
+   "ten_osm": [
+    "caotochanoithainguyen"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  }
+ ],
+ "khong_ro_tuyen": 38
+}
