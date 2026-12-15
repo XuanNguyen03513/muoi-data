@@ -338,13 +338,16 @@ def lay_ranh_gioi(pbf, tam, kv):
 
 def main():
     ts = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ts.add_argument("--pbf", required=True, help="file OpenStreetMap Việt Nam (.osm.pbf)")
+    ts.add_argument("--pbf", help="file OpenStreetMap Việt Nam (.osm.pbf); có thì cắt theo tỉnh trước")
+    ts.add_argument("--chi-cat", action="store_true", help="chỉ cắt theo tỉnh rồi dừng")
+    ts.add_argument("--tinh", default=str(GOC / "tam" / "tinh"),
+                    help="thư mục chứa file đã cắt theo tỉnh")
     ts.add_argument("--tam", default=str(GOC / "tam"), help="thư mục tạm")
     tham_so = ts.parse_args()
 
-    pbf = Path(tham_so.pbf).resolve()
     tam = Path(tham_so.tam).resolve()
-    (tam / "tinh").mkdir(parents=True, exist_ok=True)
+    thu_muc_tinh = Path(tham_so.tinh).resolve()
+    thu_muc_tinh.mkdir(parents=True, exist_ok=True)
     cau_hinh = doc_json(GOC / "cau_hinh" / "khu_vuc.json")
     khu_vuc = cau_hinh["khu_vuc"]
 
@@ -352,17 +355,25 @@ def main():
     hom_nay = bay_gio.date().isoformat()
     luc_chay = bay_gio.isoformat(timespec="minutes")
     phien_ban = int(bay_gio.strftime("%Y%m%d%H%M"))
-    ngay_osm = ngay_du_lieu_osm(pbf)
 
     # 1. Lấy ranh giới và cắt file theo từng khu vực (một lượt đọc cho cả bốn).
-    cac_phan = []
-    for kv in khu_vuc:
-        cac_phan.append({"output": f"{kv['ma']}.osm.pbf",
-                         "polygon": {"file_name": str(lay_ranh_gioi(pbf, tam, kv)),
-                                     "file_type": "geojson"}})
-    tep_cat = tam / "cat_tinh.json"
-    tep_cat.write_text(json.dumps({"directory": str(tam / "tinh"), "extracts": cac_phan}), encoding="utf-8")
-    chay("osmium", "extract", "-c", tep_cat, "-O", pbf)
+    if tham_so.pbf:
+        pbf = Path(tham_so.pbf).resolve()
+        cac_phan = []
+        for kv in khu_vuc:
+            cac_phan.append({"output": f"{kv['ma']}.osm.pbf",
+                             "polygon": {"file_name": str(lay_ranh_gioi(pbf, tam, kv)),
+                                         "file_type": "geojson"}})
+        tep_cat = tam / "cat_tinh.json"
+        tep_cat.write_text(json.dumps({"directory": str(thu_muc_tinh), "extracts": cac_phan}),
+                           encoding="utf-8")
+        chay("osmium", "extract", "-c", tep_cat, "-O", pbf)
+        (thu_muc_tinh / "ngay_osm.txt").write_text(ngay_du_lieu_osm(pbf) or "", encoding="utf-8")
+        if tham_so.chi_cat:
+            print("Đã cắt xong theo tỉnh.", flush=True)
+            return 0
+    tep_ngay = thu_muc_tinh / "ngay_osm.txt"
+    ngay_osm = (tep_ngay.read_text(encoding="utf-8").strip() if tep_ngay.exists() else "") or None
 
     # 2. Xử lý từng khu vực.
     muc_luc = []
@@ -371,7 +382,7 @@ def main():
         print(f"== {kv['ten']}", flush=True)
         tep_ra = GOC / "du_lieu" / kv["ma"] / "camera.json"
         cu = (doc_json(tep_ra, {}) or {}).get("camera", [])
-        diem, thong_ke = lay_camera_osm(tam / "tinh" / f"{kv['ma']}.osm.pbf")
+        diem, thong_ke = lay_camera_osm(thu_muc_tinh / f"{kv['ma']}.osm.pbf")
         camera = gop_va_xuat(diem, cu, hom_nay)
         ma_moi = {c["id"] for c in camera}
         da_mat = sorted(c["id"] for c in cu if c["id"] not in ma_moi and c["id"].startswith("osm-"))
