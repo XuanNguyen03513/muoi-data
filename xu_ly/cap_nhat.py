@@ -157,6 +157,7 @@ class DocChinh(osmium.SimpleHandler):
         self.can_ten = can_ten          # tên đường (đã chuẩn hóa) cần tìm nút giao
         self.nut_theo_ten = {}          # tên -> {số hiệu nút: (lat, lon)}
         self.khung = [90.0, 180.0, -90.0, -180.0]   # khung bao của khu vực
+        self.cao_toc = {}               # tên cao tốc (đã chuẩn hóa) -> các số hiệu trên bản đồ
         self.toa_do = {}
         self.diem = []
         self.thong_ke = {k: {"m": 0.0, "m_co_toc_do": 0.0} for k in DUONG_CHINH + DUONG_PHU}
@@ -203,6 +204,11 @@ class DocChinh(osmium.SimpleHandler):
                 for nd in w.nodes:
                     if nd.location.valid():
                         nut[nd.ref] = (nd.location.lat, nd.location.lon)
+        if hw in ("motorway", "trunk"):
+            ten_ct = chuan_hoa_ten(w.tags.get("name") or "")
+            if ten_ct.startswith("caotoc"):
+                self.cao_toc.setdefault(ten_ct, set()).update(
+                    x.strip() for x in (w.tags.get("ref") or "").split(";") if x.strip())
         loai = hw[:-5] if hw.endswith("_link") else hw
         if loai not in self.thong_ke:
             return
@@ -374,6 +380,81 @@ def dinh_vi_nguon_phu(dong, doc):
     return diem, loi
 
 
+# ---------------------------------------------------------------- tuyến có camera (điểm ghi theo cây số)
+#
+# Số km trong địa chỉ không đặt được thành tọa độ chính xác (thử trên QL32 lệch hơn 10 km),
+# nên các điểm này không đưa lên bản đồ mà gom thành "tuyến có camera" để app nhắc theo tuyến.
+
+def bo_dau(s):
+    s = unicodedata.normalize("NFD", s.replace("đ", "d").replace("Đ", "D"))
+    s = "".join(c for c in s if unicodedata.category(c) != "Mn").lower()
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9+\- ]+", " ", s)).strip()
+
+
+def doc_tuyen(dia_chi):
+    """'Km 147+200 đường Quốc lộ 2 ...' -> ('ql2', 'Quốc lộ 2', 147.2). Không rõ tuyến thì mã là None."""
+    s = bo_dau(dia_chi)
+    km = None
+    m = re.search(r"km\s*(\d+)\s*(?:\+\s*(\d+))?", s)
+    if m:
+        km = int(m.group(1)) + (int(m.group(2)) / 1000 if m.group(2) else 0)
+    m = re.search(r"\b(?:quoc lo|ql)\s*(?:so\s*)?(\d+[a-z]?)\b", s)
+    if m:
+        return "ql" + m.group(1), "Quốc lộ " + m.group(1).upper(), km
+    m = re.search(r"cao toc\s+([a-z0-9 \-]+)", s)
+    if m:
+        dau = re.split(r"\b(?:huong|km|doan|tai|thuoc)\b", m.group(1))[0]
+        seg = [x.replace(" ", "") for x in dau.split("-") if x.strip()]
+        goc = re.search(r"(?i)cao tốc\s+([^,(]+)", dia_chi)
+        ten = "Cao tốc " + (goc.group(1).strip() if goc else dau.strip())
+        return "ct:" + "".join(seg[:2]), re.split(r"(?i)\s+(?:hướng|km)\b", ten)[0], km
+    m = re.search(r"\b(?:dt|tl|duong tinh|tinh lo)\s*(\d+[a-z]?)\b", s) or re.search(r"\bduong (\d{2,3}[a-z]?)\b", s)
+    if m:
+        return m.group(1), "Đường tỉnh " + m.group(1).upper(), km
+    m = re.search(r"\b(?:duong|dai lo)\s+([a-z ]+?)\s*(?:[,(]|\bhuong\b|$)", s)
+    if m:
+        ten = re.split(r"\b(?:phuong|xa|thanh pho|tp|tinh|huyen|thi tran|tt|dia ban|doan|thuoc|qua)\b",
+                       m.group(1))[0].strip()
+        ma = chuan_hoa_ten(ten) if len(ten) >= 4 else ""
+        return (ma, "Đường " + ten.title(), km) if ma else (None, None, km)
+    return None, None, km
+
+
+def gom_tuyen(dong, doc):
+    """Gom các dòng ghi theo cây số thành tuyến. Trả về (các tuyến, số dòng không rõ tuyến)."""
+    tuyen, khong_ro = {}, 0
+    for r in dong:
+        if r.get("cach_dinh_vi") != "cay_so":
+            continue
+        ma, ten, km = doc_tuyen(r.get("dia_chi", ""))
+        if not ma:
+            khong_ro += 1
+            continue
+        t = tuyen.setdefault(ma, {"ma": ma, "ten": ten, "so_vi_tri": 0, "km": set(),
+                                  "loai": {}, "nguon": set()})
+        t["so_vi_tri"] += 1
+        if km is not None:
+            t["km"].add(round(km, 1))
+        loai = r.get("loai") if r.get("loai") in UU_TIEN_LOAI else "giam_sat"
+        t["loai"][loai] = t["loai"].get(loai, 0) + 1
+        t["nguon"].add(r["_nguon"])
+    ket_qua = []
+    for t in sorted(tuyen.values(), key=lambda x: -x["so_vi_tri"]):
+        if t["ma"].startswith("ct:"):
+            goc = t["ma"][3:]
+            ten_bd = [k for k in doc.cao_toc if goc and goc in k]
+            t["ref_osm"] = sorted({x for k in ten_bd for x in doc.cao_toc[k]})
+            t["ten_osm"] = sorted(ten_bd)
+            t["tren_ban_do"] = bool(ten_bd)
+        else:
+            t["tren_ban_do"] = t["ma"] in doc.nut_theo_ten
+        t["km"] = sorted(t["km"])
+        t["nguon"] = sorted(t["nguon"])
+        t["tin_cay"] = cham_tin_cay({"nguon": [{"ten": n} for n in t["nguon"]], "loai": "toc_do"})
+        ket_qua.append(t)
+    return ket_qua, khong_ro
+
+
 # ---------------------------------------------------------------- báo cáo độ phủ
 
 def bang_do_phu(thong_ke):
@@ -426,6 +507,12 @@ def viet_bao_cao(ket_qua_vung, ngay_osm, luc_chay):
             for l in v["phu_loi"]:
                 dem[l["ly_do"]] = dem.get(l["ly_do"], 0) + 1
             dong += ["", "Lý do chưa định vị được: " + "; ".join(f"{k}: {n}" for k, n in dem.items())]
+        if v["tuyen"]:
+            dong += ["", f"Tuyến có camera (nhắc theo tuyến; {v['khong_ro_tuyen']} dòng không rõ tuyến):", "",
+                     "| Tuyến | Số vị trí | Km ghi trong nguồn | Có trên bản đồ |", "|---|---:|---|---|"]
+            for t in v["tuyen"]:
+                km = ", ".join(f"{x:g}" for x in t["km"][:12]) + (" …" if len(t["km"]) > 12 else "")
+                dong.append(f"| {t['ten']} | {t['so_vi_tri']} | {km} | {'có' if t['tren_ban_do'] else 'chưa khớp'} |")
         dong.append("")
     for v in ket_qua_vung:
         ghi_json(GOC / "bao_cao" / "chua_dinh_vi" / f"{v['ma']}.json", v["phu_loi"])
@@ -507,9 +594,12 @@ def main():
         cu = (doc_json(tep_ra, {}) or {}).get("camera", [])
         phu = doc_nguon_phu(kv["ma"])
         can_ten = frozenset(chuan_hoa_ten(r[c]) for r in phu for c in ("duong_a", "duong_b") if r.get(c)) - {""}
+        can_ten |= {m for m in (doc_tuyen(r.get("dia_chi", ""))[0] for r in phu if r.get("cach_dinh_vi") == "cay_so")
+                    if m and not m.startswith("ct:")}
         diem, doc = lay_camera_osm(thu_muc_tinh / f"{kv['ma']}.osm.pbf", can_ten)
         thong_ke = doc.thong_ke
         diem_phu, phu_loi = dinh_vi_nguon_phu(phu, doc)
+        tuyen, khong_ro_tuyen = gom_tuyen(phu, doc)
         camera = gop_va_xuat(diem + diem_phu, cu, hom_nay)
         ma_moi = {c["id"] for c in camera}
         da_mat = sorted(c["id"] for c in cu if c["id"] not in ma_moi and c["id"].startswith("osm-"))
@@ -525,15 +615,26 @@ def main():
             "giay_phep": "Dữ liệu OpenStreetMap © những người đóng góp OpenStreetMap (ODbL); nguồn khác ghi trong trường nguon của từng camera",
             "camera": camera,
         })
+        sha_tuyen = ghi_json(GOC / "du_lieu" / kv["ma"] / "tuyen.json", {
+            "phien_ban": phien_ban,
+            "cap_nhat_luc": luc_chay,
+            "khu_vuc": kv["ma"],
+            "ghi_chu": "Tuyến có camera nhưng chưa biết vị trí chính xác (nguồn chỉ ghi số km). "
+                       "App nhắc theo tuyến, không đặt điểm.",
+            "tuyen": tuyen,
+            "khong_ro_tuyen": khong_ro_tuyen,
+        })
         muc_luc.append({"ma": kv["ma"], "ten": kv["ten"], "ten_cu": kv["ten_cu"],
                         "tep": f"du_lieu/{kv['ma']}/camera.json", "sha256": sha,
-                        "so_camera": len(camera)})
+                        "so_camera": len(camera),
+                        "tep_tuyen": f"du_lieu/{kv['ma']}/tuyen.json", "sha256_tuyen": sha_tuyen,
+                        "so_tuyen": len(tuyen)})
         tin_cay = {}
         for c in camera:
             tin_cay[c["tin_cay"]] = tin_cay.get(c["tin_cay"], 0) + 1
         bao_cao.append({"ma": kv["ma"], "ten": kv["ten"], "so_camera": len(camera),
                         "tin_cay": tin_cay, "phu_tong": len(phu), "phu_duoc": len(diem_phu),
-                        "phu_loi": phu_loi, "da_mat": da_mat, "do_phu": bang_do_phu(thong_ke)})
+                        "phu_loi": phu_loi, "tuyen": tuyen, "khong_ro_tuyen": khong_ro_tuyen, "da_mat": da_mat, "do_phu": bang_do_phu(thong_ke)})
         print(f"   {len(camera)} camera, đường chính có giới hạn: "
               f"{bao_cao[-1]['do_phu']['phan_tram_duong_chinh']}%", flush=True)
 
