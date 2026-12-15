@@ -1,0 +1,278 @@
+{
+ "cap_nhat_luc": "2026-12-16T00:29+07:00",
+ "du_lieu_osm_ngay": "2026-12-14T21:21:21Z",
+ "khu_vuc": [
+  {
+   "ma": "ha-noi",
+   "ten": "Thành phố Hà Nội",
+   "so_camera": 1,
+   "da_mat": [],
+   "do_phu": {
+    "theo_loai": [
+     {
+      "loai": "motorway",
+      "ten": "Cao tốc",
+      "km": 45.1,
+      "km_co_gioi_han": 35.7,
+      "phan_tram": 79.1
+     },
+     {
+      "loai": "trunk",
+      "ten": "Quốc lộ chính",
+      "km": 57.4,
+      "km_co_gioi_han": 43.6,
+      "phan_tram": 76.0
+     },
+     {
+      "loai": "primary",
+      "ten": "Đường cấp 1",
+      "km": 201.1,
+      "km_co_gioi_han": 123.7,
+      "phan_tram": 61.5
+     },
+     {
+      "loai": "secondary",
+      "ten": "Đường cấp 2",
+      "km": 107.1,
+      "km_co_gioi_han": 70.2,
+      "phan_tram": 65.5
+     },
+     {
+      "loai": "tertiary",
+      "ten": "Đường cấp 3",
+      "km": 187.1,
+      "km_co_gioi_han": 108.4,
+      "phan_tram": 58.0
+     },
+     {
+      "loai": "unclassified",
+      "ten": "Đường nhỏ",
+      "km": 4.5,
+      "km_co_gioi_han": 0.1,
+      "phan_tram": 3.2
+     },
+     {
+      "loai": "residential",
+      "ten": "Đường khu dân cư",
+      "km": 628.8,
+      "km_co_gioi_han": 135.6,
+      "phan_tram": 21.6
+     },
+     {
+      "loai": "living_street",
+      "ten": "Ngõ, phố ưu tiên đi bộ",
+      "km": 0.8,
+      "km_co_gioi_han": 0.3,
+      "phan_tram": 41.4
+     }
+    ],
+    "phan_tram_duong_chinh": 63.9,
+    "phan_tram_tat_ca": 42.0
+   }
+  },
+  {
+   "ma": "tuyen-quang",
+   "ten": "Tỉnh Tuyên Quang",
+   "so_camera": 0,
+   "da_mat": [],
+   "do_phu": {
+    "theo_loai": [
+     {
+      "loai": "motorway",
+      "ten": "Cao tốc",
+      "km": 0.0,
+      "km_co_gioi_han": 0.0,
+      "phan_tram": null
+     },
+     {
+      "loai": "trunk",
+      "ten": "Quốc lộ chính",
+      "km": 5.6,
+      "km_co_gioi_han": 0.0,
+      "phan_tram": 0.0
+     },
+     {
+      "loai": "primary",
+      "ten": "Đường cấp 1",
+      "km": 0.0,
+      "km_co_gioi_han": 0.0,
+      "phan_tram": null
+     },
+     {
+      "loai": "secondary",
+      "ten": "Đường cấp 2",
+      "km": 61.0,
+      "km_co_gioi_han": 0.0,
+      "phan_tram": 0.0
+     },
+     {
+      "loai": "tertiary",
+      "ten": "Đường cấp 3",
+      "km": 52.1,
+      "km_co_gioi_han": 0.0,
+      "phan_tram": 0.0
+     },
+     {
+      "loai": "unclassified",
+      "ten": "Đường nhỏ",
+      "km": 5.7,
+      "km_co_gioi_han": 0.0,
+      "phan_tram": 0.0
+     },
+     {
+      "loai": "residential",
+      "ten": "Đường khu dân cư",
+      "km": 114.3,
+      "km_co_gioi_han": 0.0,
+      "phan_tram": 0.0
+     },
+     {
+      "loai": "living_street",
+      "ten": "Ngõ, phố ưu tiên đi bộ",
+      "km": 0.0,
+      "km_co_gioi_han": 0.0,
+      "phan_tram": null
+     }
+    ],
+    "phan_tram_duong_chinh": 0.0,
+    "phan_tram_tat_ca": 0.0
+   }
+  },
+  {
+   "ma": "phu-tho",
+   "ten": "Tỉnh Phú Thọ",
+   "so_camera": 0,
+   "da_mat": [],
+   "do_phu": {
+    "theo_loai": [
+     {
+      "loai": "motorway",
+      "ten": "Cao tốc",
+      "km": 0.0,
+      "km_co_gioi_han": 0.0,
+      "phan_tram": null
+     },
+     {
+      "loai": "trunk",
+      "ten": "Quốc lộ chính",
+      "km": 33.6,
+      "km_co_gioi_han": 0.0,
+      "phan_tram": 0.0
+     },
+     {
+      "loai": "primary",
+      "ten": "Đường cấp 1",
+      "km": 2.8,
+      "km_co_gioi_han": 0.0,
+      "phan_tram": 0.0
+     },
+     {
+      "loai": "secondary",
+      "ten": "Đường cấp 2",
+      "km": 12.7,
+      "km_co_gioi_han": 0.0,
+      "phan_tram": 0.0
+     },
+     {
+      "loai": "tertiary",
+      "ten": "Đường cấp 3",
+      "km": 21.7,
+      "km_co_gioi_han": 0.0,
+      "phan_tram": 0.0
+     },
+     {
+      "loai": "unclassified",
+      "ten": "Đường nhỏ",
+      "km": 0.1,
+      "km_co_gioi_han": 0.0,
+      "phan_tram": 0.0
+     },
+     {
+      "loai": "residential",
+      "ten": "Đường khu dân cư",
+      "km": 1.8,
+      "km_co_gioi_han": 0.0,
+      "phan_tram": 0.0
+     },
+     {
+      "loai": "living_street",
+      "ten": "Ngõ, phố ưu tiên đi bộ",
+      "km": 0.0,
+      "km_co_gioi_han": 0.0,
+      "phan_tram": null
+     }
+    ],
+    "phan_tram_duong_chinh": 0.0,
+    "phan_tram_tat_ca": 0.0
+   }
+  },
+  {
+   "ma": "ninh-binh",
+   "ten": "Tỉnh Ninh Bình",
+   "so_camera": 0,
+   "da_mat": [],
+   "do_phu": {
+    "theo_loai": [
+     {
+      "loai": "motorway",
+      "ten": "Cao tốc",
+      "km": 0.0,
+      "km_co_gioi_han": 0.0,
+      "phan_tram": null
+     },
+     {
+      "loai": "trunk",
+      "ten": "Quốc lộ chính",
+      "km": 5.6,
+      "km_co_gioi_han": 0.0,
+      "phan_tram": 0.0
+     },
+     {
+      "loai": "primary",
+      "ten": "Đường cấp 1",
+      "km": 15.3,
+      "km_co_gioi_han": 0.0,
+      "phan_tram": 0.0
+     },
+     {
+      "loai": "secondary",
+      "ten": "Đường cấp 2",
+      "km": 10.9,
+      "km_co_gioi_han": 0.0,
+      "phan_tram": 0.0
+     },
+     {
+      "loai": "tertiary",
+      "ten": "Đường cấp 3",
+      "km": 32.9,
+      "km_co_gioi_han": 0.0,
+      "phan_tram": 0.0
+     },
+     {
+      "loai": "unclassified",
+      "ten": "Đường nhỏ",
+      "km": 0.0,
+      "km_co_gioi_han": 0.0,
+      "phan_tram": null
+     },
+     {
+      "loai": "residential",
+      "ten": "Đường khu dân cư",
+      "km": 36.5,
+      "km_co_gioi_han": 1.5,
+      "phan_tram": 4.1
+     },
+     {
+      "loai": "living_street",
+      "ten": "Ngõ, phố ưu tiên đi bộ",
+      "km": 0.0,
+      "km_co_gioi_han": 0.0,
+      "phan_tram": null
+     }
+    ],
+    "phan_tram_duong_chinh": 0.0,
+    "phan_tram_tat_ca": 1.5
+   }
+  }
+ ]
+}

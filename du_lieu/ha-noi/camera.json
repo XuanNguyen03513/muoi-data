@@ -1,0 +1,31 @@
+{
+ "phien_ban": 202612160029,
+ "cap_nhat_luc": "2026-12-16T00:29+07:00",
+ "du_lieu_osm_ngay": "2026-12-14T21:21:21Z",
+ "khu_vuc": "ha-noi",
+ "ten": "Thành phố Hà Nội",
+ "ten_cu": [],
+ "so_camera": 1,
+ "giay_phep": "Dữ liệu © những người đóng góp OpenStreetMap, giấy phép ODbL",
+ "camera": [
+  {
+   "id": "osm-n14230993479",
+   "lat": 20.980552,
+   "lon": 105.841157,
+   "huong": null,
+   "loai": "giam_sat",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "osm",
+     "ma": "n14230993479",
+     "ngay_thay_cuoi": "2026-12-16"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "tin_cay": "thap"
+  }
+ ]
+}

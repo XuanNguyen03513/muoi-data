@@ -1,0 +1,47 @@
+{
+ "phien_ban": 202612160029,
+ "cap_nhat_luc": "2026-12-16T00:29+07:00",
+ "du_lieu_osm_ngay": "2026-12-14T21:21:21Z",
+ "khu_vuc": [
+  {
+   "ma": "ha-noi",
+   "ten": "Thành phố Hà Nội",
+   "ten_cu": [],
+   "tep": "du_lieu/ha-noi/camera.json",
+   "sha256": "1869a10ab1073cd72a7256921a7c442dc06f5d6e5d71850d713bdac3ddae492b",
+   "so_camera": 1
+  },
+  {
+   "ma": "tuyen-quang",
+   "ten": "Tỉnh Tuyên Quang",
+   "ten_cu": [
+    "Hà Giang"
+   ],
+   "tep": "du_lieu/tuyen-quang/camera.json",
+   "sha256": "9c2fc8765ee8529d268fd7de657438a8b9c5026d32765d6d477e8fd02b242294",
+   "so_camera": 0
+  },
+  {
+   "ma": "phu-tho",
+   "ten": "Tỉnh Phú Thọ",
+   "ten_cu": [
+    "Vĩnh Phúc",
+    "Hòa Bình"
+   ],
+   "tep": "du_lieu/phu-tho/camera.json",
+   "sha256": "3975e18314442874859631132c955f724e0829bf6c649f2e8029b7549ed5d678",
+   "so_camera": 0
+  },
+  {
+   "ma": "ninh-binh",
+   "ten": "Tỉnh Ninh Bình",
+   "ten_cu": [
+    "Hà Nam",
+    "Nam Định"
+   ],
+   "tep": "du_lieu/ninh-binh/camera.json",
+   "sha256": "65958d4222402de7298496064da7b1eb8a2f874432c06383fd943ed718428a0f",
+   "so_camera": 0
+  }
+ ]
+}
