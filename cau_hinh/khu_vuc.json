@@ -1,0 +1,9 @@
+{
+  "ghi_chu": "Bốn khu vực làm trước. osm_relation là số hiệu ranh giới tỉnh, thành trên OpenStreetMap theo địa giới hiện hành (34 tỉnh, thành). ten_cu giữ tên tỉnh cũ đã sáp nhập để khớp dữ liệu diễn đàn.",
+  "khu_vuc": [
+    { "ma": "ha-noi",      "ten": "Thành phố Hà Nội",  "osm_relation": 1903516, "ten_cu": [] },
+    { "ma": "tuyen-quang", "ten": "Tỉnh Tuyên Quang",  "osm_relation": 1903418, "ten_cu": ["Hà Giang"] },
+    { "ma": "phu-tho",     "ten": "Tỉnh Phú Thọ",      "osm_relation": 1902930, "ten_cu": ["Vĩnh Phúc", "Hòa Bình"] },
+    { "ma": "ninh-binh",   "ten": "Tỉnh Ninh Bình",    "osm_relation": 1900963, "ten_cu": ["Hà Nam", "Nam Định"] }
+  ]
+}
