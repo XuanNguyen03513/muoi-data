@@ -196,7 +196,7 @@ class DocChinh(osmium.SimpleHandler):
         if not hw:
             return
         if self.can_ten:
-            ten = {chuan_hoa_ten(x) for k in ("name", "alt_name", "old_name")
+            ten = {chuan_hoa_ten(x) for k in ("name", "alt_name", "old_name", "ref")
                    for x in (w.tags.get(k) or "").split(";") if x.strip()}
             for t in ten & self.can_ten:
                 nut = self.nut_theo_ten.setdefault(t, {})
@@ -305,9 +305,15 @@ def chuan_hoa_ten(ten):
     """'Phố Hoàng Đạo Thuý' -> 'hoang dao thuy' để so tên đường bất kể dấu và chữ 'đường/phố'."""
     s = unicodedata.normalize("NFD", ten.replace("đ", "d").replace("Đ", "D"))
     s = "".join(c for c in s if unicodedata.category(c) != "Mn").lower()
-    s = re.sub(r"[^a-z0-9 ]+", " ", s)
-    s = re.sub(r"^\s*(duong|pho|dai lo|ngo|ngach)\s+", "", s)
-    return re.sub(r"\s+", " ", s).strip()
+    s = re.sub(r"[^a-z0-9 ]+", " ", s).strip()
+    s = re.sub(r"^quoc lo\s*", "ql ", s)
+    while True:   # bỏ hết chữ "đường", "phố", "đại lộ" ở đầu (không bỏ "ngõ": sẽ nhầm với "Ngô")
+        moi = re.sub(r"^(duong|pho|dai lo)\s+", "", s)
+        if moi == s:
+            break
+        s = moi
+    s = re.sub(r"\s+", "", s)   # bỏ khoảng trắng: "Yec Xanh" và "Yecxanh" là một
+    return re.sub(r"^(dt|tl|dh)(\d)", r"\2", s)   # "ĐT.419" và "Đường 419" là một
 
 
 def doc_nguon_phu(ma_khu_vuc):
@@ -325,7 +331,7 @@ def doc_nguon_phu(ma_khu_vuc):
 def tim_nut_giao(nut_theo_ten, a, b):
     na = nut_theo_ten.get(chuan_hoa_ten(a))
     nb = nut_theo_ten.get(chuan_hoa_ten(b))
-    if not na or not nb:
+    if not chuan_hoa_ten(a) or not chuan_hoa_ten(b) or not na or not nb:
         return None, "không thấy tên đường trên bản đồ"
     chung = set(na) & set(nb)
     if not chung:
@@ -500,7 +506,7 @@ def main():
         tep_ra = GOC / "du_lieu" / kv["ma"] / "camera.json"
         cu = (doc_json(tep_ra, {}) or {}).get("camera", [])
         phu = doc_nguon_phu(kv["ma"])
-        can_ten = frozenset(chuan_hoa_ten(r[c]) for r in phu for c in ("duong_a", "duong_b") if r.get(c))
+        can_ten = frozenset(chuan_hoa_ten(r[c]) for r in phu for c in ("duong_a", "duong_b") if r.get(c)) - {""}
         diem, doc = lay_camera_osm(thu_muc_tinh / f"{kv['ma']}.osm.pbf", can_ten)
         thong_ke = doc.thong_ke
         diem_phu, phu_loi = dinh_vi_nguon_phu(phu, doc)
