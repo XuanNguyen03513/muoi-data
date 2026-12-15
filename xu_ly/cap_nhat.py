@@ -310,6 +310,30 @@ def viet_bao_cao(ket_qua_vung, ngay_osm, luc_chay):
     (GOC / "bao_cao" / "do_phu_toc_do.md").write_text("\n".join(dong), encoding="utf-8")
 
 
+# ---------------------------------------------------------------- ranh giới
+
+def lay_ranh_gioi(pbf, tam, kv):
+    """Lấy đúng vùng ranh giới của tỉnh.
+
+    Lệnh getid -r kéo theo cả ranh giới các xã, phường bên trong, nên phải
+    xuất ra GeoJSON rồi chọn đúng vùng có số hiệu của tỉnh.
+    """
+    so_hieu = kv["osm_relation"]
+    tho = tam / f"ranh_{kv['ma']}.osm.pbf"
+    tat_ca = tam / f"ranh_{kv['ma']}_tat_ca.geojson"
+    ra = tam / f"ranh_{kv['ma']}.geojson"
+    chay("osmium", "getid", "-r", "-O", pbf, f"r{so_hieu}", "-o", tho)
+    chay("osmium", "export", "-O", "-f", "geojson", "--geometry-types=polygon",
+         "-a", "type,id", tho, "-o", tat_ca)
+    for vung in doc_json(tat_ca, {}).get("features", []):
+        tc = vung.get("properties", {})
+        if tc.get("@type") == "relation" and int(tc.get("@id", 0)) == so_hieu:
+            ra.write_text(json.dumps({"type": "Feature", "properties": {},
+                                      "geometry": vung["geometry"]}), encoding="utf-8")
+            return ra
+    raise SystemExit(f"Không dựng được ranh giới {kv['ten']} (r{so_hieu}) từ OpenStreetMap")
+
+
 # ---------------------------------------------------------------- chương trình chính
 
 def main():
@@ -333,10 +357,9 @@ def main():
     # 1. Lấy ranh giới và cắt file theo từng khu vực (một lượt đọc cho cả bốn).
     cac_phan = []
     for kv in khu_vuc:
-        ranh = tam / f"ranh_{kv['ma']}.osm"
-        chay("osmium", "getid", "-r", "-O", pbf, f"r{kv['osm_relation']}", "-o", ranh)
         cac_phan.append({"output": f"{kv['ma']}.osm.pbf",
-                         "polygon": {"file_name": str(ranh), "file_type": "osm"}})
+                         "polygon": {"file_name": str(lay_ranh_gioi(pbf, tam, kv)),
+                                     "file_type": "geojson"}})
     tep_cat = tam / "cat_tinh.json"
     tep_cat.write_text(json.dumps({"directory": str(tam / "tinh"), "extracts": cac_phan}), encoding="utf-8")
     chay("osmium", "extract", "-c", tep_cat, "-O", pbf)
