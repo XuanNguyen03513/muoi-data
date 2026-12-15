@@ -14,12 +14,15 @@ Nếu có bước nào lỗi, chương trình dừng và không ghi đè gói c�
 """
 
 import argparse
+import csv
 import datetime as dt
 import hashlib
 import json
 import math
+import re
 import subprocess
 import sys
+import unicodedata
 from pathlib import Path
 
 import osmium
@@ -47,6 +50,7 @@ HUONG_CHU = {
     "W": 270, "WNW": 292.5, "NW": 315, "NNW": 337.5,
 }
 NGUON_CHINH_THUC = {"cong_an", "co_quan_nha_nuoc", "chu_du_an"}
+NGUON_PHU = {"kiemtraphatnguoi", "dien_dan"}   # trang tổng hợp, diễn đàn: chưa kiểm chứng
 
 
 # ---------------------------------------------------------------- tiện ích
@@ -147,9 +151,12 @@ class DocQuanHeCuongChe(osmium.SimpleHandler):
 class DocChinh(osmium.SimpleHandler):
     """Lượt 2: camera dạng điểm, tọa độ thiết bị của quan hệ, và độ phủ giới hạn tốc độ."""
 
-    def __init__(self, can_nut):
+    def __init__(self, can_nut, can_ten=frozenset()):
         super().__init__()
         self.can_nut = can_nut
+        self.can_ten = can_ten          # tên đường (đã chuẩn hóa) cần tìm nút giao
+        self.nut_theo_ten = {}          # tên -> {số hiệu nút: (lat, lon)}
+        self.khung = [90.0, 180.0, -90.0, -180.0]   # khung bao của khu vực
         self.toa_do = {}
         self.diem = []
         self.thong_ke = {k: {"m": 0.0, "m_co_toc_do": 0.0} for k in DUONG_CHINH + DUONG_PHU}
@@ -157,6 +164,12 @@ class DocChinh(osmium.SimpleHandler):
     def node(self, n):
         if not n.location.valid():
             return
+        lat, lon = n.location.lat, n.location.lon
+        k = self.khung
+        if lat < k[0]: k[0] = lat
+        if lon < k[1]: k[1] = lon
+        if lat > k[2]: k[2] = lat
+        if lon > k[3]: k[3] = lon
         if n.id in self.can_nut:
             self.toa_do[n.id] = (n.location.lat, n.location.lon)
         t = n.tags
@@ -169,7 +182,8 @@ class DocChinh(osmium.SimpleHandler):
             loai = "giam_sat"
         if loai:
             self.diem.append({
-                "ma_osm": f"n{n.id}",
+                "nguon_ten": "osm",
+                "ma": f"n{n.id}",
                 "lat": n.location.lat,
                 "lon": n.location.lon,
                 "loai": loai,
@@ -181,6 +195,14 @@ class DocChinh(osmium.SimpleHandler):
         hw = w.tags.get("highway")
         if not hw:
             return
+        if self.can_ten:
+            ten = {chuan_hoa_ten(x) for k in ("name", "alt_name", "old_name")
+                   for x in (w.tags.get(k) or "").split(";") if x.strip()}
+            for t in ten & self.can_ten:
+                nut = self.nut_theo_ten.setdefault(t, {})
+                for nd in w.nodes:
+                    if nd.location.valid():
+                        nut[nd.ref] = (nd.location.lat, nd.location.lon)
         loai = hw[:-5] if hw.endswith("_link") else hw
         if loai not in self.thong_ke:
             return
@@ -193,10 +215,10 @@ class DocChinh(osmium.SimpleHandler):
             self.thong_ke[loai]["m_co_toc_do"] += dai
 
 
-def lay_camera_osm(pbf):
+def lay_camera_osm(pbf, can_ten=frozenset()):
     l1 = DocQuanHeCuongChe()
     l1.apply_file(str(pbf))
-    l2 = DocChinh(l1.can_nut)
+    l2 = DocChinh(l1.can_nut, can_ten)
     l2.apply_file(str(pbf), locations=True, idx="flex_mem")
 
     diem = list(l2.diem)
@@ -210,56 +232,140 @@ def lay_camera_osm(pbf):
                 continue
             lat, lon = l2.toa_do[nut]
             diem.append({
-                "ma_osm": f"r{qh['id']}",
+                "nguon_ten": "osm",
+                "ma": f"r{qh['id']}",
                 "lat": lat, "lon": lon, "loai": loai,
                 "huong": doc_huong(the.get("direction")),
                 "gioi_han": doc_toc_do(the.get("maxspeed")),
             })
-    return diem, l2.thong_ke
+    return diem, l2
 
 
 # ---------------------------------------------------------------- gộp, chấm tin cậy
 
 def cham_tin_cay(cam):
+    """Cao: nguồn chính thức, hoặc hai nguồn độc lập (ít nhất một nguồn không phải trang tổng hợp).
+    Vừa: một nguồn, hoặc hai trang tổng hợp khác nhau cùng ghi. Thấp: một trang tổng hợp, chưa kiểm chứng."""
     nguon = {n["ten"] for n in cam["nguon"]}
-    if nguon & NGUON_CHINH_THUC or len(nguon) >= 2:
+    if nguon & NGUON_CHINH_THUC:
         return "cao"
+    if len(nguon) >= 2:
+        return "cao" if nguon - NGUON_PHU else "vua"
+    if nguon <= NGUON_PHU:
+        return "thap"
     if cam["loai"] == "giam_sat" and nguon == {"osm"}:
         return "thap"   # camera giám sát trên OSM chưa chắc là camera phạt nguội
     return "vua"
 
 
 def gop_va_xuat(diem, cu, hom_nay):
-    """Gộp điểm gần nhau, giữ ngày thấy đầu tiên từ gói cũ."""
+    """Gộp điểm cách nhau dưới 30 m cùng hướng, giữ ngày thấy đầu tiên từ gói cũ."""
     ngay_dau_cu = {c["id"]: c.get("ngay_thay_dau", hom_nay) for c in (cu or [])}
-    diem = sorted(diem, key=lambda d: (UU_TIEN_LOAI[d["loai"]], d["ma_osm"]))
+    diem = sorted(diem, key=lambda d: (d["nguon_ten"] != "osm", UU_TIEN_LOAI[d["loai"]], d["ma"]))
     ket_qua = []
     for d in diem:
         d = dict(d, lat=round(d["lat"], 6), lon=round(d["lon"], 6))
+        nguon = {"ten": d["nguon_ten"], "ma": d["ma"], "ngay_thay_cuoi": hom_nay}
+        if d.get("ghi_chu"):
+            nguon["ghi_chu"] = d["ghi_chu"]
         trung = next((k for k in ket_qua
                       if khoang_cach_m(k, d) < KHOANG_GOP_M and cung_huong(k, d)), None)
         if trung:
-            if d["ma_osm"] not in {n["ma"] for n in trung["nguon"]}:
-                trung["nguon"].append({"ten": "osm", "ma": d["ma_osm"], "ngay_thay_cuoi": hom_nay})
+            if (d["nguon_ten"], d["ma"]) not in {(n["ten"], n["ma"]) for n in trung["nguon"]}:
+                trung["nguon"].append(nguon)
+            if UU_TIEN_LOAI[d["loai"]] < UU_TIEN_LOAI[trung["loai"]]:
+                trung["loai"] = d["loai"]
             trung["huong"] = trung["huong"] if trung["huong"] is not None else d["huong"]
             trung["gioi_han"] = trung["gioi_han"] or d["gioi_han"]
             continue
-        ma = "osm-" + d["ma_osm"]
-        ket_qua.append({
+        ma = f"{d['nguon_ten']}-{d['ma']}"
+        cam = {
             "id": ma,
             "lat": d["lat"],
             "lon": d["lon"],
             "huong": d["huong"],
             "loai": d["loai"],
             "gioi_han": d["gioi_han"],
-            "nguon": [{"ten": "osm", "ma": d["ma_osm"], "ngay_thay_cuoi": hom_nay}],
+            "nguon": [nguon],
             "ngay_thay_dau": ngay_dau_cu.get(ma, hom_nay),
             "ngay_thay_cuoi": hom_nay,
             "trang_thai": "hoat_dong",
-        })
+        }
+        if d.get("vi_tri"):
+            cam["vi_tri"] = d["vi_tri"]
+        ket_qua.append(cam)
     for c in ket_qua:
         c["tin_cay"] = cham_tin_cay(c)
     return ket_qua
+
+
+# ---------------------------------------------------------------- nguồn phụ (trang tổng hợp, diễn đàn)
+
+def chuan_hoa_ten(ten):
+    """'Phố Hoàng Đạo Thuý' -> 'hoang dao thuy' để so tên đường bất kể dấu và chữ 'đường/phố'."""
+    s = unicodedata.normalize("NFD", ten.replace("đ", "d").replace("Đ", "D"))
+    s = "".join(c for c in s if unicodedata.category(c) != "Mn").lower()
+    s = re.sub(r"[^a-z0-9 ]+", " ", s)
+    s = re.sub(r"^\s*(duong|pho|dai lo|ngo|ngach)\s+", "", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def doc_nguon_phu(ma_khu_vuc):
+    """Đọc các bảng trong thư mục nguon/ (mỗi bảng một nguồn), lấy dòng của khu vực này."""
+    dong = []
+    for tep in sorted((GOC / "nguon").glob("*.csv")):
+        with tep.open(encoding="utf-8", newline="") as f:
+            for r in csv.DictReader(f):
+                if r.get("khu_vuc") == ma_khu_vuc:
+                    r["_nguon"] = r.get("nguon") or tep.stem
+                    dong.append(r)
+    return dong
+
+
+def tim_nut_giao(nut_theo_ten, a, b):
+    na = nut_theo_ten.get(chuan_hoa_ten(a))
+    nb = nut_theo_ten.get(chuan_hoa_ten(b))
+    if not na or not nb:
+        return None, "không thấy tên đường trên bản đồ"
+    chung = set(na) & set(nb)
+    if not chung:
+        return None, "hai đường không cắt nhau trên bản đồ"
+    diem = [na[i] for i in chung]
+    tam = {"lat": sum(p[0] for p in diem) / len(diem), "lon": sum(p[1] for p in diem) / len(diem)}
+    if max(khoang_cach_m(tam, {"lat": p[0], "lon": p[1]}) for p in diem) > 200:
+        return None, "hai đường cắt nhau ở nhiều nơi, không biết chỗ nào"
+    return (tam["lat"], tam["lon"]), None
+
+
+def dinh_vi_nguon_phu(dong, doc):
+    """Gán tọa độ cho từng dòng nguồn phụ. Trả về (các điểm, các dòng không định vị được)."""
+    k = doc.khung
+    diem, loi = [], []
+    for r in dong:
+        toa_do, ly_do = None, None
+        if r.get("lat") and r.get("lon"):
+            toa_do = (float(r["lat"]), float(r["lon"]))
+            if not (k[0] - 0.02 <= toa_do[0] <= k[2] + 0.02 and k[1] - 0.02 <= toa_do[1] <= k[3] + 0.02):
+                toa_do, ly_do = None, "tọa độ ghi trong địa chỉ nằm ngoài khu vực"
+        elif r.get("duong_a") and r.get("duong_b"):
+            toa_do, ly_do = tim_nut_giao(doc.nut_theo_ten, r["duong_a"], r["duong_b"])
+        elif r.get("cach_dinh_vi") == "cay_so":
+            ly_do = "ghi theo cây số, chưa định vị được"
+        else:
+            ly_do = "địa chỉ không đủ để định vị"
+        if not toa_do:
+            loi.append({"nguon": r["_nguon"], "dia_chi": r.get("dia_chi", ""), "ly_do": ly_do})
+            continue
+        diem.append({
+            "nguon_ten": r["_nguon"],
+            "ma": hashlib.sha1((r.get("dia_chi", "") + "|" + r.get("don_vi", "")).encode("utf-8")).hexdigest()[:10],
+            "lat": toa_do[0], "lon": toa_do[1],
+            "loai": r.get("loai") if r.get("loai") in UU_TIEN_LOAI else "giam_sat",
+            "huong": None, "gioi_han": None,
+            "vi_tri": "nut_giao" if r.get("duong_a") else "gps",
+            "ghi_chu": r.get("dia_chi", "")[:200],
+        })
+    return diem, loi
 
 
 # ---------------------------------------------------------------- báo cáo độ phủ
@@ -298,14 +404,25 @@ def viet_bao_cao(ket_qua_vung, ngay_osm, luc_chay):
         dong += [f"## {v['ten']}", "",
                  f"- Đường chính có giới hạn tốc độ: **{dp['phan_tram_duong_chinh']}%**",
                  f"- Tất cả loại đường: **{dp['phan_tram_tat_ca']}%**",
-                 f"- Camera lấy từ OSM: {v['so_camera']} (giảm so với hôm trước: {len(v['da_mat'])})",
+                 f"- Camera trong gói: **{v['so_camera']}** (Cao {v['tin_cay'].get('cao', 0)}, "
+                 f"Vừa {v['tin_cay'].get('vua', 0)}, Thấp {v['tin_cay'].get('thap', 0)})",
+                 f"- Nguồn phụ: {v['phu_tong']} dòng, định vị được {v['phu_duoc']}, "
+                 f"chưa định vị được {len(v['phu_loi'])}",
+                 f"- Camera OSM không còn so với hôm trước: {len(v['da_mat'])}",
                  "", "| Loại đường | Tổng km | Km có giới hạn | Tỷ lệ |", "|---|---:|---:|---:|"]
         for d in dp["theo_loai"]:
             ty_le = "" if d["phan_tram"] is None else f"{d['phan_tram']}%"
             dong.append(f"| {d['ten']} | {d['km']} | {d['km_co_gioi_han']} | {ty_le} |")
         if v["da_mat"]:
             dong += ["", "Camera không còn trên OSM (cần xem lại): " + ", ".join(v["da_mat"])]
+        if v["phu_loi"]:
+            dem = {}
+            for l in v["phu_loi"]:
+                dem[l["ly_do"]] = dem.get(l["ly_do"], 0) + 1
+            dong += ["", "Lý do chưa định vị được: " + "; ".join(f"{k}: {n}" for k, n in dem.items())]
         dong.append("")
+    for v in ket_qua_vung:
+        ghi_json(GOC / "bao_cao" / "chua_dinh_vi" / f"{v['ma']}.json", v["phu_loi"])
     (GOC / "bao_cao").mkdir(exist_ok=True)
     (GOC / "bao_cao" / "do_phu_toc_do.md").write_text("\n".join(dong), encoding="utf-8")
 
@@ -382,8 +499,12 @@ def main():
         print(f"== {kv['ten']}", flush=True)
         tep_ra = GOC / "du_lieu" / kv["ma"] / "camera.json"
         cu = (doc_json(tep_ra, {}) or {}).get("camera", [])
-        diem, thong_ke = lay_camera_osm(thu_muc_tinh / f"{kv['ma']}.osm.pbf")
-        camera = gop_va_xuat(diem, cu, hom_nay)
+        phu = doc_nguon_phu(kv["ma"])
+        can_ten = frozenset(chuan_hoa_ten(r[c]) for r in phu for c in ("duong_a", "duong_b") if r.get(c))
+        diem, doc = lay_camera_osm(thu_muc_tinh / f"{kv['ma']}.osm.pbf", can_ten)
+        thong_ke = doc.thong_ke
+        diem_phu, phu_loi = dinh_vi_nguon_phu(phu, doc)
+        camera = gop_va_xuat(diem + diem_phu, cu, hom_nay)
         ma_moi = {c["id"] for c in camera}
         da_mat = sorted(c["id"] for c in cu if c["id"] not in ma_moi and c["id"].startswith("osm-"))
 
@@ -395,14 +516,18 @@ def main():
             "ten": kv["ten"],
             "ten_cu": kv["ten_cu"],
             "so_camera": len(camera),
-            "giay_phep": "Dữ liệu © những người đóng góp OpenStreetMap, giấy phép ODbL",
+            "giay_phep": "Dữ liệu OpenStreetMap © những người đóng góp OpenStreetMap (ODbL); nguồn khác ghi trong trường nguon của từng camera",
             "camera": camera,
         })
         muc_luc.append({"ma": kv["ma"], "ten": kv["ten"], "ten_cu": kv["ten_cu"],
                         "tep": f"du_lieu/{kv['ma']}/camera.json", "sha256": sha,
                         "so_camera": len(camera)})
+        tin_cay = {}
+        for c in camera:
+            tin_cay[c["tin_cay"]] = tin_cay.get(c["tin_cay"], 0) + 1
         bao_cao.append({"ma": kv["ma"], "ten": kv["ten"], "so_camera": len(camera),
-                        "da_mat": da_mat, "do_phu": bang_do_phu(thong_ke)})
+                        "tin_cay": tin_cay, "phu_tong": len(phu), "phu_duoc": len(diem_phu),
+                        "phu_loi": phu_loi, "da_mat": da_mat, "do_phu": bang_do_phu(thong_ke)})
         print(f"   {len(camera)} camera, đường chính có giới hạn: "
               f"{bao_cao[-1]['do_phu']['phan_tram_duong_chinh']}%", flush=True)
 
