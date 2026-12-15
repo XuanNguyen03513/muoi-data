@@ -1,0 +1,627 @@
+[
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Đường Giải Phóng đoạn qua Bệnh Viện Bạch Mai, Hai Bà Trưng,Hà Nội",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "cổng bệnh viện 108,",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Cao tốc Vân Đồn - Móng Cái",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Bệnh Viện 108,Hai Bà Trưng,Hà Nội",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Cao tốc Hạ Long - Vân Đồn",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "20º 51,00' 57,17''N , 105º 34,00' 42,17''E Đường Hồ Chí Minh, Xã Thủy Xuân Tiên, Huyện Chương Mỹ, Thành phố Hà Nội",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Tại km 26+900 đường Đại lộ Thăng Long( Hướng Hà Nội đi Hòa Bình)",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Giảng Võ- PCCC,",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Đường Giải Phóng đoạn qua Bệnh viện Bach Mai,",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "đường Giải Phóng- đoạn qua bệnh viện Bạch Mai,",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Vũ Phạm Hàm - Trung Hòa - Trần Kim Xuyến",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km1+200 đường Làng Văn Hoá (hướng Hoà Bình đi Hà Nội)",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km01+300 Đường Làng Văn Hóa (hướng Hà Nội đi Hòa Bình)",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km 0+600 Cienco5 ( Kiến Hưng, Hà Đông, Hà Nội)",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Võ Chí Công - Nguyễn Hoàng Tôn Tây Hồ, Hà Nội",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Giảng Võ - PCCC, Ba Đình,Hà Nội",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "đường Trần Hưng Đạo đoạn qua Bệnh viện 108,",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Láng Hạ- Láng (Đống Đa, Hà Nội), Phường Láng Hạ, Quận Đống Đa, Thành phố Hà Nội",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Võ Chí Công - Xuân La Tây Hồ, Hà Nội",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Tại km29 + 650 Đường Đại lộ Thăng Long ( Hướng Hà Nội đi Hòa Lạc)",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Xã Đàn - Phạm Ngọc Thạch,",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Vành đai 3 trên cao- lối lên Khuất Duy Tiến, hướng Thanh Trì- Mai Dịch,",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Xã Đàn - Phạm Ngọc Thạch,Đống Đa,Hà Nội",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Tại Km 29+650 Đường Đại lộ Thăng Long( Hướng Hà Nội đi Hòa Bình)",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Đường Trần Hưng Đạo- cổng Bệnh viện 108, Phường Bạch Đằng, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km 0+700 Cienco 5 (Kiến Hưng, Hà Đông, Hà Nội )",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Đường Giải Phóng đoạn qua Bệnh Viện Bạch Mai (Hai Bà Trưng - Hà Nội), Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "ĐT 636",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km 67+300 đường ô tô cao tốc Hà Nội - Hải Phòng, hướng Hà Nội - Hải Phòng",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km 1+300 Cienco 5 ( Phú Lương, Hà Đông, Hà Nội)",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km0+500 Cienco5, Kiến Hưng, Hà Đông, Hà Nội",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Giảng Võ - PCCC, Phường Giảng Võ, Quận Ba Đình, Thành phố Hà Nội",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "15 Phạm Hùng - Mỹ Đình 2,Nam Từ Liêm,Hà Nội",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km01+300 đường Làng văn hoá (hướng Hoà Bình đi Hà Nội",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km 00+500 Đường Cienco5, Kiến Hưng, Hà Đông, Hà Nội",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Tại Km 26+950 Đường Đại lộ Thăng Long( Hướng Hà Nội đi Hòa Bình).",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "đường Trần Hưng Đạo đoạn qua cổng bệnh viện 108,",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Đường Giải Phóng đoạn qua Bệnh Viện Bạch Mai, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Đường Trần Phú đoan qua cổng Bệnh viện Xanh Pôn, Phường Điện Biên, Quận Ba Đình, Thành phố Hà Nội",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "tại Km 26 + 900 Đường Đại lộ Thăng Long ( Hướng Hà Nội đi Hòa Lạc)",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Núi Trúc - Kim Mã (Ba Đình, Hà Nội), Phường Kim Mã, Quận Ba Đình, Thành phố Hà Nội",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Nguyễn Thái Học - Trịnh Hoài Đức Ba Đình, Hà Nội",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Tại km08+900 đường Hòa Lạc - Hòa Bình ( Hướng Hòa Bình đi Hà Nội)",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Đường Giải Phóng đoạn qua Bệnh Viện Bạch Mai, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Tại Km 414+900 Đường Hồ Chí Minh( Hướng Xuân Mai đi Sơn Tây).",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "km4 cao tốc Hà Nội - Hải Phòng",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Thái Hà - Chùa Bộc, Đống Đa,Hà Nội",
+  "ly_do": "hai đường không cắt nhau trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Giảng Võ- Phòng cháy chữa cháy,",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Cao tốc Hà Nội - Lào Cai3",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Giảng Võ - Ba Đình,",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Giảng Võ - PCCC,",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Phố Huế - Trần Khát Chân - Hai Bà Trưng -Hà Nội",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Hà Nội",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km0+500 Đường Trục Phía Nam ( Cienco 5 ), Phường Kiến Hưng, Quận Hà Đông, Thành phố Hà Nội",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Võ Chí Công- Xuân La (Tây Hồ, Hà Nội), Phường Xuân La, Quận Tây Hồ, Thành phố Hà Nội",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "km10+500 cao tốc Hà Nội - Hải Phòng",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Phạm Hùng - Mễ Trì (Dương Đình Nghệ đi Mễ Trì),",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km 8+700m,",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km 96 cao tốc Bắc Giang - Lạng Sơn",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km 86 đường ô tô cao tốc Hà Nội - Hải Phòng, hướng Hà Nội - Hải Phòng",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "bệnh viện 108, Phường Bạch Đằng, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Phố Giáp Nhất (hướng ra đường Nguyễn Trãi), Thanh Xuân, Hà Nội",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km01+250 Đường Làng Văn Hóa (hướng Hà Nội đi Hòa Bình)",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "BRT - Tố Hữu - Mỗ Lao,Hà Đông, Hà Nội",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km 0+680 đường trục phía nam (Cienco5), Phường Kiến Hưng, Quận Hà Đông, Thành phố Hà Nội",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "4 Hà Nội - Hải Phòng",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "cổng Bệnh viện 108, Phường Bạch Đằng, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Tại km416+800 Đường Hồ Chí Minh(Hướng Hòa Lạc đi Xuân Mai).",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km 74 cao tốc Hà Nội - Hải phòng",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Tại Km01+250 Đường Làng văn hóa( Hướng Hà Nội đi Hòa Bình).",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km 29+670m Đường Đại lộ Thăng Long hướng Hà Nội đi Hòa Lạc",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Thái Hà- Chùa Bộc, Phường Quang Trung, Quận Đống Đa, Thành phố Hà Nội",
+  "ly_do": "hai đường không cắt nhau trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km 2+ 500 Đại lộ Thăng Long, Hà Nội",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km 87 đường ô tô cao tốc Bắc Giang - Lạng Sơn, hướng Lạng Sơn - Bắc Giang",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Giảng Võ- PCCC, Quận Ba Đình, Thành phố Hà Nội",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km 03 đường ô tô cao tốc Hà Nội - Hải Phòng, hướng Hà Nội - Hải Phòng",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km8+700",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km 0+600 Cienco 5 (Kiến Hưng, Hà Đông, Hà Nội)",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "km 0+600 Đường Cienco 5 - Kiến Hưng - Hà Đông - Hà Nội",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Giảng Võ- Phòng cháy chữa cháy, Phường Giảng Võ, Quận Ba Đình, Thành phố Hà Nội",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Đường Trần Hưng Đạo đoạn qua Bệnh viện 108, Hai Bà Trưng, Hà Nội",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km 02+500 đường ô tô cao tốc Hà Nội - Hải Phòng, hướng Hải Phòng - Hà Nội",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Tại km29+650 đường Đại lộ Thăng Long( Hướng Hà Nội đi Hòa Bình)",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Đường Giải Phóng đoạn qua Bệnh Viện Bạch Mai",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "9+550 Hà Nội - Hải Phòng",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Võ Chí Công - Nguyễn Hoàng Tôn (Tây Hồ, Hà Nội), Xã Đức Giang, Huyện Hoài Đức, Thành phố Hà Nội",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Hà Nôi",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km 02 đường ô tô cao tốc Hà Nội - Hải Phòng, hướng Hà Nội - Hải Phòng",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Tại km 29+650 Đường Đại lộ Thăng Long( Hướng Hà Nội đi Hòa Bình).",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Bệnh Viện 108",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Giảng Võ - La Thành,Ba Đình,Hà Nội",
+  "ly_do": "hai đường không cắt nhau trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km 87 đường ô tô cao tốc Hà Nội - Hải Phòng, hướng Hà Nội - Hải Phòng",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km 01+250 Đường Làng Văn Hóa (hướng Hà Nội đi Hòa Bình)",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Tại Km08+900 Đường Hòa Lạc - Hòa Bình( Hướng Hòa Bình đi Hà Nội).",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km 29+700m đường Đại lộ Thăng Long hướng Hà Nội đi Hòa Lạc",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "15 Phạm Hùng,",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km 415+800m Đường Hồ Chí Minh",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km 74, cao tốc Bắc Giang - Lạng Sơn",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "BRT- Tố Hữu - Mỗ Lao,",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "km 102 cao tốc Hà Nội - Hải Phòng, hướng Hà Nội - Hải Phòng",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Tại Km 07+300 Đường Hòa Lạc - Hòa Bình( Hướng Hòa Bình đi Hà Nội).",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Giảng Võ - La Thành,Đống Đa, Hà Nội",
+  "ly_do": "hai đường không cắt nhau trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Lê Văn Lương - Hoàng Đạo Thuý- Thanh Xuân- Hà Nội",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Tại Km 08+900 Đường Hòa Lạc - Hòa Bình( Hướng Hà Nội đi Hòa Bình).",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Vành đai 3 trên cao - Lối xuống Trần Duy Hưng, hướng Thanh Trì - Mai Dịch,",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Tràng Thi- Cửa Nam,",
+  "ly_do": "hai đường không cắt nhau trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km 75 đường ô tô cao tốc Bắc Giang - Lạng Sơn, hướng Bắc Giang - Lạng Sơn",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Xã Đàn - Phạm Ngọc Thạch, Phường Phương Liên, Quận Đống Đa, Thành phố Hà Nội",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km 0+500 ĐTPN Đường Cienco5, Kiến Hưng- Hà Đông- Hà Nội",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "đường Trần Hưng Đạo đoạn qua cổng bệnh viện 108, Phường Bạch Đằng, Quận Hai Bà Trưng, Thành phố Hà Nội",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Tại km08+00 đường Hòa Lạc - Hòa Bình ( Hướng Hòa Bình đi Hà Nội)",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km 03+400 đường ô tô cao tốc Hà Nội - Hải Phòng, hướng Hà Nội - Hải Phòng",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Giảng Võ - PCCC",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Tại km 26+900 Đường Đại lộ Thăng Long( Hướng Hà Nội đi Hòa Bình).",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km 66 đường ô tô cao tốc Bắc Giang - Lạng Sơn, hướng Bắc Giang - Lạng Sơn",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "20º 51,00' 57,68'N , 105º 34,00' 42,78\"E Đường Hồ Chí Minh, Xã Thủy Xuân Tiên, Huyện Chương Mỹ, Thành phố Hà Nội",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Tọa độ GPS: N 20° 51' 71,02'' E 105° 34' 42,74'' đường Hồ Chí Minh, Xã Thủy Xuân Tiên, Huyện Chương Mỹ, Thành phố Hà Nội",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Lê Văn Lương, Hoàng Đạo Thuý,",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Tại Km01+450 Đường Làng văn hóa( Hướng Hòa Bình đi Hà Nội).",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km8 + 848 Đường gom Đại lộ Thăng Long ( Cầu chui dân sinh số 3)",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Tại km08+700 đường Hòa Lạc - Hòa Bình (Hướng Hà Nội đi Hòa Bình)",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Đường Trần Hưng Đạo- cổng bệnh viện 108,",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km29+700, Đại lộ Thăng Long",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "15 Phạm Hùng - Mỹ Đình 2, Phường Mễ Trì, Quận Nam Từ Liêm, Thành phố Hà Nội",
+  "ly_do": "không thấy tên đường trên bản đồ"
+ },
+ {
+  "nguon": "kiemtraphatnguoi",
+  "dia_chi": "Km56, Cao tốc Hà Nội - Thái Nguyên",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ }
+]

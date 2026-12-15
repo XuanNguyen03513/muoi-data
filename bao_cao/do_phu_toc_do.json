@@ -1,11 +1,644 @@
 {
- "cap_nhat_luc": "2026-12-16T02:00+07:00",
+ "cap_nhat_luc": "2026-12-16T02:56+07:00",
  "du_lieu_osm_ngay": "2026-12-14T21:21:21Z",
  "khu_vuc": [
   {
    "ma": "ha-noi",
    "ten": "Thành phố Hà Nội",
-   "so_camera": 9,
+   "so_camera": 36,
+   "tin_cay": {
+    "vua": 1,
+    "thap": 35
+   },
+   "phu_tong": 226,
+   "phu_duoc": 101,
+   "phu_loi": [
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Giải Phóng đoạn qua Bệnh Viện Bạch Mai, Hai Bà Trưng,Hà Nội",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "cổng bệnh viện 108,",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Cao tốc Vân Đồn - Móng Cái",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Bệnh Viện 108,Hai Bà Trưng,Hà Nội",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Cao tốc Hạ Long - Vân Đồn",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "20º 51,00' 57,17''N , 105º 34,00' 42,17''E Đường Hồ Chí Minh, Xã Thủy Xuân Tiên, Huyện Chương Mỹ, Thành phố Hà Nội",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại km 26+900 đường Đại lộ Thăng Long( Hướng Hà Nội đi Hòa Bình)",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Giảng Võ- PCCC,",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Giải Phóng đoạn qua Bệnh viện Bach Mai,",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Giải Phóng- đoạn qua bệnh viện Bạch Mai,",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Vũ Phạm Hàm - Trung Hòa - Trần Kim Xuyến",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km1+200 đường Làng Văn Hoá (hướng Hoà Bình đi Hà Nội)",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km01+300 Đường Làng Văn Hóa (hướng Hà Nội đi Hòa Bình)",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 0+600 Cienco5 ( Kiến Hưng, Hà Đông, Hà Nội)",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Võ Chí Công - Nguyễn Hoàng Tôn Tây Hồ, Hà Nội",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Giảng Võ - PCCC, Ba Đình,Hà Nội",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Trần Hưng Đạo đoạn qua Bệnh viện 108,",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Láng Hạ- Láng (Đống Đa, Hà Nội), Phường Láng Hạ, Quận Đống Đa, Thành phố Hà Nội",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Võ Chí Công - Xuân La Tây Hồ, Hà Nội",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại km29 + 650 Đường Đại lộ Thăng Long ( Hướng Hà Nội đi Hòa Lạc)",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Xã Đàn - Phạm Ngọc Thạch,",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Vành đai 3 trên cao- lối lên Khuất Duy Tiến, hướng Thanh Trì- Mai Dịch,",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Xã Đàn - Phạm Ngọc Thạch,Đống Đa,Hà Nội",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại Km 29+650 Đường Đại lộ Thăng Long( Hướng Hà Nội đi Hòa Bình)",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Trần Hưng Đạo- cổng Bệnh viện 108, Phường Bạch Đằng, Quận Hai Bà Trưng, Thành phố Hà Nội",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 0+700 Cienco 5 (Kiến Hưng, Hà Đông, Hà Nội )",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Giải Phóng đoạn qua Bệnh Viện Bạch Mai (Hai Bà Trưng - Hà Nội), Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "ĐT 636",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 67+300 đường ô tô cao tốc Hà Nội - Hải Phòng, hướng Hà Nội - Hải Phòng",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 1+300 Cienco 5 ( Phú Lương, Hà Đông, Hà Nội)",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km0+500 Cienco5, Kiến Hưng, Hà Đông, Hà Nội",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Giảng Võ - PCCC, Phường Giảng Võ, Quận Ba Đình, Thành phố Hà Nội",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "15 Phạm Hùng - Mỹ Đình 2,Nam Từ Liêm,Hà Nội",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km01+300 đường Làng văn hoá (hướng Hoà Bình đi Hà Nội",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 00+500 Đường Cienco5, Kiến Hưng, Hà Đông, Hà Nội",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại Km 26+950 Đường Đại lộ Thăng Long( Hướng Hà Nội đi Hòa Bình).",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Trần Hưng Đạo đoạn qua cổng bệnh viện 108,",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Giải Phóng đoạn qua Bệnh Viện Bạch Mai, Quận Hai Bà Trưng, Thành phố Hà Nội",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Trần Phú đoan qua cổng Bệnh viện Xanh Pôn, Phường Điện Biên, Quận Ba Đình, Thành phố Hà Nội",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "tại Km 26 + 900 Đường Đại lộ Thăng Long ( Hướng Hà Nội đi Hòa Lạc)",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Núi Trúc - Kim Mã (Ba Đình, Hà Nội), Phường Kim Mã, Quận Ba Đình, Thành phố Hà Nội",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Nguyễn Thái Học - Trịnh Hoài Đức Ba Đình, Hà Nội",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại km08+900 đường Hòa Lạc - Hòa Bình ( Hướng Hòa Bình đi Hà Nội)",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Giải Phóng đoạn qua Bệnh Viện Bạch Mai, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại Km 414+900 Đường Hồ Chí Minh( Hướng Xuân Mai đi Sơn Tây).",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km4 cao tốc Hà Nội - Hải Phòng",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Thái Hà - Chùa Bộc, Đống Đa,Hà Nội",
+     "ly_do": "hai đường không cắt nhau trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Giảng Võ- Phòng cháy chữa cháy,",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Cao tốc Hà Nội - Lào Cai3",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Giảng Võ - Ba Đình,",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Giảng Võ - PCCC,",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Phố Huế - Trần Khát Chân - Hai Bà Trưng -Hà Nội",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Hà Nội",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km0+500 Đường Trục Phía Nam ( Cienco 5 ), Phường Kiến Hưng, Quận Hà Đông, Thành phố Hà Nội",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Võ Chí Công- Xuân La (Tây Hồ, Hà Nội), Phường Xuân La, Quận Tây Hồ, Thành phố Hà Nội",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km10+500 cao tốc Hà Nội - Hải Phòng",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Phạm Hùng - Mễ Trì (Dương Đình Nghệ đi Mễ Trì),",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 8+700m,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 96 cao tốc Bắc Giang - Lạng Sơn",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 86 đường ô tô cao tốc Hà Nội - Hải Phòng, hướng Hà Nội - Hải Phòng",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "bệnh viện 108, Phường Bạch Đằng, Quận Hai Bà Trưng, Thành phố Hà Nội",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Phố Giáp Nhất (hướng ra đường Nguyễn Trãi), Thanh Xuân, Hà Nội",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km01+250 Đường Làng Văn Hóa (hướng Hà Nội đi Hòa Bình)",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "BRT - Tố Hữu - Mỗ Lao,Hà Đông, Hà Nội",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 0+680 đường trục phía nam (Cienco5), Phường Kiến Hưng, Quận Hà Đông, Thành phố Hà Nội",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "4 Hà Nội - Hải Phòng",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "cổng Bệnh viện 108, Phường Bạch Đằng, Quận Hai Bà Trưng, Thành phố Hà Nội",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại km416+800 Đường Hồ Chí Minh(Hướng Hòa Lạc đi Xuân Mai).",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 74 cao tốc Hà Nội - Hải phòng",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại Km01+250 Đường Làng văn hóa( Hướng Hà Nội đi Hòa Bình).",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 29+670m Đường Đại lộ Thăng Long hướng Hà Nội đi Hòa Lạc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Thái Hà- Chùa Bộc, Phường Quang Trung, Quận Đống Đa, Thành phố Hà Nội",
+     "ly_do": "hai đường không cắt nhau trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 2+ 500 Đại lộ Thăng Long, Hà Nội",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 87 đường ô tô cao tốc Bắc Giang - Lạng Sơn, hướng Lạng Sơn - Bắc Giang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Giảng Võ- PCCC, Quận Ba Đình, Thành phố Hà Nội",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 03 đường ô tô cao tốc Hà Nội - Hải Phòng, hướng Hà Nội - Hải Phòng",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km8+700",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 0+600 Cienco 5 (Kiến Hưng, Hà Đông, Hà Nội)",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 0+600 Đường Cienco 5 - Kiến Hưng - Hà Đông - Hà Nội",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Giảng Võ- Phòng cháy chữa cháy, Phường Giảng Võ, Quận Ba Đình, Thành phố Hà Nội",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Trần Hưng Đạo đoạn qua Bệnh viện 108, Hai Bà Trưng, Hà Nội",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 02+500 đường ô tô cao tốc Hà Nội - Hải Phòng, hướng Hải Phòng - Hà Nội",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại km29+650 đường Đại lộ Thăng Long( Hướng Hà Nội đi Hòa Bình)",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Giải Phóng đoạn qua Bệnh Viện Bạch Mai",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "9+550 Hà Nội - Hải Phòng",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Võ Chí Công - Nguyễn Hoàng Tôn (Tây Hồ, Hà Nội), Xã Đức Giang, Huyện Hoài Đức, Thành phố Hà Nội",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Hà Nôi",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 02 đường ô tô cao tốc Hà Nội - Hải Phòng, hướng Hà Nội - Hải Phòng",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại km 29+650 Đường Đại lộ Thăng Long( Hướng Hà Nội đi Hòa Bình).",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Bệnh Viện 108",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Giảng Võ - La Thành,Ba Đình,Hà Nội",
+     "ly_do": "hai đường không cắt nhau trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 87 đường ô tô cao tốc Hà Nội - Hải Phòng, hướng Hà Nội - Hải Phòng",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 01+250 Đường Làng Văn Hóa (hướng Hà Nội đi Hòa Bình)",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại Km08+900 Đường Hòa Lạc - Hòa Bình( Hướng Hòa Bình đi Hà Nội).",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 29+700m đường Đại lộ Thăng Long hướng Hà Nội đi Hòa Lạc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "15 Phạm Hùng,",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 415+800m Đường Hồ Chí Minh",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 74, cao tốc Bắc Giang - Lạng Sơn",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "BRT- Tố Hữu - Mỗ Lao,",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 102 cao tốc Hà Nội - Hải Phòng, hướng Hà Nội - Hải Phòng",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại Km 07+300 Đường Hòa Lạc - Hòa Bình( Hướng Hòa Bình đi Hà Nội).",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Giảng Võ - La Thành,Đống Đa, Hà Nội",
+     "ly_do": "hai đường không cắt nhau trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Lê Văn Lương - Hoàng Đạo Thuý- Thanh Xuân- Hà Nội",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại Km 08+900 Đường Hòa Lạc - Hòa Bình( Hướng Hà Nội đi Hòa Bình).",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Vành đai 3 trên cao - Lối xuống Trần Duy Hưng, hướng Thanh Trì - Mai Dịch,",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tràng Thi- Cửa Nam,",
+     "ly_do": "hai đường không cắt nhau trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 75 đường ô tô cao tốc Bắc Giang - Lạng Sơn, hướng Bắc Giang - Lạng Sơn",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Xã Đàn - Phạm Ngọc Thạch, Phường Phương Liên, Quận Đống Đa, Thành phố Hà Nội",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 0+500 ĐTPN Đường Cienco5, Kiến Hưng- Hà Đông- Hà Nội",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Trần Hưng Đạo đoạn qua cổng bệnh viện 108, Phường Bạch Đằng, Quận Hai Bà Trưng, Thành phố Hà Nội",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại km08+00 đường Hòa Lạc - Hòa Bình ( Hướng Hòa Bình đi Hà Nội)",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 03+400 đường ô tô cao tốc Hà Nội - Hải Phòng, hướng Hà Nội - Hải Phòng",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Giảng Võ - PCCC",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại km 26+900 Đường Đại lộ Thăng Long( Hướng Hà Nội đi Hòa Bình).",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 66 đường ô tô cao tốc Bắc Giang - Lạng Sơn, hướng Bắc Giang - Lạng Sơn",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "20º 51,00' 57,68'N , 105º 34,00' 42,78\"E Đường Hồ Chí Minh, Xã Thủy Xuân Tiên, Huyện Chương Mỹ, Thành phố Hà Nội",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tọa độ GPS: N 20° 51' 71,02'' E 105° 34' 42,74'' đường Hồ Chí Minh, Xã Thủy Xuân Tiên, Huyện Chương Mỹ, Thành phố Hà Nội",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Lê Văn Lương, Hoàng Đạo Thuý,",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại Km01+450 Đường Làng văn hóa( Hướng Hòa Bình đi Hà Nội).",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km8 + 848 Đường gom Đại lộ Thăng Long ( Cầu chui dân sinh số 3)",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại km08+700 đường Hòa Lạc - Hòa Bình (Hướng Hà Nội đi Hòa Bình)",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Trần Hưng Đạo- cổng bệnh viện 108,",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km29+700, Đại lộ Thăng Long",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "15 Phạm Hùng - Mỹ Đình 2, Phường Mễ Trì, Quận Nam Từ Liêm, Thành phố Hà Nội",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km56, Cao tốc Hà Nội - Thái Nguyên",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    }
+   ],
    "da_mat": [],
    "do_phu": {
     "theo_loai": [
@@ -74,6 +707,461 @@
    "ma": "tuyen-quang",
    "ten": "Tỉnh Tuyên Quang",
    "so_camera": 0,
+   "tin_cay": {},
+   "phu_tong": 90,
+   "phu_duoc": 0,
+   "phu_loi": [
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 119+700 đường Quốc lộ số 2 thuộc xã Đội Bình, huyện Yên Sơn, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km287+150,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đèn đỏ trục đường Trần Phú - Tổ 5",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "KLM287+150",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 161+600 đường Quốc lộ số 2 thuộc xã Thái Hòa, huyện Hàm Yên, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Võ Chí Công, tổ 13,",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 01+800 Quốc lộ 34 Hà Giang - Bắc Mê thuộc tổ 01,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Chiến Thắng Sông Lô, P.Tân Quang, TP.Tuyên Quang",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 05+700 Quốc lộ 4C Hà Giang - Quản Bạ thuộc tổ 9,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "KM287+150 QL2 Hà Nội - Hà Giang,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đèn đỏ trục đường Nguyễn Thái Học, Tổ 8, P.Trần Phú, Phường Trần Phú, Thành phố Hà Giang, Tỉnh Hà Giang",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại Km146+200 Quốc lộ 2, thuộc thôn Phố Lang Quán, xã Thắng Quân, huyện Yên Sơn, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km287+150 Quốc lộ 2 Hà Nội - Hà Giang,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 119+800 Quốc lộ 2 thuộc thị trấn Tân Bình, huyện Yên Sơn, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 53 Quốc lộ 2C thuộc xã Sơn Nam, huyện Sơn Dương, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "147+200",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Trục đường Nguyễn Trãi (KM0),",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 03+800 Quốc lộ 4C Hà Giang - Quản Bạ thuộc tổ 6,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại Km 147+200 đường Quốc lộ 2 thuộc TDP Trầm Ân, TT Yên Sơn, huyện Yên Sơn, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Trục đường Nguyễn Thái Học - TP Hà Giang (Cổng Đài Truyền Hình),",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 03+800 Quốc Lộ 4C Tổ 6,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 60 Quốc lộ 2 Hà Giang - Tuyên Quang thuộc, Thị trấn Việt Quang, Huyện Bắc Quang, Tỉnh Hà Giang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 53 đường Quốc lộ số 2C thuộc xã Sơn Nam, huyện Sơn Dương, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 03+900 Quốc Lộ 4C,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "147+200, Quốc lộ 2 Địa bàn Tỉnh Tuyên Quang Từ Km 139 Đến Km 179",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 03+900 Quốc lộ 4C Hà Giang-Đồng Văn thuộc tổ 6,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 175 + 310, đường Quốc lộ 2 (Hà Nội - Hà Giang), thuộc Tổ dân phố Tân Yên, Thị trấn Tân Yên, Huyện Hàm Yên, Tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại km 147+200, Quốc lộ 2 Địa bàn Tỉnh Tuyên Quang Từ Km 139 Đến Km 151",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 162 Quốc lộ 2,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 227+400 Quốc lộ 37 thuộc xã Phú Lâm, huyện Yên Sơn, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Trục đường nguyễn Trãi - Tổ 10 phường Nguyễn Trãi - TP Hà Giang",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 175 + 487, đường Quốc lộ 2 (Hà Nội - Hà Giang), thuộc Tổ dân phố Tân Trung, Thị trấn Tân Yên, Huyện Hàm Yên, Tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 81+200 Quốc lộ 2 Hà Giang - Tuyên Quang thuộc,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 62+400 Quốc Lộ 2,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "KM287+150 QL2 Hà Nội - Hà Giang, Phường Nguyễn Trãi, Thành phố Hà Giang, Tỉnh Hà Giang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 243+900, Quốc lộ 3B, Thị trấn Vĩnh Lộc, Huyện Chiêm Hóa, Tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km147+200 đường Quốc lộ 2, thị trấn Yên Sơn, huyện Yên Sơn, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đại lộ Hữu Nghị, thôn Lâm Đồng, xã Phương Thiện, Xã Phương Thiện, Thành phố Hà Giang, Tỉnh Hà Giang",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại Km145+700 đường Quốc lộ 2 thuộc thôn phố Lang Quán, xã Thắng Quân, huyện Yên Sơn, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Thôn Cầu Mè, Xã Phương Thiện, Thành phố Hà Giang, Tỉnh Hà Giang",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 03+800 Quốc lộ 4C,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 03+850 Quốc lộ 4C Hà Giang - Quản Bạ thuộc tổ 6,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 84+400 Quốc lộ 2 thuộc,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 185+700 thuộc tổ dân phố Tân Bắc, thị trấn Sơn Dương, huyện Sơn Dương, tỉnh Tuyên Quang, Quốc lộ 37 Địa bàn Tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 162 Quốc lộ 2, Xã Thái Hòa, Huyện Hàm Yên, Tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 84+800 Quốc lộ 2 Hà Giang - Tuyên Quang thuộc,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 161+600 Quốc lộ 2 Hà Nội- Hà Giang thuộc thôn Làng Mãn 2, xã Thái Hòa, huyện Hàm Yên, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 175 + 293, đường Quốc lộ 2 (Hà Nội - Hà Giang), thuộc Tổ dân phố Tân Yên,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 147 Quốc lộ 2, thuộc thị trấn Yên Sơn, huyện Yên Sơn, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 161+600 Quốc lộ 2 Hà Nội- Hà Giang thuộc xã Thái Hòa, huyện Hàm Yên, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đèn đỏ trục đường Minh Khai, Phường Minh Khai, Thành phố Hà Giang, Tỉnh Hà Giang",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 145 + 700 Đường Quốc lộ 2 thuộc thôn Phố Lang Quán, xã Thắng Quân, huyện Yên Sơn, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 58+200 Quốc lộ 2 Hà Giang - Tuyên Quang thuộc,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại Km 145+700 đường Quốc lộ 2 thuộc thôn phố Lang Quán, xã Thắng Quân, huyện Yên Sơn, tỉnh Tuyên Quang.",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 146 đường QL2 thuộc TT Yên Sơn, huyện Yên Sơn, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường 17 tháng 8, Phường Phan Thiết, TP.Tuyên Quang",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 53 đường Quốc lộ số 2C thuộc thôn Cầu Bâm, xã Sơn Nam, huyện Sơn Dương, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 243+900 Ql 3B, thuộc tổ Vĩnh Thịnh,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 119+700 Quốc lộ 2 thuộc xã Đội Bình, huyện Yên Sơn, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 62+400 Quốc lộ 2 thuộc,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km147 đường Quốc lộ 2, thuộc thị trấn Yên Sơn, huyện Yên Sơn, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 05+750 Quốc lộ 4C Hà Giang - Quản Bạ thuộc tổ 9,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại Km 146+200 đường Quốc lộ 2 thuộc tổ dân phố Phố Lang Quán, thị trấn Yên Sơn, huyện Yên Sơn, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 03+750 Quốc lộ 4C Hà Giang - Quản Bạ thuộc tổ 6,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại Km 145+700 đường Quốc lộ 2 thuộc tổ dân phố Phố Lang Quán, thị trấn Yên Sơn, huyện Yên Sơn, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 62+800 Quốc lộ 2 Hà Giang - Tuyên Quang thuộc,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 119+600 đường Quốc lộ 2,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 147+200 đường QL 2 thuộc Thị trấn Yên Sơn, huyện Yên Sơn, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Trường Chinh, Phường Ỷ La, TP.Tuyên Quang",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 147+200, Quốc lộ 2 Địa bàn Tỉnh Tuyên Quang Từ Km 139 Đến Km 179",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 161+400m đường Quốc lộ số 2 thuộc xã Thái Hòa, huyện Hàm Yên, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 145+700 đường Quốc lộ số 2 thuộc xã Thắng Quân, huyện Yên Sơn, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại Km146+200 đường Quốc lộ 2 thuộc thôn phố Lang Quán, xã Thắng Quân, huyện Yên Sơn, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 62+800 Quốc lộ 2 Hà Giang - Tuyên Quang thuộc, Thị trấn Việt Quang, Huyện Bắc Quang, Tỉnh Hà Giang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Võ Chí Công, Phường An Tường, Thành phố Tuyên Quang, Tỉnh Tuyên Quang",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 243+900 Quốc Lộ 3B,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 119+600 Quốc lộ 2,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km147+100 Quốc lộ 2, thuộc TT Yên Sơn, huyện Yên Sơn, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km147+200 đường Quốc lộ 2, thuộc thị trấn Yên Sơn, huyện Yên Sơn, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại Km146+200 Quốc lộ 2, thuộc thôn Phố Lang Quán, thị trấn Yên Sơn, huyện Yên Sơn, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km147+200, Quốc lộ 2 Địa bàn Tỉnh Tuyên Quang Từ Km 139 Đến Km 179",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "tại Km 147 + 100 đường Quốc lộ 2, thuộc TDP Trầm Ân, TT Yên Sơn, huyện Yên Sơn, tỉnh Tuyên Quang.",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 119+700 Quốc lộ 2 thuộc thị trấn Tân Bình, huyện Yên Sơn, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Phạm Văn Đồng, P.Hưng Thành, TP.Tuyên Quang",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại Km 146+200 đường Quốc lộ 2 thuộc thôn Phố Lang Quán, thị trấn Yên Sơn, huyện Yên Sơn, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 175 + 332, đường Quốc lộ 2 (Hà Nội - Hà Giang), thuộc Tổ dân phố Tân Yên,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Võ Chí Công",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 147+100 đường QL2, thuộc TT Yên Sơn, huyện Yên Sơn, tỉnh Tuyên Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Tân Trào",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 84+400 Quốc lộ 2 Hà Giang - Tuyên Quang thuộc,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    }
+   ],
    "da_mat": [],
    "do_phu": {
     "theo_loai": [
@@ -141,7 +1229,2104 @@
   {
    "ma": "phu-tho",
    "ten": "Tỉnh Phú Thọ",
-   "so_camera": 0,
+   "so_camera": 3,
+   "tin_cay": {
+    "thap": 3
+   },
+   "phu_tong": 422,
+   "phu_duoc": 4,
+   "phu_loi": [
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Đoàn Kết-Tiên Cát-Việt Trì-Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km16+200, đường Tô Đức Thắng,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km38+120",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km92",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Lạc Hồng, Liên Bảo, Vĩnh Yên, Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Trường Chinh - Vân Phú - Việt Trì - Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Cù Chính Lan, tổ 5, phường Phương Lâm, TP Hoà Bình, tỉnh Hoà Bình.",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 4+490 QL2A - Việt Trì đi BOT Quất Lưu",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km92, Quốc lộ 70B",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 15+300 ql2 vĩnh phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 1+500, QL32c, đường tránh thành phố Việt Trì, phố Hồng Hà 1,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Nguyễn Tất Thành, Phường Vân Phú, Thành phố Việt Trì, Tỉnh Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km28+790 QL2 - Hà Nội đi Vĩnh Phúc, Phường Khai Quang, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường hùng vương, Vân Phú, Việt Trì, Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 80+400m Ql6",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Ngã Tư giao nhau giữa đường Quốc lộ 2 và đường Trường chinh, Vân Phú-Việt Trì -Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Nguyễn Tất Thành, phường Vân Phú, thành phố Việt Trì, tỉnh Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Trường Chinh, phường Vân Phú, Thành Phố Việt Trì, tỉnh Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Quốc Lộ 2 -Vân Phú -Việt Trì-Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 500 Đường Hồ Chí Minh",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Tôn Đức Thắng giao đường Ngô Gia Tự, Phường Khai Quang, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường hùng vương - Tiên cát - việt trì - phú thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km39+350",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 493+200m Đường Hồ Chí Minh",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Quốc Lộ 2 -Vân Cơ -Việt Trì -Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Trường Chinh, Vân Phú, Việt Trì, Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Hùng Vương, phường Vân Cơ, Việt Trì, tỉnh Phú Thọ .",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km68+300m",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "22+200, Quốc lộ 2C Địa bàn Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 493+200m, Tuyến đường Hồ Chí Minh Địa bàn Tỉnh Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km0+930 QL2A - BOT Quất Lưu đi Việt Trì",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Ngã 5 bưu điện Tân Thịnh, Phường Tân Thịnh, Thành phố Hòa Bình, Tỉnh Hoà Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 0+930 QL2A BOT Quất Lưu đi Việt Trì, Bình Xuyên, Vĩnh Phúc, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 64+100, P.Kỳ Sơn, TP.Hòa Bình, Quốc lộ 6A Địa bàn Tỉnh Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Quốc lộ 2A Địa bàn Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Nguyễn Tất Thành giao đường Chu Văn An, Phường Liên Bảo, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 489+700m( TT Hàng Trạm- Yên Thủy)",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 16+500m Đường Hòa lạc- Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km4+490 QL2A - Việt Trì đi BOT Quất Lưu, Bình Xuyên, Vĩnh Phúc, Quốc lộ 2A Địa bàn Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 0+930 QL2A - BOT Quất Lưu đi Việt Trì",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "KM4+490 QL2A - VIỆT TRÌ ĐI BOT QUẤT LƯU, BÌNH XUYÊN, VĨNH PHÚC, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Nguyễn Tất Thành giao đường Ngô Gia Tự, Phường Liên Bảo, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "tại Km2+640 đường Nguyễn Tất Thành, Phường Liên Bảo, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 68+200m Ql6",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km91+800 Quốc lộ 12B",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường tuyến 2A, Tổ 6, Phường Quỳnh Lâm, Thành phố Hoà Bình, Hoà Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 2+ 070 Đ. Nguyễn Tất Thành - ngã 4 ốc vít đi Siêu thị HC, Phường Khai Quang, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 42+900m Ql6",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "tọa độ N21°31'11.89''; E105°59'85.43'', đường Lý Thái Tổ, Phường Đống Đa, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 28+ 790",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 47+300 Ql 2D, Phường Thanh Vinh, Thị xã Phú Thọ, Tỉnh Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đ. Lý Thái Tổ - Cầu vượt Sông Hồng đi Agribank,, Phường Khai Quang, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 28+790 QL2 Hà Nội Đi Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km493+200 Đường Hồ Chí Minh thuộc Lạc Thịnh - Yên Thuỷ - Hoà Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 489+700m, TT.Hàng Trạm, H.Yên Thủy, T.Hòa Bình, Tuyến đường Hồ Chí Minh Địa bàn Tỉnh Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 0+930 QL2A-BOT Quất Lưu đi Việt Trì",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường quốc lộ 32 C,",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Lê Xoay - Vĩnh yên - Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 47+300 Quốc Lộ 2D, Thanh Vinh, TX Phú Thọ, Phú Thọ, Phường Thanh Vinh, Thị xã Phú Thọ, Tỉnh Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Tây Tiến, phường Thái Bình, TP Hoà Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Quốc lộ 2C Địa bàn Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 4+490 QL2A- Việt Trì đi BOT Quất Lưu, Bĩnh Xuyên, Vĩnh Phúc, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 489+700m ( TT hàng Trạm- Yên Thủy)",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Quốc Lộ 32C, xã Hy Cương, việt trì, Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 0+930 QL2A – BOT Quất Lưu đi Việt Trì",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Tây Thiên, Thị trấn Tam Đảo, Huyện Tam Đảo, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "KM22+200",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 84 Quốc lộ 2 Thị xã Phú Thọ, Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "KM 4+490 QL2A - VIỆT TRÌ ĐI BOT QUẤT LƯU, BÌNH XUYÊN, VĨNH PHÚC, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "ĐƯỜNG NGUYỄN TẤT THÀNH GIAO ĐƯỜNG PHẠM VĂN ĐỒNG, Phường Tích Sơn, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Nguyễn Tất Thành, phường Vân Phú, Tp Việt Trì, tỉnh Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Bà Triệu giao đường Mê Linh, Phường Liên Bảo, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 32+600 đường Quốc lộ 12B, Xã Ngọc Lương, Huyện Yên Thủy, Tỉnh Hoà Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Ngã tư giao nhau giữa đường Nguyễn Tất Thành với đường Phạm Văn Đồng, Phường Tích Sơn, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 489+700m(TT Hàng Trạm- Yên Thủy),",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 102+320 QL 6A Thuộc Quy Hậu - Tân Lạc - Hoà Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 24 Đường Hòa lạc- Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường hùng Vương, Phường Vân Phú, Thành phố Việt Trì, Tỉnh Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Chi Lăng, tổ 14, phường Phương Lâm, TP Hoà Bình, tỉnh Hoà Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Lý Thái Tổ, Phường Đồng Tâm, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km4+490 QL2A - Việt Trì đi BOT Quất Lưu, Bình Xuyên, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "SPEED002-KM4+490 QL2A-Việt trì đi BOT Quất Lưu, Bình Xuyên Vĩnh Phúc, Xã Quất Lưu, Huyện Bình Xuyên, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Điều Khiển xe chạy quá tốc độ quy định từ 10km/h đến 20km/h",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 74 + 100, Xã Minh Hạc, Huyện Hạ Hoà, Tỉnh Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Hùng Vương, phường Vân Phú, thành phố Việt Trì, tỉnh Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Quốc Lộ 2-Vân Phú -Việt Trì-Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 20 Quốc lộ 32C đoạn tránh Thành phố Việt Trì, thuộc xã Phùng Nguyên, huyện Lâm Thao, tỉnh Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km68+300m Quốc lộ 6, địa phận: Trung Minh, TP. Hòa Bình, Hòa Bình.",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Nguyễn Tất Thành, Tổ dân phố 1, Thị trấn Tam Đảo, Huyện Tam Đảo, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 68+200m Ql6( Trung Minh- TP Hoà Bình)",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 489+700m, TT Hàng Trạm, H Yên Thủy, Tuyến đường Hồ Chí Minh Địa bàn Tỉnh Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Trương Hán Siêu (Thịnh Minh cũ),",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Hùng Vương - Vân Phú - Việt Trì _ Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km0+930 QL2A – BOT Quất Lưu đi Việt Trì",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 67+300, Quốc lộ 32",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 130+400 QL 6A Thuộc Tòng Đậu - Mai Châu - Hoà Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 489+70m( TT hàng Trạm- yên Thủy),",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 102+690m Ql6",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 64+100m, P. Kỳ Sơn, TP. Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 39+450m Ql6 Lương Sơn- Hòa bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km85 + 950 QL 6A TT Cao Phong - Cao Phong - Hoà Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km0+930 QL2- BOT Quất Lưu đi Việt Trì, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đươn Trường Chinh-Vân Phú -Việt Trì -Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 489+700m ( TT hàng Trạm- yên Thủy), Tuyến đường Hồ Chí Minh Địa bàn Tỉnh Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Mê Linh giao đường Tôn Đức Thắng, Phường Khai Quang, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 8+900 ĐT 314,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Trần Hưng Đạo, tổ 4, phường Phương Lâm, TP Hoà Bình, tỉnh Hoà Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường tránh TP. Vĩnh Yên, Xã Đồng Cương, Huyện Yên Lạc, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Trần Phú -Dữu Lâu- Việt Trì -Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Cù Chính Lan, tổ 12, phường Phương Lâm, TP Hoà Bình, tỉnh Hoà Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Cù Chính Lan, tổ 11, phường Phương Lâm, TP Hoà Bình, tỉnh Hoà Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "ĐƯỜNG NGUYỄN TẤT THÀNH, Phường Khai Quang, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 68+300m( Trung Minh- TP Hoà Bình)",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km0+930 QL2- BOT Quất Lưu đi Việt Trì",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Tôn Đức Thắng",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 1+500, QL32C, đường tránh thành phố Việt Trì, phố Hồng Hà 1, Phường Bến Gót, Thành phố Việt Trì, Tỉnh Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 84+100 Quốc lộ 2 xã Phú Thọ, Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km4+490 QL2A - Việt Trì đi BOT Quất Lưu, Bình Xuyên, Vĩnh Phúc,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 4+490 QL2 - Việt Trì đi BOT Quất Lưu, Bình Xuyên, Vĩnh Phúc, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Lê Thánh Tông, Phường Hữu nghị, Thành phố Hoà Bình, Hoà bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 42+900m Ql6,, Quốc lộ 6A Địa bàn Tỉnh Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Trần Hưng Đạo, tổ 9, phường Phương Lâm, TP Hòa Bình, tỉnh Hòa Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 4 +490 QL2A - Việt Trì đi BOT Quất Lưu, Quốc lộ 2A Địa bàn Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 489+700m ( TT Hàng Trạm, Yên Thủy), Tuyến đường Hồ Chí Minh Địa bàn Tỉnh Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km39+478",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 68+200m Ql6, Quốc lộ 6A Địa bàn Tỉnh Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường trường chinh -vân phú - việt trì - phú thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 7+ 980 Đường 310 Thiện Kế - Bình Xuyên - Vĩnh Phúc, Xã Thiện Kế, Huyện Bình Xuyên, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 68+300m,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường quốc lộ 32c, Xã Hy Cương, Thành phố Việt Trì, Tỉnh Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đ. Lý Thái Tổ - Agribank đi cầu vượt Sông Hồng,, Phường Đống Đa, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 4+490 QL2 - Việt Trì đi BOT Quất Lưu",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 0+ 930 QL2- BOT Quất Lưu đi Việt trì, Quốc lộ 2A Địa bàn Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 3 Đường Tỉnh lộ 313, Thị trấn Cẩm Khê, Huyện Cẩm Khê, Tỉnh Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Nguyễn Tất Thành, phường Tân Dân, thành phố Việt Trì, tỉnh Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 83+900 Quốc lộ 2 Thị xã Phú Thọ, Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Vành đai 4, TT.Yên Lạc, Yên Lạc, Vĩnh Phúc, Thị trấn Yên Lạc, Huyện Yên Lạc, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 76+700 Quốc lộ 2, huyện Phù Ninh, tỉnh Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Quốc Lộ 2, Vân Cơ , Việt Trì , Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 67+950M Ql12B,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km4+490 QL2A - Việt Trì đi BOT Quất Lưu",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Lương Văn Can - Vĩnh Yên - Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 38+120 QL2, phường Hội Hợp (Hướng Việt Trì - Vĩnh Yên), Vĩnh Yên, Vĩnh Phúc, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km46+500, Quốc lộ 2C Địa bàn Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 107+600, QL2, Xã Sóc Đăng, Huyện Đoan Hùng, Tỉnh Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 489+700m, TT. Hàng Trạm, H. Yên Thủy",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Quốc Lộ 2 -Vân Cơ-Việt Trì -Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 84 Quốc lộ 2 xã Phú Thọ, Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Ngã tư giao nhau giữa đường quốc lộ II và đường Trường Chinh, Vân phú – Việt Trì – Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km4+490 QL2A - Việt Trì đi BOT Quất Lưu, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 449+00,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km4, ql2 tránh Vĩnh Yên,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường nguyễn tất thành,",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 102+400 QL6",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Nguyễn Tất Thành giao đường Lê Thanh Nghị, Phường Liên Bảo, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km0 + 930 QL2A - BOT Quất Lưu đi Việt Trì, Bình Xuyên, Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường trần phú,",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 0+930 QL2A -BOT Quất Lưu đi Việt Trì",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Nguyễn Trãi -Minh Phương -Việt Trì -Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường 301, Phường Đồng Xuân, Thành phố Phúc Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Quốc lộ 2 Địa bàn Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Tây Thiên,",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "20+400, Quốc lộ 2A Địa bàn Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 0+930 đường Quốc lộ 2 - BOT Quất Lưu đi Việt Trì",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km4+490 QL2 - Việt Trì đi BOT Quất Lưu, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường hùng vương - vân Phú- tp việt trì - phú thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Cù Chính Lan, tổ 13, phường Phương Lâm, TP Hoà Bình, tỉnh Hoà Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 489+700m, TT.Hàng Trạm, H.Yên Thủy,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Hùng Vương, Phường Vân Cơ, Việt Trì, tỉnh Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường tránh thành phố vĩnh yên, Xã Đồng Cương, Huyện Yên Lạc, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 493+300m Đường Hồ Chí Minh",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 34+100, quốc lộ 2, Tích Sơn, Vĩnh Yên, Vĩnh Phúc,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km16+200 Đường Tôn Đức Thắng, Phường Khai Quang, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Nguyễn Tất Thành, Thị trấn Tam Đảo, Huyện Tam Đảo, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 493",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "KM 103+200",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 111+000, Quốc lộ 2A Địa bàn Tỉnh Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Quảng trường Hòa Bình,",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Nguyễn Tất Thành giao đường Ngô Gia Tự, Phường Khai Quang, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km4+490 QL2A - Việt Trì đi BOT Quất Lưu, Bình Xuyên",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km0+930",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Lý Thái Tổ giao đường Hai Bà Trưng, Phường Đống Đa, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 68 + 300 QL 6A Thuộc Trung Minh - TP Hoà Bình - Hoà Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km0+930 QL2A - BOT Quất Lưu đi Việt Trì, Bình Xuyên, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Hùng Vương - Vân Cơ -Việt Trì -Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km0+930 QL2A- BOT Quất Lưu đi Việt Trì, Bình Xuyên, Vĩnh Phúc,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Hùng Vương - Vân Cơ - Việt Trì - Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Lý Thái Tổ - Cầu vượt Sông Hồng đi Agribank, Phường Khai Quang, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 7+980 đường 310,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 7+900 đường tỉnh lộ 310,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km4+490 QL2 - Việt Trì đi BOT Quất LưuKm4+490 QL2 - Việt Trì đi BOT Quất Lưu, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 1+500, QL32C, đường tránh thành phố Việt Trì, Phường Bến Gót, Thành phố Việt Trì, Tỉnh Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Nguyễn Tất Thành, xã Trưng Vương, thành phố Việt Trì, tỉnh Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Hùng Vương, Vân Cơ, Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Lý Thái Tổ, Phường Khai Quang, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "KM0+930 đường QL2 - BOT Quất Lưu đi Việt Trì",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 0+930 QL2A- BOT Quất Lưu đi Việt Trì, Bình Xuyên, Vĩnh Phúc, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Nguyễn Tất Thành, trưng Vương, việt Trì, Phú thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 67+950m QL12B, Thị trấn Vụ Bản, Huyện Lạc Sơn, Tỉnh Hoà Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km0+930 QL2A - BOT Quất Lưu đi Việt Trì, Bình Xuyên, Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Tôn Đức Thắng giao đường Nguyễn Tất Thành, Phường Khai Quang, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Trần Phú, phường Tiên Cát, TP Việt Trì, tỉnh Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 103+150 QL6",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 489+700m, TT Hàng Trạm, H Yên Thủy",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km28+790 QL2 - Hà Nội đi Vĩnh Phúc, Vĩnh Yên, Vĩnh Phúc, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 29",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Xã Đồng Cương, Huyện Yên Lạc, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 64+100m ( P. Kỳ Sơn- TP Hòa Bình), Quốc lộ 6A Địa bàn Tỉnh Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 489+700m, TT.Hàng Trạm, Yên Thủy, Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tại Km87+500m - Quốc Lộ 21A - Thị trấn Chi Nê - Huyện Lạc Thủy - Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km34+100, Quốc lộ 2A Địa bàn Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 130+400 QL6",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km4+490 QL2A- Việt Trì đi BOT Quất Lưu, Bình Xuyên, Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km20+800, Xã Tam Quan, Huyện Tam Đảo, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 0+930 QL2A – BOT Quất Lưu đi Việt Trì, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km47+300 Ql 2D, Phường Thanh Vinh, Thị xã Phú Thọ, Tỉnh Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 67+950 QL12B,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 8 Đường 310, Xã Thiện Kế, Huyện Bình Xuyên, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Nguyễn Tất Thành, phường Thanh Miếu, TP Việt Trì, tỉnh Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường hung vương - vân phú - việt trì - phú thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường hùng vương, vân cơ, việt trì, phú thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km29, Quốc lộ 2C Địa bàn Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 68+300m Ql6",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km4+490 BOT",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Hùng Vương- Vân Cơ -Việt Trì -Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 489+700m( TT hàng Trạm- yên Thủy), Tuyến đường Hồ Chí Minh Địa bàn Tỉnh Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Đoàn Kết -Tiên Cát -Việt Trì -Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "92, Quốc lộ 70B",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Mê Linh giao đường Tôn Đức Thắng, Phường Liên Bảo, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Chi Lăng kéo dài, Phường Phương Lâm, Thành phố Hoà Bình, Hoà Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 493+200",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km0+930 QL2A- BOT Quất Lưu đi Việt Trì, Bình Xuyên, Vĩnh Phúc, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km86+800m Quốc lộ 6, Thị trấn Cao Phong, Huyện Cao Phong, Tỉnh Hoà Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 4+490 QL2A Việt Trì đi BOT Quất Lưu, Bình Xuyên, Vĩnh Phúc, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km50+400 TL323,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 42+900m",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Trường chinh Van Phú, vân phú, Việt Trì, Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 64+100m, P. Kỳ Sơn, TP. Hòa Bình, Quốc lộ 6A Địa bàn Tỉnh Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 103+600 QL 6A Thuộc Quy Hậu - Tân Lạc - Hoà Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Lê Xoay, Vĩnh Yên, Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Đoàn Kết, Tiên Cát, Việt Trì, Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đ. Ba ̀ Triêụ - BV Đa khoa tỉnh ra Đ. Mê Linh, Phường Liên Bảo, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Ngã tư giao nhau giữa đường quốc lộ II và đường trường Chinh, Vân Phú - Việt Trì - Phú Thọ.",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Vân Cơ - Việt Trì - Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "tại Quốc lộ 32C, Xã Hy Cương, thành phố Việt Trì, tỉnh Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 0 + 930 QL2A - BOT Quất Lưu đi Việt Trì, Quốc lộ 2A Địa bàn Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Quốc Lộ 2, Vân Phú Việt Trì -Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 4+490 QL2A- Việt Trì đi BOT Quất Lưu",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 68 + 310 QL 6A Thuộc Trung Minh - TP Hoà Bình - Hoà Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km0+930 QL2A - BOT Quất Lưu đi việt trì, Bình Xuyên, Vĩnh Phúc, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Tôn Đức Thắng giao đường Hai Bà Trưng, Phường Đống Đa, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km4+490 QL2A- Việt Trì đi BOT Quất Lưu, Bình Xuyên",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 50 + 400, TL323,, Xã Sóc Đăng, Huyện Đoan Hùng, Tỉnh Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 64+100m( P. Kỳ Sơn- TP Hòa Bình), Quốc lộ 6A Địa bàn Tỉnh Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 47+300 Quốc Lộ 2D, Phường Thanh Vinh, Thị xã Phú Thọ, Tỉnh Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Hùng Vương-Vân Cơ -Việt Trì -Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 130+400m Ql6 mai Châu- Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "kk 489+700m ( TT Hàng Trạm- Yên Thủy), Tuyến đường Hồ Chí Minh Địa bàn Tỉnh Hòa Bình",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 8+010 đường 310",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Quốc Lộ 2- Vân Phú -Việt Trì -Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Trần Phú, Phường Liên Bảo, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "65+500, Quốc lộ 70B",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 75 đường Quốc lộ 2 thuộc huyện Phù Ninh, tỉnh Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km16+200 đường Tôn Đức Thắng",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "20+400, Quốc lộ 2 Địa bàn Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km4+490 QL2A - Việt Trì đi Quất Lưu, Bình Xuyên, Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 0+930 QL2A – BOT Quất Lưu đi Việt Trì, Bình Xuyên, Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 28+790 QL2 - Hà Nội đi Vĩnh Phúc,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 76+700 đường Quốc lộ 2 thuộc huyện Phù Ninh, tỉnh Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 20+00 Quốc lộ 32C đường trành Việt Trì thuộc xã Phùng Nguyên, huyện Lâm Thao, tỉnh Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Ngã tư giao nhau giữa đường quốc lộ II và đường Trường Chinh, Vân phú - Việt Trì - Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 64+100m đoạn qua P.Kỳ Sơn, TP.Hòa Bình, T.Hòa Bình, Quốc lộ 6A Địa bàn Tỉnh Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 54+100m( P. Kỳ Sơn- Tp Hòa Bình), Quốc lộ 6A Địa bàn Tỉnh Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đ. Tôn Đức Thắng - Khu chung cư Bảo Quân đi CAT, Phường Khai Quang, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km0+930 QL2A - BOT Quất Lưu đi Việt Trì, Bình Xuyên",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Mê Linh giao đường Lê Duẩn, Phường Liên Bảo, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 4+490 QL2A Việt Trì đi BOT, Quất Lưu, Bình Xuyên, Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Trường Chinh, Phường Vân Phú, Tp Việt Trì, tỉnh Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 489+700m, TT.Hàng Trạm, H. Yên Thủy, T.Hòa Bình, Tuyến đường Hồ Chí Minh Địa bàn Tỉnh Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km489+700m( TT Hàng Trạm- Yên Thủy), Tuyến đường Hồ Chí Minh Địa bàn Tỉnh Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "68 + 250, Quốc lộ 6A Địa bàn Tỉnh Hòa Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "KM20+800, TL302, Xã Tam Quan, Huyện Tam Đảo, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 47+300 Quốc lộ 2D Thanh Vinh, tx Phú Thọ, Phú Thọ,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 130+400m Ql6",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km4+490 QL2A Việt Trì đi BOT Quất Lưu, Bình Xuyên, Vĩnh Phúc, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km40+600,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 103+210 QL 6A Thuộc Quy Hậu - Tân Lạc - Hoà Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường trường chinh, Phường Vân Phú, Thành phố Việt Trì, Tỉnh Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Hùng Vương, Vân Cơ, thành phố Việt Trì, tỉnh Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km4, đường quốc lộ 2 tránh thành phố Vĩnh Yên, Vĩnh Phúc,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 489+700m, TT. Hàng Trạm, H. Yên Thủy, Tuyến đường Hồ Chí Minh Địa bàn Tỉnh Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Hùng Vương-Vân Phú-Việt Trì-Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km28+790 QL2 Hà Nội đi Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Quốc lộ 32C, xã Hy Cương, TP Việt Trì, tỉnh Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Trương Hán Siêu, Phường Tân Hòa, Thành phố Hòa Bình, Tỉnh Hoà Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 7+970 đường 310,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Hùng Vương, phường Vân Cơ, thành phố Việt Trì, tỉnh Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "KM9+750, Quốc lộ 2C Địa bàn Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Cù Chính Lan, Tổ 10, Phường Đồng Tiến, Thành Phố Hoà Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km0+930 QL2A - Quất Lưu, Bình Xuyên, Vĩnh Phúc đi Việt Trì",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Mê Linh giao đường Nguyễn Biểu, Phường Liên Bảo, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km24+400 đường ĐT.317G,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km4+490 QL2A- Việt Trì đi BOT Quất Lưu, Bình Xuyên, Vĩnh Phúc, Xã Đồng Cương, Huyện Yên Lạc, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường trường chinh,",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 39+500m Ql6 Lương Sơn, Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km0+930 Ql2A Quất Lưu đi Việt Trì, Bình Xuyên, Vĩnh Phúc, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km4+490 QL2A- Việt Trì đi BOT Quất Lưu, Bình Xuyên, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Hùng Vương-Vân Phú -Việt Trì -Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 489+700m, TT.Hàng Trạm, H.Yên Thủy, Tuyến đường Hồ Chí Minh Địa bàn Tỉnh Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Không Chấp hành hiệu lệnh của đèn tín hiệu giao thông",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Đinh Tiên Hoàng, Tổ 5, Phường Tân Thịnh, Thành Phố Hoà Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km+700 Quốc lộ 32 thuộc Thị trấn Thanh Sơn, Thanh Sơn, Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Nguyễn Tất Thành, Xã Trưng Vương, TP Việt Trì, tỉnh Phú thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 20+400",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "GT022 - Đ. Mê Linh - Sở GTVT đi Chợ Tổng",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km0+930 QL2 - BOT Quất Lưu đi Việt Trì",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "102+800m Ql6",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Tây Tiến, Phường Thái Bình, Thành phố Hòa Bình, Tỉnh Hoà Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "KM4 đường tránh Vĩnh Yên,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Quốc Lộ 2-Vân Phú -Việt Trì -Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 102+750m Ql6",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường trường trinh, Vân Phú, Viẹt Trì, Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "KM22+400,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km4, đường tránh TP. Vĩnh Yên, Xã Đồng Cương, Huyện Yên Lạc, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km4+490 QL2A- Việt Trì đi BOT Quất Lưu, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km39+460",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Tuyến đường Hồ Chí Minh Địa bàn Tỉnh Hòa Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km0+930 QL2A- BOT Quất Lưu đi Việt Trì",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Quốc Lộ 2, Vân Phú , Việt Trì , Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km4+490 QL2A- Việt Trì đi BOT Quất Lưu, Bình Xuyên, Vĩnh Phúc, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "493+200m, Tuyến đường Hồ Chí Minh Địa bàn Tỉnh Hòa Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km865+ 950 QL 6A TT Cao Phong - Cao Phong - Hoà Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Nguyễn Tất Thành, phường Trưng Vương, TP Việt Trì, Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km2+070, đường Nguyễn Tất Thành, Phường Khai Quang, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Vòng Xuyến Quảng trường Hòa Bình,",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 4+490 QL2A - Việt Trì đi Quất Lưu, Bình Xuyên, Vĩnh Phúc, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Ngã tư đèn tín hiệu giao thông đường Lý Thái Tổ giao cắt với đường Hai Bà Trưng (Viện Kiểm sát đi Công an tỉnh VP), Phường Đống Đa, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Quốc lộ 12B, Thị trấn Mãn Đức, Huyện Tân Lạc, Tỉnh Hoà Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Quốc Lộ 2-Vân Cơ -Việt Trì-Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "KM0+930QL2A-BOT Quất Lưu đi Việt Trì",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Cụm đèn tín hiệu giao thông thuộc ngã tư giao cắt giữa đường Nguyễn Tất Thành với đường Chu Văn An, Phường Liên Bảo, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Hùng Vương, Phường Nông Trang, TP Việt Trì, Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Quốc Lộ 2-Vân Cơ -Việt Trì -Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 64+100, P. Kỳ sơn, TP. Hòa Bình, Quốc lộ 6A Địa bàn Tỉnh Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km2+640, đường Nguyễn Tất Thành, Phường Liên Bảo, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Cù Chính Lan, tổ 4, phường Đồng Tiến, TP Hoà Bình, tỉnh Hoà Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Quốc Lộ 2- Vân Phú- Viê trì-Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Cù Chính Lan, Phường Phương Lâm, Thành phố Hoà Bình, Hoà Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Hùng Vương, phường Vân Cơ, TP Việt Trì, tỉnh Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 103+338 QL 6A Thuộc Quy Hậu - Tân Lạc - Hoà Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 8+900 ĐT314 khu 2,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Chi Lăng, phường Phương Lâm, TP Hoà Bình, tỉnh Hoà Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đ. Nguyễn Tất Thành - Vòng xuyến bến xe mới đi Siêu thị HC, Phường Liên Bảo, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km86 + 00 QL 6A TT Cao Phong - Cao Phong - Hoà Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km85 + 900 QL 6A TT Cao Phong - Cao Phong - Hoà Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km38 + 120 QL2, phường Hội Hợp( Hướng Việt Trì – Vĩnh Yên ), Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "34+100, Quốc lộ 2A Địa bàn Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường quốc 32c,",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 68+300m Ql6 Trung Minh- TP Hòa Bình.",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 8+100 đường 310",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km4, đường tránh TP.Vĩnh Yên, Xã Đồng Cương, Huyện Yên Lạc, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km29",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km4+490 QL2 - Việt Trì đi BOT Quất Lưu",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km4+490 QL2A- Việt Trì đi BOT Quất Lưu",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Hùng Vương - Vân Phú -Việt Trì -Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Nguyễn Tất Thành, Vân Phú, Việt Trì, Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "ngã 4 đường Lý Thái Tổ giao đường Hai Bà Trưng, Phường Đống Đa, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Quốc Lộ 32C, xã Hy Cương, thành phố Việt Trì, tỉnh Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 4+490 QL2A- Việt Trì đi BOT Quất Lưu, Bình Xuyên, Vĩnh Phúc,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km0+930 QL2 - BOT Quất Lưu đi Việt Trì, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 1+500, Ql32C, đường tránh thành phố Việt Trì, Phường Bến Gót, Thành phố Việt Trì, Tỉnh Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 20 Quốc lộ 32C Đoạn tránh thành phố Việt Trì, Lâm Thao, Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Trường Chinh, phường Vân Phú, thành phố Việt Trì, Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km28+750 QL2 - Hà Nội đi Vĩnh Phúc, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km40+200, Quốc lộ 6A Địa bàn Tỉnh Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Nguyễn Tất Thành,",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 67+950m,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Quốc Lộ 2, Quốc Lộ 2 , Việt Trì , Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 72 Quốc lộ 32 Tam Nông, Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Mê Linh giao đường Bà Triệu, Phường Liên Bảo, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km7+980,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 38+120 QL2, phường Hội Hợp (Hướng Việt Trì- Vĩnh Yên), Vĩnh Phúc, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 84 Quốc lộ 2 thuộc xã Phú Hộ, Thị xã Phú Thọ, Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km0+930 QL2A - BOT Quất Lưu, Bình Xuyên, Vĩnh Phúc đi Việt Trì",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 72 Quốc lộ 32 thuộc Thị trấn Hưng Hóa, huyện Tam Nông, tỉnh Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Tây Tiến (DT435), Phường Thái Bình, Thành phố Hòa Bình, Tỉnh Hoà Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường quốc lộ 32c,",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 72 Quốc lộ 32 Thị trấn Hưng Hóa, huyện Tam Nông, tỉnh Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km0+930 QL2A - BOT Quất Lưu đi Việt Trì, Bình Xuyên, Vĩnh Phúc Km0+930 QL2A - BOT Quất Lưu đi Việt Trì, Bình Xuyên, Vĩnh Phúc, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 4+490 QL2A - Việt Trì đi BOT Quất Lưu, Bình Xuyên, Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km92 + 700 Quốc lộ 12B,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "42+277,",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 1+800, QL32C đường tránh thành phố Việt Trì, Phường Bến Gót, Thành phố Việt Trì, Tỉnh Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "20+200, Quốc lộ 2A Địa bàn Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 0+930 QL2A – BOT Quất Lưu đi Việt Trì, Bình Xuyên, Vĩnh Phúc, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 78+600, QL2D, TT Hạ Hoà, Hạ Hoà, Phú Thọ, Thị trấn Hạ Hoà, Huyện Hạ Hoà, Tỉnh Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km0+930 BOT Quất lưu đi Việt trì",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Nguyễn Tất Thành giao đường Lạc Long Quân, Phường Khai Quang, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 493+200m",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km4+490",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 4+490 QL2A - Việt Trì đi BOT Quất Lưu, Bình Xuyên, Vĩnh Phúc, Quốc lộ 2A Địa bàn Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường hùng vương, Phường Vân Cơ, Thành phố Việt Trì, Tỉnh Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 0+930 QL2A- BOT Quất Lưu đi Việt Trì, Bình Xuyên, Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 2 + 640 Đ. Nguyễn Tất Thành - Siêu thị HC đi ngã 4 ốc vít, Phường Khai Quang, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km31+00",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đoàn Kết, Tiên Cát, Việt Trì, Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 64+100m ( P. Kỳ Sơn- TP Hòa Bình)",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 76+700 đường Quốc lộ 2 Phù Ninh, Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 1 + 500, QL32C đường tránh thành phố Việt Trì, Phường Bến Gót, Thành phố Việt Trì, Tỉnh Phú Thọ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km0+930, QL2A-BOT Quất Lưu đi Việt Trì, Bình Xuyên, Vĩnh Phúc, Tỉnh Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 87+200m, QL21 TT Chi Nê- Lạc Thủy- Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km28+790 QL2 - Hà Nội đi Vĩnh Phúc",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km0+930 QL2-BOT Quất Lưu đi Việt Trì",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "đường Mê Linh giao đường Phan Bội Châu, Phường Liên Bảo, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Đường Nguyễn Tất Thành, phường Nông Trang, TP Việt Trì, tỉnh Phú Thọ",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 489+700( TT Hàng Trạm- yên thủy), Tuyến đường Hồ Chí Minh Địa bàn Tỉnh Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 83+400m, Quốc lộ 6A Địa bàn Tỉnh Hòa Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 42+900m Ql6 ( Lương Sơn- Hoà Bình)",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    }
+   ],
    "da_mat": [],
    "do_phu": {
     "theo_loai": [
@@ -210,6 +3395,361 @@
    "ma": "ninh-binh",
    "ten": "Tỉnh Ninh Bình",
    "so_camera": 0,
+   "tin_cay": {},
+   "phu_tong": 70,
+   "phu_duoc": 0,
+   "phu_loi": [
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km315+500, Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 234 Cao tốc Pháp Vân - Cầu Giẽ - Ninh Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 144+700 Quốc lộ 1A, Xã Thanh Nguyên, Huyện Thanh Liêm, Tỉnh Hà Nam",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km284, Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km284,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km271, Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km287+800, Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km290+100, Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km287+800,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km315+500",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 209, Cao tốc Pháp Vân- Cầu Giẽ - Ninh Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km323+900, Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km283+900, Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km283+800, Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "TP Ninh Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 216 + 500 Cao tốc Pháp Vân - Cầu Giẽ - Ninh Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km263, Cao tốc Pháp Vân - CG - CB - MS Địa bàn Tỉnh Ninh Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "263, Cao tốc Pháp Vân - CG - CB - MS Địa bàn Tỉnh Ninh Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km303+700",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km209, Cao tốc Pháp Vân - CG - CB - MS Địa bàn Tỉnh Ninh Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "288+800, Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km269+900,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km259+300, QL1A, Mỹ Lộ, Thiên Tôn, Hoa Lư, Ninh Bình, Thị trấn Thiên Tôn, Huyện Hoa Lư, Tỉnh Ninh Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Cao tốc Pháp Vân - Cầu Giẽ - Ninh Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km263",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 216 Cao tốc Pháp Vân - Cầu Giẽ - NInh Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km303+500",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km270+390, Cao tốc Pháp Vân - CG - CB - MS Địa bàn Tỉnh Ninh Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "KM73+500 Quốc lộ 21B, Xã Liêm Phong, Huyện Thanh Liêm, Tỉnh Hà Nam",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km264+220, Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km324,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 260+550 Quốc lộ 1A, Phường Ninh Khánh, TP Ninh Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km289+800, Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km264+220,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km303+600, Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 73+500 Quốc lộ 21B Hà Nam, Xã Liêm Phong, Huyện Thanh Liêm, Tỉnh Hà Nam",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 222+400 đường tránh Quốc lộ 1A, Xã Nhật Tựu, Huyện Kim Bảng, Tỉnh Hà Nam",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km209,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 3+700, ĐT479, Xã Gia Lâm, Huyện Nho Quan, Tỉnh Ninh Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Cao tốc Pháp Vân - CG - CB - MS Địa bàn Tỉnh Ninh Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km308+900",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Cao tốc Pháp Vân - Cầu Giẽ",
+     "ly_do": "không thấy tên đường trên bản đồ"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km283+900",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km324, Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km297+900, Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km289+900, Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km263, Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 73+500 Quốc lộ 21B, Xã Liêm Phong, Huyện Thanh Liêm, Tỉnh Hà Nam",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km289",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Cao tốc Pháp Vân - Cầu Giẽ - Cao Bồ - Mai Sơn",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km303+700, Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 3+700 ĐT479, Gia Lâm, Nho Quan, Ninh Bình, Xã Gia Lâm, Huyện Nho Quan, Tỉnh Ninh Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km269+900, Cao tốc Pháp Vân - CG - CB - MS Địa bàn Tỉnh Ninh Bình",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "KM 8+900 ĐƯỜNG 477,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km303, Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km209, Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km303+600",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "KM129+100 QL21, Thị trấn Bình Mỹ, Huyện Bình Lục, Tỉnh Hà Nam",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 209",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km269+900, Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 3+500 ĐT 479, Gia Lâm, Nho Quan, Ninh Bình,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km289, Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km 269+900",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 222 + 400 đường tránh Quốc lộ 1A, Xã Nhật Tựu, Huyện Kim Bảng, Tỉnh Hà Nam",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - QL45",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "Km 73+500, Xã Liêm Phong, Huyện Thanh Liêm, Tỉnh Hà Nam",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "263, Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km283+800",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km323+900,",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "kiemtraphatnguoi",
+     "dia_chi": "km270+390",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    }
+   ],
    "da_mat": [],
    "do_phu": {
     "theo_loai": [

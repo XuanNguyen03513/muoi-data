@@ -1,6 +1,6 @@
 # Độ phủ giới hạn tốc độ trên OpenStreetMap
 
-Lần chạy: 2026-12-16T02:00+07:00. Dữ liệu OSM tính đến: 2026-12-14T21:21:21Z.
+Lần chạy: 2026-12-16T02:56+07:00. Dữ liệu OSM tính đến: 2026-12-14T21:21:21Z.
 
 "Đường chính" gồm cao tốc, quốc lộ và đường cấp 1 đến cấp 3. Đoạn nào thiếu giới hạn, app dùng mức mặc định theo loại đường và gắn nhãn "ước tính".
 
@@ -8,7 +8,9 @@ Lần chạy: 2026-12-16T02:00+07:00. Dữ liệu OSM tính đến: 2026-12-14T2
 
 - Đường chính có giới hạn tốc độ: **39.8%**
 - Tất cả loại đường: **10.9%**
-- Camera lấy từ OSM: 9 (giảm so với hôm trước: 0)
+- Camera trong gói: **36** (Cao 0, Vừa 1, Thấp 35)
+- Nguồn phụ: 226 dòng, định vị được 101, chưa định vị được 125
+- Camera OSM không còn so với hôm trước: 0
 
 | Loại đường | Tổng km | Km có giới hạn | Tỷ lệ |
 |---|---:|---:|---:|
@@ -21,11 +23,15 @@ Lần chạy: 2026-12-16T02:00+07:00. Dữ liệu OSM tính đến: 2026-12-14T2
 | Đường khu dân cư | 17847.3 | 582.7 | 3.3% |
 | Ngõ, phố ưu tiên đi bộ | 21.0 | 0.4 | 1.9% |
 
+Lý do chưa định vị được: địa chỉ không đủ để định vị: 35; không thấy tên đường trên bản đồ: 27; ghi theo cây số, chưa định vị được: 58; hai đường không cắt nhau trên bản đồ: 5
+
 ## Tỉnh Tuyên Quang
 
 - Đường chính có giới hạn tốc độ: **4.7%**
 - Tất cả loại đường: **1.1%**
-- Camera lấy từ OSM: 0 (giảm so với hôm trước: 0)
+- Camera trong gói: **0** (Cao 0, Vừa 0, Thấp 0)
+- Nguồn phụ: 90 dòng, định vị được 0, chưa định vị được 90
+- Camera OSM không còn so với hôm trước: 0
 
 | Loại đường | Tổng km | Km có giới hạn | Tỷ lệ |
 |---|---:|---:|---:|
@@ -38,11 +44,15 @@ Lần chạy: 2026-12-16T02:00+07:00. Dữ liệu OSM tính đến: 2026-12-14T2
 | Đường khu dân cư | 10848.5 | 0.0 | 0.0% |
 | Ngõ, phố ưu tiên đi bộ | 0.0 | 0.0 |  |
 
+Lý do chưa định vị được: ghi theo cây số, chưa định vị được: 73; không thấy tên đường trên bản đồ: 1; địa chỉ không đủ để định vị: 16
+
 ## Tỉnh Phú Thọ
 
 - Đường chính có giới hạn tốc độ: **9.4%**
 - Tất cả loại đường: **1.9%**
-- Camera lấy từ OSM: 0 (giảm so với hôm trước: 0)
+- Camera trong gói: **3** (Cao 0, Vừa 0, Thấp 3)
+- Nguồn phụ: 422 dòng, định vị được 4, chưa định vị được 418
+- Camera OSM không còn so với hôm trước: 0
 
 | Loại đường | Tổng km | Km có giới hạn | Tỷ lệ |
 |---|---:|---:|---:|
@@ -55,11 +65,15 @@ Lần chạy: 2026-12-16T02:00+07:00. Dữ liệu OSM tính đến: 2026-12-14T2
 | Đường khu dân cư | 18677.9 | 3.9 | 0.0% |
 | Ngõ, phố ưu tiên đi bộ | 19.2 | 0.0 | 0.0% |
 
+Lý do chưa định vị được: địa chỉ không đủ để định vị: 165; ghi theo cây số, chưa định vị được: 247; không thấy tên đường trên bản đồ: 6
+
 ## Tỉnh Ninh Bình
 
 - Đường chính có giới hạn tốc độ: **18.5%**
 - Tất cả loại đường: **3.6%**
-- Camera lấy từ OSM: 0 (giảm so với hôm trước: 0)
+- Camera trong gói: **0** (Cao 0, Vừa 0, Thấp 0)
+- Nguồn phụ: 70 dòng, định vị được 0, chưa định vị được 70
+- Camera OSM không còn so với hôm trước: 0
 
 | Loại đường | Tổng km | Km có giới hạn | Tỷ lệ |
 |---|---:|---:|---:|
@@ -71,3 +85,5 @@ Lần chạy: 2026-12-16T02:00+07:00. Dữ liệu OSM tính đến: 2026-12-14T2
 | Đường nhỏ | 2054.6 | 8.5 | 0.4% |
 | Đường khu dân cư | 15346.5 | 58.1 | 0.4% |
 | Ngõ, phố ưu tiên đi bộ | 10.7 | 0.5 | 4.8% |
+
+Lý do chưa định vị được: ghi theo cây số, chưa định vị được: 61; địa chỉ không đủ để định vị: 8; không thấy tên đường trên bản đồ: 1

@@ -1,12 +1,12 @@
 {
- "phien_ban": 202612160200,
- "cap_nhat_luc": "2026-12-16T02:00+07:00",
+ "phien_ban": 202612160256,
+ "cap_nhat_luc": "2026-12-16T02:56+07:00",
  "du_lieu_osm_ngay": "2026-12-14T21:21:21Z",
  "khu_vuc": "ha-noi",
  "ten": "Thành phố Hà Nội",
  "ten_cu": [],
- "so_camera": 9,
- "giay_phep": "Dữ liệu © những người đóng góp OpenStreetMap, giấy phép ODbL",
+ "so_camera": 36,
+ "giay_phep": "Dữ liệu OpenStreetMap © những người đóng góp OpenStreetMap (ODbL); nguồn khác ghi trong trường nguon của từng camera",
  "camera": [
   {
    "id": "osm-n13995843722",
@@ -177,6 +177,1017 @@
    "ngay_thay_dau": "2026-12-16",
    "ngay_thay_cuoi": "2026-12-16",
    "trang_thai": "hoat_dong",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-0177443303",
+   "lat": 20.865981,
+   "lon": 105.5784,
+   "huong": null,
+   "loai": "toc_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "0177443303",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "tọa độ GPS: N 20° 51' 57,53'' E 105° 34' 42,24'' Đường Hồ Chí Minh, Xã Thủy Xuân Tiên, Huyện Chương Mỹ, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "04fb88df14",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Tọa độ GPS: N20°51'57,5'' E105°34'43,26'' đường Hồ Chí Minh, Xã Thủy Xuân Tiên, Huyện Chương Mỹ, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "2bac8ff4d4",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "toạ độ GPS: N 20º51'57.27\" , E 105º34'42.59\","
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "2cb78f77bf",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "toạ độ GPS: N 20º51'58.07\" , E 105º34'42.73\","
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "5920a69d08",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "tọa độ GPS: N 20º51'58.21\" , E 105º34,42.9\", Xã Thủy Xuân Tiên, Huyện Chương Mỹ, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "8138f7d4d8",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Tọa độ GPS: N20° 51' 57,79'' E 105° 34' 42,91'' đường Hồ Chí Minh, Xã Thủy Xuân Tiên, Huyện Chương Mỹ, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "9f1954cb86",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Toạ độ GPS : N 20º51'57.56\",E 105º34'42.91,"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "b028b6454f",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Toạ độ GPS : N 20º51'58.15\", E 105º34'42.35\","
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "d39e0938fb",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Toạ độ GPS N 20º51'57.69\",E 105º34'43.04\","
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "d62a7b6ac7",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "toạ độ GPS: N 20º51'57.87\" , E 105º34'42.61\","
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "ec12908f75",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Toạ độ GPS : N 20º51'57.77\", E 105º34'42.81\","
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "fcb804d950",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "toạ độ GPS: N 20º51'57.67\" , E 105º34'43.02\", Xã Thủy Xuân Tiên, Huyện Chương Mỹ, Thành phố Hà Nội"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "gps",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-19fe32f5e5",
+   "lat": 20.910075,
+   "lon": 105.697208,
+   "huong": null,
+   "loai": "toc_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "19fe32f5e5",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Toạ độ 20º54,00'36,27'',105º41,00'49,95'' đường Nguyễn Văn Trỗi thuộc thôn 2, Đại Yên,, Thị trấn Chúc Sơn, Huyện Chương Mỹ, Thành phố Hà Nội"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "gps",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-1c508106d3",
+   "lat": 21.01033,
+   "lon": 105.44984,
+   "huong": null,
+   "loai": "toc_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "1c508106d3",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "vị trí có tọa độ 21.01033°, 105.44984°"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "gps",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-4e969d58d5",
+   "lat": 20.866067,
+   "lon": 105.578675,
+   "huong": null,
+   "loai": "toc_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "4e969d58d5",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "toạ độ GPS: N 20º51'57.84\" , E 105º34'43.23\","
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "5cfb2c2e83",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Toạ độ GPS 20.865972, 105.578732, Xã Thủy Xuân Tiên, Huyện Chương Mỹ, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "f0551dacc0",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "toạ độ GPS: N 20º51'58.16\" , E 105º34'43.19\","
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "gps",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-6c67c0dc11",
+   "lat": 20.800683,
+   "lon": 105.645328,
+   "huong": null,
+   "loai": "toc_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "6c67c0dc11",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Tọa độ GPS: N 20° 48' 2,46'', E 105° 38' 43,18'' đường Hồ Chí Minh, Xã Trần Phú, Huyện Chương Mỹ, Thành phố Hà Nội"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "gps",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-8754fb9edb",
+   "lat": 21.190031,
+   "lon": 105.78115,
+   "huong": null,
+   "loai": "toc_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "8754fb9edb",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Toạ độ GPS : N21° 11,00' 24,11\", E105° 46,00' 52,14\" đường Võ Văn Kiệt, Thị trấn Quang Minh, Huyện Mê Linh, Thành phố Hà Nội"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "gps",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-b7af2dfbb1",
+   "lat": 20.811714,
+   "lon": 105.645306,
+   "huong": null,
+   "loai": "toc_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "b7af2dfbb1",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Tọa độ GPS: N 20 ° 48' 42,17'' E 105° 38' 43,10'' đường Hồ Chí Minh, Xã Trần Phú, Huyện Chương Mỹ, Thành phố Hà Nội"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "gps",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-e6ec46392b",
+   "lat": 21.189953,
+   "lon": 105.780714,
+   "huong": null,
+   "loai": "toc_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "e6ec46392b",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Toạ độ GPS : N21° 11,00' 23,83\", E105° 46,00' 50,57\" đường Võ Văn Kiệt, Thị trấn Quang Minh, Huyện Mê Linh, Thành phố Hà Nội"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "gps",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-002ec55765",
+   "lat": 21.028814,
+   "lon": 105.841568,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "002ec55765",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Lê Duẩn - Nguyễn Thái Học, Phường Điện Biên, Quận Ba Đình, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "10860fae44",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Lê Duẩn- Nguyễn Thái Học,"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "398af72322",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Lê Duẩn - Nguyễn Thái Học,Ba Đình,Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "773ffcb6c1",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Lê Duẩn- Nguyễn Thái Học, Phường Điện Biên, Quận Ba Đình, Thành phố Hà Nội"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-05893e8ea8",
+   "lat": 21.064821,
+   "lon": 105.805887,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "05893e8ea8",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Võ Chí Công - Xuân La, Phường Xuân La, Quận Tây Hồ, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "78f97f1bd5",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Võ Chí Công- Xuân La, Phường Xuân La, Quận Tây Hồ, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "87a4b29686",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Võ Chí Công - Xuân La,Hai Bà Trưng,Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "92a495a218",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Võ Chí Công-Xuân La,"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "a1a08894eb",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Võ Chí Công-Xuân La, Quận Hai Bà Trưng, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "cae201018f",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Võ Chí Công - Xuân La"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "d12f10e3b7",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Võ Chí Công- Xuân La,"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "f0b793fe3f",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Võ Chí Công - Xuân La,"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-0c7a8fe1b2",
+   "lat": 21.010856,
+   "lon": 105.811031,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "0c7a8fe1b2",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Láng Hạ - Láng,Đống Đa,Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "46e0744286",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Láng- Láng Hạ,"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "871e3d95d1",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Láng Hạ- Láng,"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "e86a9064b2",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Láng Hạ- Láng, Phường Láng Hạ, Quận Đống Đa, Thành phố Hà Nội"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-0ec4f10f36",
+   "lat": 21.007651,
+   "lon": 105.795855,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "0ec4f10f36",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Trần Duy Hưng- Hoàng Minh Giám,"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "5ebef57832",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Trần Duy Hưng - Hoàng Minh Giám"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "7d4f38f089",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Trần Duy Hưng - Hoàng Minh Giám, Phường Trung Hoà, Quận Cầu Giấy, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "929803bada",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Trần Duy Hưng - Hoàng Minh Giám,"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "9c3d385a85",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Trần Duy Hưng - Hoàng Minh Giám,Cầu Giấy, Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "f36d31b87e",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Trần Duy Hưng- Hoàng Minh Giám, Phường Trung Hoà, Quận Cầu Giấy, Thành phố Hà Nội"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-129bb80bbf",
+   "lat": 21.017483,
+   "lon": 105.781997,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "129bb80bbf",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Phạm Hùng - Mễ Trì,Nam Từ Liêm, Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "2e9ff5674d",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Phạm Hùng - Mễ Trì,"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "6aa25a6ae1",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Phạm Hùng - Mễ Trì"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "7d0413e3fa",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Phạm Hùng - Mễ Trì,Nam,Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "9413c6ec36",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Phạm Hùng- Mễ Trì,"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "e092b2ae97",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Phạm Hùng- Mễ Trì, Phường Mễ Trì, Quận Nam Từ Liêm, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "e19a20be1e",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Phạm Hùng - Mễ Trì, Phường Mễ Trì, Quận Nam Từ Liêm, Thành phố Hà Nội"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-14aa638c26",
+   "lat": 21.070437,
+   "lon": 105.809017,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "14aa638c26",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Võ Chí Công - Nguyễn Hoàng Tôn, Quận Tây Hồ, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "2d448e1339",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Võ Chí Công - Nguyễn Hoàng Tôn, Tây Hồ - Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "4056893ccd",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Võ Chí Công - Nguyễn Hoàng Tôn, Tây Hồ -Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "75b7a332cc",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Võ Chí Công - Nguyễn Hoàng Tôn"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "823adf914b",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Võ Chí Công-Nguyễn Hoàng Tôn,"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "8e37ebc281",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Võ Chí Công-Nguyễn Hoàng Tôn, Quận Tây Hồ, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "afab048537",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Võ Chí Công - Nguyễn Hoàng Tôn, Phường Xuân La, Quận Tây Hồ, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "d4bf9ce2c7",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Võ Chí công- Nguyễn Hoàng Tôn,"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "f790347e04",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Võ Chí Công - Nguyễn Hoàng Tôn,"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "f985186315",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Võ Chí Công- Nguyễn Hoàng Tôn, Phường Xuân La, Quận Tây Hồ, Thành phố Hà Nội"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-1743928b81",
+   "lat": 21.008805,
+   "lon": 105.851419,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "1743928b81",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Phố Huế - Trần Khát Chân, Phường Cầu Dền, Quận Hai Bà Trưng, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "a452adc343",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Phố Huế - Trần Khát Chân,Hai Bà Trưng,Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "f4f04035b9",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Phố Huế- Trần Khát Chân, Phường Cầu Dền, Quận Hai Bà Trưng, Thành phố Hà Nội"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-1b7841d0f5",
+   "lat": 21.042714,
+   "lon": 105.835958,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "1b7841d0f5",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Quán Thánh - Thanh Niên, Quận Ba Đình, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "37832a220c",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Quán Thánh - Thanh Niên,Ba Đình, Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "38c812c29b",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Quán Thánh- Thanh Niên, Phường Quán Thánh, Quận Ba Đình, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "50835f2da5",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Quán Thánh - Thanh Niên, Phường Quán Thánh, Quận Ba Đình, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "80f09eed51",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Quán Thánh - Thanh Niên"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "9b388a8d14",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Quán Thánh- Thanh Niên,"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "fd3e6c5a19",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Quán Thánh - Thanh Niên,"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-1bcce3f3dd",
+   "lat": 21.007678,
+   "lon": 105.841475,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "1bcce3f3dd",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Giải Phóng - Đại Cồ Việt"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "634ef0e31f",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Giải Phóng- Đại Cồ Việt,"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "63e682e0eb",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Giải Phóng - Đại Cồ Việt, Hai Bà Trưng,Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "778d2bd351",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Giải Phóng - Đại Cồ Việt, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "b8772f0247",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Giải Phóng - Đại Cồ Việt,"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "d413a65725",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Giải Phóng- Đại Cồ Việt, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-20bcec4145",
+   "lat": 21.023226,
+   "lon": 105.85082,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "20bcec4145",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Lý Thường Kiệt- Bà Triệu, Phường Trần Hưng Đạo, Quận Hoàn Kiếm, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "4ab4103340",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Lý Thường Kiệt- Bà TRiệu,"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "5ab643c6f8",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Lý Thường Kiệt - Bà Triệu, Phường Trần Hưng Đạo, Quận Hoàn Kiếm, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "fae1e38e17",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Lý Thường Kiệt - Bà Triệu,Hoàn Kiếm,Hà Nội"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-278a602807",
+   "lat": 21.04006,
+   "lon": 105.847771,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "278a602807",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Hàng Giấy- Hàng Đậu,"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "f0698535ad",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Hàng Giấy- Hàng Đậu, Phường Đồng Xuân, Quận Hoàn Kiếm, Thành phố Hà Nội"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-2cfd7298ec",
+   "lat": 21.022715,
+   "lon": 105.852593,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "2cfd7298ec",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Lý Thường Kiệt- Hàng Bài,"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "5c7258eeda",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Lý Thường Kiệt - Hàng Bài, Phường Hàng Bài, Quận Hoàn Kiếm, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "888595a54b",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Lý Thường Kiệt - Hàng Bài,Hoàn Kiếm, Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "b0024be5a1",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Lý Thường Kiệt- Hàng Bài, Phường Hàng Bài, Quận Hoàn Kiếm, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "c4dcfa70e0",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Lý Thường Kiệt - Hàng Bài"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-744abe12bc",
+   "lat": 21.031383,
+   "lon": 105.832755,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "744abe12bc",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Nguyễn Thái Học- Trịnh Hoài Đức, Phường Cát Linh, Quận Đống Đa, Thành phố Hà Nội"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-9919a68436",
+   "lat": 21.041662,
+   "lon": 105.836205,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "9919a68436",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Phan Đình Phùng - Hùng Vương,"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-9d4656dddf",
+   "lat": 21.023364,
+   "lon": 105.819775,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "9d4656dddf",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Giảng Võ - Láng Hạ, Phường Giảng Võ, Quận Ba Đình, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "cfdc920b16",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Giảng Võ - Láng Hạ,Ba Đình,Hà Nội"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-c106c9d31d",
+   "lat": 21.029569,
+   "lon": 105.827351,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "c106c9d31d",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Giảng Võ - Cát Linh,Ba Đình,Hà Nội"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-159120dc19",
+   "lat": 20.962429,
+   "lon": 105.764822,
+   "huong": null,
+   "loai": "giam_sat",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "159120dc19",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Quang Trung - Lê Trọng Tấn, Phường Quang Trung, Quận Hà Đông, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "81f1fe6527",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Quang Trung - Lê Trọng Tấn,"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "996c0bcc1e",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Quang Trung - Lê Trọng Tấn,Hà Đông, Hà Nội"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-36a2b388c2",
+   "lat": 21.005326,
+   "lon": 105.804684,
+   "huong": null,
+   "loai": "giam_sat",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "36a2b388c2",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Lê Văn Lương - Hoàng Đạo Thuý,"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "5633c84984",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Lê Văn Lương - Hoàng Đạo Thuý,Thanh Xuân,Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "72317b1fbf",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Lê Văn Lương- Hoàng Đạo Thuý, Phường Nhân Chính, Quận Thanh Xuân, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "c06dea0938",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Lê Văn Lương- Hoàng Đạo Thuý,"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "thap"
+  },
+  {
+   "id": "kiemtraphatnguoi-7158a5fa32",
+   "lat": 20.990483,
+   "lon": 105.783135,
+   "huong": null,
+   "loai": "giam_sat",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "7158a5fa32",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Tố Hữu - Trung Văn, Phường Trung Văn, Quận Nam Từ Liêm, Thành phố Hà Nội"
+    },
+    {
+     "ten": "kiemtraphatnguoi",
+     "ma": "c833dd7720",
+     "ngay_thay_cuoi": "2026-12-16",
+     "ghi_chu": "Tố Hữu - Trung Văn,"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-16",
+   "ngay_thay_cuoi": "2026-12-16",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
    "tin_cay": "thap"
   }
  ]
