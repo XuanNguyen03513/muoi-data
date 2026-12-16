@@ -6,7 +6,7 @@ Việc làm:
 2. Lấy camera tốc độ, camera đèn đỏ, camera giám sát giao thông.
 3. Gộp các điểm cách nhau dưới 30 m cùng hướng, chấm mức tin cậy.
 4. Xuất gói dữ liệu theo tỉnh (du_lieu/<ma>/camera.json) và mục lục có số phiên bản.
-5. Đo độ phủ giới hạn tốc độ trên OpenStreetMap (bao_cao/).
+. Xuất gói giới hạn tốc độ theo đoạn đường (du_lieu/<ma>/toc_do.json.gz) cho app.
 
 Chạy:  python xu_ly/cap_nhat.py --pbf tam/vietnam.osm.pbf
 Cần:   công cụ "osmium" (gói osmium-tool) và thư viện Python "osmium".
@@ -16,6 +16,7 @@ Nếu có bước nào lỗi, chương trình dừng và không ghi đè gói c�
 import argparse
 import csv
 import datetime as dt
+import gzip
 import hashlib
 import json
 import math
@@ -51,6 +52,12 @@ HUONG_CHU = {
 }
 NGUON_CHINH_THUC = {"cong_an", "co_quan_nha_nuoc", "chu_du_an"}
 NGUON_PHU = {"kiemtraphatnguoi", "dien_dan"}   # trang tổng hợp, diễn đàn: chưa kiểm chứng
+
+# Gói giới hạn tốc độ: loại đường được mã hóa bằng số thứ tự trong danh sách này.
+XE_CHAY = DUONG_CHINH + DUONG_PHU
+MA_LOAI = {k: i for i, k in enumerate(XE_CHAY)}
+SAI_SO_DON_GIAN_M = 4.0      # bỏ bớt điểm trên đường thẳng, giữ đường lệch không quá 4 m
+MAT_DO_KHU_DAN_CU = 6000.0   # trung bình mét đường khu dân cư mỗi ô lưới (~1 km²) để coi là khu dân cư
 
 
 # ---------------------------------------------------------------- tiện ích
@@ -111,6 +118,97 @@ def doc_toc_do(gia_tri):
         return None
 
 
+def don_gian_hoa(diem, sai_so_m=SAI_SO_DON_GIAN_M):
+    """Bỏ bớt điểm thừa trên đường (thuật toán Douglas-Peucker) để gói nhỏ hơn."""
+    if len(diem) < 3:
+        return diem
+    kx = 111320.0 * math.cos(math.radians(diem[0][0]))
+    ky = 110540.0
+    xy = [(p[1] * kx, p[0] * ky) for p in diem]
+    giu = [False] * len(diem)
+    giu[0] = giu[-1] = True
+    viec = [(0, len(diem) - 1)]
+    while viec:
+        a, b = viec.pop()
+        ax, ay = xy[a]
+        dx, dy = xy[b][0] - ax, xy[b][1] - ay
+        l2 = dx * dx + dy * dy
+        xa_nhat, i_xa = -1.0, -1
+        for i in range(a + 1, b):
+            px, py = xy[i][0] - ax, xy[i][1] - ay
+            t = 0.0 if l2 == 0 else max(0.0, min(1.0, (px * dx + py * dy) / l2))
+            d = math.hypot(px - t * dx, py - t * dy)
+            if d > xa_nhat:
+                xa_nhat, i_xa = d, i
+        if xa_nhat > sai_so_m:
+            giu[i_xa] = True
+            viec += [(a, i_xa), (i_xa, b)]
+    return [p for p, g in zip(diem, giu) if g]
+
+
+def ma_hoa_polyline(diem):
+    """Mã hóa dãy tọa độ thành chuỗi ngắn (kiểu "encoded polyline", độ chính xác 5 chữ số thập phân)."""
+    kq, truoc_lat, truoc_lon = [], 0, 0
+    for lat, lon in diem:
+        ilat, ilon = round(lat * 1e5), round(lon * 1e5)
+        for v in (ilat - truoc_lat, ilon - truoc_lon):
+            v = ~(v << 1) if v < 0 else v << 1
+            while v >= 0x20:
+                kq.append(chr((0x20 | (v & 0x1F)) + 63))
+                v >>= 5
+            kq.append(chr(v + 63))
+        truoc_lat, truoc_lon = ilat, ilon
+    return "".join(kq)
+
+
+def toc_do_uoc_tinh(loai, mot_chieu, khu_dan_cu):
+    """Tốc độ tối đa của ô tô con khi bản đồ không ghi, theo Thông tư 38/2024/TT-BGTVT.
+
+    Trong khu đông dân cư: đường đôi hoặc một chiều 60, đường hai chiều 50.
+    Ngoài khu đông dân cư: đường đôi hoặc một chiều 90, đường hai chiều 80.
+    Cao tốc không ghi biển: lấy 90 cho chắc. "Đường đôi" đoán theo thẻ một chiều của OSM.
+    """
+    if loai == "motorway":
+        return 90
+    doi = mot_chieu and loai in DUONG_CHINH
+    if khu_dan_cu:
+        return 60 if doi else 50
+    return 90 if doi else 80
+
+
+def xuat_toc_do(doc, tep, phien_ban, luc_chay):
+    """Ghi gói giới hạn tốc độ của một khu vực, nén gzip. Trả về (sha256, số đoạn, số byte)."""
+    def mat_do(lat, lon):
+        o = (int(lat * 100), int(lon * 100))
+        return sum(doc.mat_do.get((o[0] + i, o[1] + j), 0.0) for i in (-1, 0, 1) for j in (-1, 0, 1)) / 9
+
+    doan = []
+    for ma, gioi_han, mot_chieu, nhanh, toa in doc.duong:
+        giua = toa[len(toa) // 2]
+        kdc = mat_do(*giua) > MAT_DO_KHU_DAN_CU
+        co = (1 if mot_chieu else 0) | (2 if kdc else 0) | (4 if nhanh else 0)
+        doan.append([ma, gioi_han, co, toc_do_uoc_tinh(XE_CHAY[ma], mot_chieu, kdc), ma_hoa_polyline(toa)])
+    noi_dung = json.dumps({
+        "phien_ban": phien_ban,
+        "cap_nhat_luc": luc_chay,
+        "loai_duong": XE_CHAY,
+        "cot": ["loai_duong", "gioi_han_ban_do", "co", "uoc_tinh", "toa_do"],
+        "giai_thich": {
+            "gioi_han_ban_do": "km/h theo thẻ maxspeed của OSM; 0 là bản đồ không ghi",
+            "co": "cộng các số: 1 một chiều, 2 đoán là khu đông dân cư, 4 đường nhánh nối",
+            "uoc_tinh": "km/h dùng khi bản đồ không ghi (Thông tư 38/2024/TT-BGTVT), báo là 'ước tính'",
+            "toa_do": "encoded polyline, 5 chữ số thập phân",
+        },
+        "giay_phep": "Dữ liệu © những người đóng góp OpenStreetMap, giấy phép ODbL",
+        "doan": doan,
+    }, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    tep = Path(tep)
+    tep.parent.mkdir(parents=True, exist_ok=True)
+    nen = gzip.compress(noi_dung, compresslevel=9, mtime=0)
+    tep.write_bytes(nen)
+    return hashlib.sha256(nen).hexdigest(), len(doan), len(nen)
+
+
 def cung_huong(a, b):
     if a["huong"] is None or b["huong"] is None:
         return True
@@ -158,6 +256,8 @@ class DocChinh(osmium.SimpleHandler):
         self.nut_theo_ten = {}          # tên -> {số hiệu nút: (lat, lon)}
         self.khung = [90.0, 180.0, -90.0, -180.0]   # khung bao của khu vực
         self.cao_toc = {}               # tên cao tốc (đã chuẩn hóa) -> các số hiệu trên bản đồ
+        self.duong = []                 # đoạn đường cho gói giới hạn tốc độ
+        self.mat_do = {}                # ô lưới 0,01 độ -> mét đường khu dân cư
         self.toa_do = {}
         self.diem = []
         self.thong_ke = {k: {"m": 0.0, "m_co_toc_do": 0.0} for k in DUONG_CHINH + DUONG_PHU}
@@ -216,6 +316,16 @@ class DocChinh(osmium.SimpleHandler):
             dai = osmium.geom.haversine_distance(w.nodes)
         except osmium.InvalidLocationError:
             return
+        toa = [(n.location.lat, n.location.lon) for n in w.nodes]
+        gh = [doc_toc_do(w.tags.get(k)) for k in ("maxspeed", "maxspeed:forward", "maxspeed:backward")]
+        gh = [x for x in gh if x]
+        mot_chieu = (w.tags.get("oneway") in ("yes", "1", "-1") or loai == "motorway"
+                     or w.tags.get("junction") == "roundabout")
+        self.duong.append((MA_LOAI[loai], min(gh) if gh else 0, mot_chieu, hw.endswith("_link"),
+                           don_gian_hoa(toa)))
+        if loai in ("residential", "living_street"):
+            o = (int(toa[0][0] * 100), int(toa[0][1] * 100))
+            self.mat_do[o] = self.mat_do.get(o, 0.0) + dai
         self.thong_ke[loai]["m"] += dai
         if "maxspeed" in w.tags or "maxspeed:forward" in w.tags or "maxspeed:backward" in w.tags:
             self.thong_ke[loai]["m_co_toc_do"] += dai
@@ -636,6 +746,9 @@ def main():
             "giay_phep": "Dữ liệu OpenStreetMap © những người đóng góp OpenStreetMap (ODbL); nguồn khác ghi trong trường nguon của từng camera",
             "camera": camera,
         })
+        sha_toc_do, so_doan, co_toc_do = xuat_toc_do(doc, GOC / "du_lieu" / kv["ma"] / "toc_do.json.gz",
+                                                     phien_ban, luc_chay)
+        print(f"   gói tốc độ: {so_doan} đoạn, {co_toc_do / 1e6:.1f} MB", flush=True)
         sha_tuyen = ghi_json(GOC / "du_lieu" / kv["ma"] / "tuyen.json", {
             "phien_ban": phien_ban,
             "cap_nhat_luc": luc_chay,
@@ -650,7 +763,9 @@ def main():
                         "tep": f"du_lieu/{kv['ma']}/camera.json", "sha256": sha,
                         "so_camera": len(camera),
                         "tep_tuyen": f"du_lieu/{kv['ma']}/tuyen.json", "sha256_tuyen": sha_tuyen,
-                        "so_tuyen": len(tuyen)})
+                        "so_tuyen": len(tuyen),
+                        "tep_toc_do": f"du_lieu/{kv['ma']}/toc_do.json.gz", "sha256_toc_do": sha_toc_do,
+                        "so_doan": so_doan, "kich_thuoc_toc_do": co_toc_do})
         tin_cay = {}
         for c in camera:
             tin_cay[c["tin_cay"]] = tin_cay.get(c["tin_cay"], 0) + 1
