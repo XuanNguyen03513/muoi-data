@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-16T17:20+07:00",
+ "cap_nhat_luc": "2026-12-17T00:22+07:00",
  "du_lieu_osm_ngay": "2026-12-15T21:21:14Z",
  "khu_vuc": [
   {
@@ -1879,29 +1879,40 @@
     "phan_tram_tat_ca": 10.9
    },
    "bien_cam": {
-    "so_diem": 1215,
-    "so_bien": 1038,
+    "so_diem": 1273,
+    "so_bien": 1110,
     "theo_loai": {
-     "no_u_turn": 153,
-     "no_left_turn": 318,
-     "no_right_turn": 208,
+     "no_u_turn": 154,
+     "no_left_turn": 332,
+     "no_right_turn": 222,
      "only_straight_on": 12,
-     "no_straight_on": 58,
-     "only_right_turn": 14,
-     "no_left_turn (theo giờ)": 75,
-     "no_right_turn (theo giờ)": 77,
-     "no_straight_on (theo giờ)": 107,
+     "no_straight_on": 60,
+     "only_right_turn": 15,
+     "no_left_turn (theo giờ)": 97,
+     "no_right_turn (theo giờ)": 92,
+     "no_straight_on (theo giờ)": 109,
      "no_u_turn (theo giờ)": 11,
-     "only_left_turn": 5
+     "only_left_turn": 5,
+     "only_u_turn": 1
     },
     "so_lan": 296,
     "bo_qua": {
-     "quan_he_thieu_thanh_phan": 14,
-     "khong_thay_duong": 79,
+     "quan_he_thieu_thanh_phan": 10,
+     "khong_thay_duong": 11,
      "nga_tu_giua_duong": 15,
      "qua_ngan": 6
     },
-    "kich_thuoc": 291508
+    "so_bo_sung": {
+     "doc": 0,
+     "het_han": 0,
+     "chua_hieu_luc": 0,
+     "sai_cach_ghi": [],
+     "dat_duoc": 0,
+     "khong_dat_duoc": [],
+     "bo_osm": 0,
+     "tu_kiem_tra": "37/40"
+    },
+    "kich_thuoc": 307413
    }
   },
   {
@@ -2564,6 +2575,16 @@
      "khong_thay_duong": 0,
      "nga_tu_giua_duong": 0,
      "qua_ngan": 0
+    },
+    "so_bo_sung": {
+     "doc": 0,
+     "het_han": 0,
+     "chua_hieu_luc": 0,
+     "sai_cach_ghi": [],
+     "dat_duoc": 0,
+     "khong_dat_duoc": [],
+     "bo_osm": 0,
+     "tu_kiem_tra": "0/0"
     },
     "kich_thuoc": 821
    }
@@ -5139,6 +5160,16 @@
      "nga_tu_giua_duong": 0,
      "qua_ngan": 0
     },
+    "so_bo_sung": {
+     "doc": 0,
+     "het_han": 0,
+     "chua_hieu_luc": 0,
+     "sai_cach_ghi": [],
+     "dat_duoc": 0,
+     "khong_dat_duoc": [],
+     "bo_osm": 0,
+     "tu_kiem_tra": "7/7"
+    },
     "kich_thuoc": 2430
    }
   },
@@ -5761,6 +5792,16 @@
      "khong_thay_duong": 0,
      "nga_tu_giua_duong": 0,
      "qua_ngan": 0
+    },
+    "so_bo_sung": {
+     "doc": 0,
+     "het_han": 0,
+     "chua_hieu_luc": 0,
+     "sai_cach_ghi": [],
+     "dat_duoc": 0,
+     "khong_dat_duoc": [],
+     "bo_osm": 0,
+     "tu_kiem_tra": "7/8"
     },
     "kich_thuoc": 2824
    }
