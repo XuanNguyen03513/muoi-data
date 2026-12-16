@@ -1,6 +1,6 @@
 # Độ phủ giới hạn tốc độ trên OpenStreetMap
 
-Lần chạy: 2026-12-16T06:50+07:00. Dữ liệu OSM tính đến: 2026-12-14T21:21:21Z.
+Lần chạy: 2026-12-16T07:01+07:00. Dữ liệu OSM tính đến: 2026-12-15T21:21:14Z.
 
 "Đường chính" gồm cao tốc, quốc lộ và đường cấp 1 đến cấp 3. Đoạn nào thiếu giới hạn, app dùng mức mặc định theo loại đường và gắn nhãn "ước tính".
 
@@ -15,7 +15,7 @@ Lần chạy: 2026-12-16T06:50+07:00. Dữ liệu OSM tính đến: 2026-12-14T2
 | Loại đường | Tổng km | Km có giới hạn | Tỷ lệ |
 |---|---:|---:|---:|
 | Cao tốc | 407.7 | 355.1 | 87.1% |
-| Quốc lộ chính | 747.1 | 307.0 | 41.1% |
+| Quốc lộ chính | 747.0 | 307.3 | 41.1% |
 | Đường cấp 1 | 986.9 | 429.0 | 43.5% |
 | Đường cấp 2 | 974.9 | 392.8 | 40.3% |
 | Đường cấp 3 | 1898.5 | 510.8 | 26.9% |
@@ -53,12 +53,12 @@ Tuyến có camera (nhắc theo tuyến; 38 dòng không rõ tuyến):
 | Loại đường | Tổng km | Km có giới hạn | Tỷ lệ |
 |---|---:|---:|---:|
 | Cao tốc | 123.8 | 121.0 | 97.7% |
-| Quốc lộ chính | 924.2 | 15.1 | 1.6% |
+| Quốc lộ chính | 925.6 | 16.5 | 1.8% |
 | Đường cấp 1 | 366.3 | 6.4 | 1.7% |
 | Đường cấp 2 | 1121.7 | 58.0 | 5.2% |
-| Đường cấp 3 | 2073.5 | 15.3 | 0.7% |
+| Đường cấp 3 | 2072.1 | 15.3 | 0.7% |
 | Đường nhỏ | 4085.5 | 6.4 | 0.2% |
-| Đường khu dân cư | 10848.5 | 0.0 | 0.0% |
+| Đường khu dân cư | 10848.9 | 0.0 | 0.0% |
 | Ngõ, phố ưu tiên đi bộ | 0.0 | 0.0 |  |
 
 Lý do chưa định vị được: ghi theo cây số, chưa định vị được: 73; không thấy tên đường trên bản đồ: 1; địa chỉ không đủ để định vị: 16
@@ -99,10 +99,8 @@ Tuyến có camera (nhắc theo tuyến; 46 dòng không rõ tuyến):
 
 | Tuyến | Số vị trí | Km ghi trong nguồn | Có trên bản đồ |
 |---|---:|---|---|
-| Quốc lộ 2A | 56 | 0.9, 4.5, 34.1, 111 | chưa khớp |
-| Quốc lộ 2 | 37 | 0.9, 4, 4.5, 15.3, 28.8, 34.1, 38.1, 75, 76.7, 83.9, 84, 84.1 … | có |
-| Quốc lộ 6 | 20 | 39.5, 42.9, 68.2, 68.3, 80.4, 86.8, 102.4, 102.7, 102.8, 103.2, 130.4 | có |
-| Quốc lộ 6A | 20 | 40.2, 54.1, 64.1, 68.3, 83.4, 85.9, 86, 102.3, 103.2, 103.3, 103.6, 130.4 … | chưa khớp |
+| Quốc lộ 2 | 93 | 0.9, 4, 4.5, 15.3, 28.8, 34.1, 38.1, 75, 76.7, 83.9, 84, 84.1 … | có |
+| Quốc lộ 6 | 40 | 39.5, 40.2, 42.9, 54.1, 64.1, 68.2, 68.3, 80.4, 83.4, 85.9, 86, 86.8 … | có |
 | Đường Ho Chi Minh | 14 | 489.7, 493.2, 493.3, 500 | có |
 | Quốc lộ 32C | 9 | 1.5, 1.8, 20 | có |
 | Đường tỉnh 310 | 7 | 7.9, 8, 8.1 | có |
@@ -113,16 +111,15 @@ Tuyến có camera (nhắc theo tuyến; 46 dòng không rõ tuyến):
 | Quốc lộ 2C | 3 | 9.8, 29, 46.5 | có |
 | Đường tỉnh 314 | 2 | 8.9 | có |
 | Đường Ton Duc Thang | 2 | 16.2 | có |
+| Quốc lộ 21 | 2 | 87.2, 87.5 | có |
 | Đường tỉnh 323 | 2 | 50.4 | có |
 | Đường Tranh | 2 | 4 | chưa khớp |
 | Đường To Duc Thang | 1 | 16.2 | chưa khớp |
 | Quốc lộ 70B | 1 | 92 | có |
 | Đường tỉnh 313 | 1 | 3 | có |
-| Quốc lộ 21A | 1 | 87.5 | chưa khớp |
 | Đường tỉnh 302 | 1 | 20.8 | có |
 | Đường tỉnh 317G | 1 | 24.4 | có |
 | Đường Tranh Vinh Yen | 1 | 4 | chưa khớp |
-| Quốc lộ 21 | 1 | 87.2 | có |
 
 ## Tỉnh Ninh Bình
 
@@ -149,9 +146,9 @@ Tuyến có camera (nhắc theo tuyến; 20 dòng không rõ tuyến):
 
 | Tuyến | Số vị trí | Km ghi trong nguồn | Có trên bản đồ |
 |---|---:|---|---|
-| Quốc lộ 45 | 20 | 209, 263, 264.2, 269.9, 271, 283.8, 283.9, 284, 287.8, 289, 289.8, 289.9 … | có |
-| Quốc lộ 1A | 5 | 144.7, 222.4, 259.3, 260.6 | chưa khớp |
-| Cao tốc Pháp Vân - Cầu Giẽ - Ninh Bình | 4 | 209, 216, 216.5, 234 | chưa khớp |
+| Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45 | 20 | 209, 263, 264.2, 269.9, 271, 283.8, 283.9, 284, 287.8, 289, 289.8, 289.9 … | có |
+| Quốc lộ 1 | 5 | 144.7, 222.4, 259.3, 260.6 | có |
+| Cao tốc Pháp Vân - Cầu Giẽ - Ninh Bình | 4 | 209, 216, 216.5, 234 | có |
 | Cao tốc Pháp Vân - CG - CB - MS Địa bàn Tỉnh Ninh Bình | 4 | 209, 263, 269.9, 270.4 | chưa khớp |
 | Quốc lộ 21B | 3 | 73.5 | có |
 | Đường tỉnh 479 | 3 | 3.5, 3.7 | có |

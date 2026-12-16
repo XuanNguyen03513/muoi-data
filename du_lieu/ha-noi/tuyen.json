@@ -1,6 +1,6 @@
 {
- "phien_ban": 202612160650,
- "cap_nhat_luc": "2026-12-16T06:50+07:00",
+ "phien_ban": 202612160701,
+ "cap_nhat_luc": "2026-12-16T07:01+07:00",
  "khu_vuc": "ha-noi",
  "ghi_chu": "Tuyến có camera nhưng chưa biết vị trí chính xác (nguồn chỉ ghi số km). App nhắc theo tuyến, không đặt điểm.",
  "tuyen": [
@@ -242,5 +242,48 @@
    "tin_cay": "thap"
   }
  ],
- "khong_ro_tuyen": 38
+ "khong_ro_tuyen": 38,
+ "cao_toc_tren_ban_do": {
+  "caotoccaugieninhbinh": [
+   "CT.01"
+  ],
+  "caotochanoibacgiang": [
+   "CT.01",
+   "CT.37",
+   "QL.1"
+  ],
+  "caotochanoihaiphong": [
+   "CT.04"
+  ],
+  "caotochanoilaocai": [
+   "CT.05",
+   "CT.38"
+  ],
+  "caotochanoithainguyen": [
+   "CT.07",
+   "CT.37"
+  ],
+  "caotochoalachoabinh": [
+   "CT.03"
+  ],
+  "caotocnoibaibacninh": [
+   "CT.09",
+   "CT.38",
+   "QL.18"
+  ],
+  "caotocphapvancaugie": [
+   "CT.01",
+   "QL.1"
+  ],
+  "caotocvanhdai3": [
+   "CT.01",
+   "CT.37",
+   "QL.1"
+  ],
+  "caotocvanhdai3tphanoi": [
+   "CT.01",
+   "CT.37",
+   "QL.1"
+  ]
+ }
 }

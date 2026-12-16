@@ -1,32 +1,13 @@
 {
- "phien_ban": 202612160650,
- "cap_nhat_luc": "2026-12-16T06:50+07:00",
+ "phien_ban": 202612160701,
+ "cap_nhat_luc": "2026-12-16T07:01+07:00",
  "khu_vuc": "phu-tho",
  "ghi_chu": "Tuyến có camera nhưng chưa biết vị trí chính xác (nguồn chỉ ghi số km). App nhắc theo tuyến, không đặt điểm.",
  "tuyen": [
   {
-   "ma": "ql2a",
-   "ten": "Quốc lộ 2A",
-   "so_vi_tri": 56,
-   "km": [
-    0.9,
-    4.5,
-    34.1,
-    111.0
-   ],
-   "loai": {
-    "toc_do": 56
-   },
-   "nguon": [
-    "kiemtraphatnguoi"
-   ],
-   "tren_ban_do": false,
-   "tin_cay": "thap"
-  },
-  {
    "ma": "ql2",
    "ten": "Quốc lộ 2",
-   "so_vi_tri": 37,
+   "so_vi_tri": 93,
    "km": [
     0.9,
     4,
@@ -40,10 +21,11 @@
     83.9,
     84,
     84.1,
-    107.6
+    107.6,
+    111.0
    ],
    "loai": {
-    "toc_do": 37
+    "toc_do": 93
    },
    "nguon": [
     "kiemtraphatnguoi"
@@ -54,43 +36,24 @@
   {
    "ma": "ql6",
    "ten": "Quốc lộ 6",
-   "so_vi_tri": 20,
+   "so_vi_tri": 40,
    "km": [
     39.5,
+    40.2,
     42.9,
+    54.1,
+    64.1,
     68.2,
     68.3,
     80.4,
-    86.8,
-    102.4,
-    102.7,
-    102.8,
-    103.2,
-    130.4
-   ],
-   "loai": {
-    "giam_sat": 7,
-    "toc_do": 13
-   },
-   "nguon": [
-    "kiemtraphatnguoi"
-   ],
-   "tren_ban_do": true,
-   "tin_cay": "thap"
-  },
-  {
-   "ma": "ql6a",
-   "ten": "Quốc lộ 6A",
-   "so_vi_tri": 20,
-   "km": [
-    40.2,
-    54.1,
-    64.1,
-    68.3,
     83.4,
     85.9,
     86.0,
+    86.8,
     102.3,
+    102.4,
+    102.7,
+    102.8,
     103.2,
     103.3,
     103.6,
@@ -98,13 +61,13 @@
     866.0
    ],
    "loai": {
-    "giam_sat": 16,
-    "toc_do": 4
+    "giam_sat": 23,
+    "toc_do": 17
    },
    "nguon": [
     "kiemtraphatnguoi"
    ],
-   "tren_ban_do": false,
+   "tren_ban_do": true,
    "tin_cay": "thap"
   },
   {
@@ -286,6 +249,23 @@
    "tin_cay": "thap"
   },
   {
+   "ma": "ql21",
+   "ten": "Quốc lộ 21",
+   "so_vi_tri": 2,
+   "km": [
+    87.2,
+    87.5
+   ],
+   "loai": {
+    "giam_sat": 2
+   },
+   "nguon": [
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "thap"
+  },
+  {
    "ma": "323",
    "ten": "Đường tỉnh 323",
    "so_vi_tri": 2,
@@ -366,22 +346,6 @@
    "tin_cay": "thap"
   },
   {
-   "ma": "ql21a",
-   "ten": "Quốc lộ 21A",
-   "so_vi_tri": 1,
-   "km": [
-    87.5
-   ],
-   "loai": {
-    "giam_sat": 1
-   },
-   "nguon": [
-    "kiemtraphatnguoi"
-   ],
-   "tren_ban_do": false,
-   "tin_cay": "thap"
-  },
-  {
    "ma": "302",
    "ten": "Đường tỉnh 302",
    "so_vi_tri": 1,
@@ -428,23 +392,23 @@
    ],
    "tren_ban_do": false,
    "tin_cay": "thap"
-  },
-  {
-   "ma": "ql21",
-   "ten": "Quốc lộ 21",
-   "so_vi_tri": 1,
-   "km": [
-    87.2
-   ],
-   "loai": {
-    "giam_sat": 1
-   },
-   "nguon": [
-    "kiemtraphatnguoi"
-   ],
-   "tren_ban_do": true,
-   "tin_cay": "thap"
   }
  ],
- "khong_ro_tuyen": 46
+ "khong_ro_tuyen": 46,
+ "cao_toc_tren_ban_do": {
+  "caotochanoilaocai": [
+   "CT.05"
+  ],
+  "caotochoalachoabinh": [
+   "CT.03"
+  ],
+  "caotocphuthobavi": [
+   "CT.02",
+   "HCM"
+  ],
+  "caotoctuyenquangphutho": [
+   "CT.02",
+   "HCM"
+  ]
+ }
 }

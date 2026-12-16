@@ -1,12 +1,12 @@
 {
- "phien_ban": 202612160650,
- "cap_nhat_luc": "2026-12-16T06:50+07:00",
+ "phien_ban": 202612160701,
+ "cap_nhat_luc": "2026-12-16T07:01+07:00",
  "khu_vuc": "ninh-binh",
  "ghi_chu": "Tuyến có camera nhưng chưa biết vị trí chính xác (nguồn chỉ ghi số km). App nhắc theo tuyến, không đặt điểm.",
  "tuyen": [
   {
-   "ma": "ql45",
-   "ten": "Quốc lộ 45",
+   "ma": "ct:phapvancaobo",
+   "ten": "Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
    "so_vi_tri": 20,
    "km": [
     209,
@@ -36,12 +36,19 @@
    "nguon": [
     "kiemtraphatnguoi"
    ],
+   "ref_osm": [
+    "CT.01"
+   ],
+   "ten_osm": [
+    "caotoccaobomaison",
+    "caotocmaisonquoclo45"
+   ],
    "tren_ban_do": true,
    "tin_cay": "thap"
   },
   {
-   "ma": "ql1a",
-   "ten": "Quốc lộ 1A",
+   "ma": "ql1",
+   "ten": "Quốc lộ 1",
    "so_vi_tri": 5,
    "km": [
     144.7,
@@ -55,7 +62,7 @@
    "nguon": [
     "kiemtraphatnguoi"
    ],
-   "tren_ban_do": false,
+   "tren_ban_do": true,
    "tin_cay": "thap"
   },
   {
@@ -75,9 +82,13 @@
    "nguon": [
     "kiemtraphatnguoi"
    ],
-   "ref_osm": [],
-   "ten_osm": [],
-   "tren_ban_do": false,
+   "ref_osm": [
+    "CT.01"
+   ],
+   "ten_osm": [
+    "caotoccaugieninhbinh"
+   ],
+   "tren_ban_do": true,
    "tin_cay": "thap"
   },
   {
@@ -167,5 +178,20 @@
    "tin_cay": "thap"
   }
  ],
- "khong_ro_tuyen": 20
+ "khong_ro_tuyen": 20,
+ "cao_toc_tren_ban_do": {
+  "caotoccaobomaison": [
+   "CT.01"
+  ],
+  "caotoccaugieninhbinh": [
+   "CT.01"
+  ],
+  "caotochungyenthaibinh": [
+   "CT.16"
+  ],
+  "caotocmaisonquoclo45": [
+   "CT.01"
+  ],
+  "caotocninhbinhhaiphong": []
+ }
 }
