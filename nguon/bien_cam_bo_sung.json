@@ -1,0 +1,23 @@
+{
+  "giai_thich": {
+    "muc_dich": "Biển cấm rẽ, cấm quay đầu, cấm đi thẳng mà bản đồ OpenStreetMap chưa có hoặc đã sai. Chủ dự án báo (ảnh chụp biển, bài trên mạng), đã kiểm tra mới ghi vào đây. Bộ xử lý hằng ngày đặt các biển này vào bien_cam.json cùng biển của bản đồ.",
+    "bien": {
+      "ma": "mã riêng, ví dụ bs-0001",
+      "khu_vuc": "ha-noi, tuyen-quang, ... (theo cau_hinh/khu_vuc.json)",
+      "lat, lon": "tọa độ ngã tư, lấy trên bản đồ OpenStreetMap (openstreetmap.org) hoặc từ GPS của điện thoại khi đứng tại chỗ",
+      "huong": "hướng xe đang đi khi tới ngã tư: Bắc, Đông Bắc, Đông, Đông Nam, Nam, Tây Nam, Tây, Tây Bắc, hoặc số độ (0 = Bắc, 90 = Đông)",
+      "tu_duong": "tên đường xe đang đi (không bắt buộc nếu đã ghi huong; ghi cả hai thì chắc hơn)",
+      "loai": "no_left_turn cấm rẽ trái, no_right_turn cấm rẽ phải, no_u_turn cấm quay đầu, no_straight_on cấm đi thẳng, only_left_turn / only_right_turn / only_straight_on chỉ được đi hướng đó",
+      "gio": "để trống nếu cấm cả ngày; theo giờ thì ghi như 'Mo-Fr 06:00-09:00,16:00-19:30' (Mo..Su = thứ Hai..Chủ nhật). Ghi giờ mà sai cách thì biển bị bỏ, không coi là cấm cả ngày",
+      "vao": "tên đường bị cấm rẽ vào (để Muối nói 'cấm rẽ trái vào phố ...')",
+      "nguon": "biển lấy từ đâu: 'Anh Hải chụp biển ngày ...', 'Thông báo của Sở ... ngày ...', 'Bài nhóm Facebook ... ngày ..., anh Hải đã đi xem'",
+      "ngay_ghi": "ngày ghi vào sổ, YYYY-MM-DD",
+      "tu_ngay": "không bắt buộc: biển bắt đầu áp dụng từ ngày nào",
+      "het_han": "không bắt buộc: biển tạm (phân luồng, thi công) hết áp dụng sau ngày nào",
+      "tin_cay": "cao (thấy biển tận mắt / thông báo chính thức), vua, thap"
+    },
+    "bo_osm": "biển trên bản đồ đã không còn hoặc sai: ghi mã quan hệ OSM (ví dụ r16280234), lý do và ngày; bộ xử lý sẽ bỏ biển đó"
+  },
+  "bien": [],
+  "bo_osm": []
+}
