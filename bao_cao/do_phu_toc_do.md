@@ -1,6 +1,6 @@
 # Độ phủ giới hạn tốc độ trên OpenStreetMap
 
-Lần chạy: 2026-12-16T07:01+07:00. Dữ liệu OSM tính đến: 2026-12-15T21:21:14Z.
+Lần chạy: 2026-12-16T08:25+07:00. Dữ liệu OSM tính đến: 2026-12-15T21:21:14Z.
 
 "Đường chính" gồm cao tốc, quốc lộ và đường cấp 1 đến cấp 3. Đoạn nào thiếu giới hạn, app dùng mức mặc định theo loại đường và gắn nhãn "ước tính".
 
@@ -149,7 +149,7 @@ Tuyến có camera (nhắc theo tuyến; 20 dòng không rõ tuyến):
 | Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45 | 20 | 209, 263, 264.2, 269.9, 271, 283.8, 283.9, 284, 287.8, 289, 289.8, 289.9 … | có |
 | Quốc lộ 1 | 5 | 144.7, 222.4, 259.3, 260.6 | có |
 | Cao tốc Pháp Vân - Cầu Giẽ - Ninh Bình | 4 | 209, 216, 216.5, 234 | có |
-| Cao tốc Pháp Vân - CG - CB - MS Địa bàn Tỉnh Ninh Bình | 4 | 209, 263, 269.9, 270.4 | chưa khớp |
+| Cao tốc Pháp Vân - CG - CB - MS Địa bàn Tỉnh Ninh Bình | 4 | 209, 263, 269.9, 270.4 | có |
 | Quốc lộ 21B | 3 | 73.5 | có |
 | Đường tỉnh 479 | 3 | 3.5, 3.7 | có |
 | Đường tỉnh 477 | 1 | 8.9 | có |

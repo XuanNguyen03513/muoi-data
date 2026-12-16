@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-16T07:01+07:00",
+ "cap_nhat_luc": "2026-12-16T08:25+07:00",
  "du_lieu_osm_ngay": "2026-12-15T21:21:14Z",
  "khu_vuc": [
   {
@@ -5550,9 +5550,15 @@
      "nguon": [
       "kiemtraphatnguoi"
      ],
-     "ref_osm": [],
-     "ten_osm": [],
-     "tren_ban_do": false,
+     "ref_osm": [
+      "CT.01"
+     ],
+     "ten_osm": [
+      "caotoccaobomaison",
+      "caotoccaugieninhbinh",
+      "caotocmaisonquoclo45"
+     ],
+     "tren_ban_do": true,
      "tin_cay": "thap"
     },
     {

@@ -1,6 +1,6 @@
 {
- "phien_ban": 202612160701,
- "cap_nhat_luc": "2026-12-16T07:01+07:00",
+ "phien_ban": 202612160825,
+ "cap_nhat_luc": "2026-12-16T08:25+07:00",
  "du_lieu_osm_ngay": "2026-12-15T21:21:14Z",
  "khu_vuc": [
   {
@@ -8,11 +8,15 @@
    "ten": "Thành phố Hà Nội",
    "ten_cu": [],
    "tep": "du_lieu/ha-noi/camera.json",
-   "sha256": "7778ac54bc3f376f75860469c01a489dd857b48f033d1a120c1c5a40d49bcac3",
+   "sha256": "79ccf66aae4f682f00ccda9353f0f4eec0dde9af26284a032b684dfd697f56d2",
    "so_camera": 299,
    "tep_tuyen": "du_lieu/ha-noi/tuyen.json",
-   "sha256_tuyen": "8204f7ea92c4789b731dabd44c13d989f76d691b41fea53fdb452b0df1879902",
-   "so_tuyen": 12
+   "sha256_tuyen": "383c58c2c80bfba59ef70ab265f14947b79d6ddf734b037dda5cc3933f95b70a",
+   "so_tuyen": 12,
+   "tep_toc_do": "du_lieu/ha-noi/toc_do.json.gz",
+   "sha256_toc_do": "6045dc0d9f7847c057914938dc6e55e67a8cf16c14a55a4e5efcf021ad6e95b0",
+   "so_doan": 118098,
+   "kich_thuoc_toc_do": 1496259
   },
   {
    "ma": "tuyen-quang",
@@ -21,11 +25,15 @@
     "Hà Giang"
    ],
    "tep": "du_lieu/tuyen-quang/camera.json",
-   "sha256": "497e206768d44ca77ea357fc263c4cbc59df7ed2b958fe4d0d53719d9a9501a4",
+   "sha256": "0424626383cd358e19c587fb8bb53f1dba2fcfb13da6551a5f66ef4e5f387b2d",
    "so_camera": 0,
    "tep_tuyen": "du_lieu/tuyen-quang/tuyen.json",
-   "sha256_tuyen": "8ffcf202aeaef7a31ddf0dc78676b05a19f7a5c1e4f57c0ad88789ec4decda75",
-   "so_tuyen": 6
+   "sha256_tuyen": "5455a692f98ee29e54ea6a6de2fe667b9648f8e866a0dc856ce2ac734adb03cf",
+   "so_tuyen": 6,
+   "tep_toc_do": "du_lieu/tuyen-quang/toc_do.json.gz",
+   "sha256_toc_do": "2675da6955735520d003ba8ce97c34e7337a63616efc95db27faff58e8f42bcc",
+   "so_doan": 37411,
+   "kich_thuoc_toc_do": 1138767
   },
   {
    "ma": "phu-tho",
@@ -35,11 +43,15 @@
     "Hòa Bình"
    ],
    "tep": "du_lieu/phu-tho/camera.json",
-   "sha256": "300cd6e21257556cb6e218f093c63b3c25d166d8558baa17d54dde575781c513",
+   "sha256": "e2bb2c6c540c3486b037843152659d5511c2d8ba83b66c911c5bc421e0c20dfd",
    "so_camera": 3,
    "tep_tuyen": "du_lieu/phu-tho/tuyen.json",
-   "sha256_tuyen": "9c5dd57cf5b28cd437e49fef66218188cadd0ccdc9d26abb2864d856268c5660",
-   "so_tuyen": 21
+   "sha256_tuyen": "16c22efc255ab1e9229557b13ad438090e7369212ed68b0f5ec3375ddba3d989",
+   "so_tuyen": 21,
+   "tep_toc_do": "du_lieu/phu-tho/toc_do.json.gz",
+   "sha256_toc_do": "c9a8faa704a3123fc2b3688a68c1fd2db02b3d6fef0bdb228a8e5eb61dbaac8a",
+   "so_doan": 82111,
+   "kich_thuoc_toc_do": 1523389
   },
   {
    "ma": "ninh-binh",
@@ -49,11 +61,15 @@
     "Nam Định"
    ],
    "tep": "du_lieu/ninh-binh/camera.json",
-   "sha256": "308f03eab68fdda89edfd479b1e1f640285ca9d2632f851311b7f496979492b7",
+   "sha256": "2878835cf8d120dbfff918a205599d5dc19c7bc59a28bdfb3806c61e803ebf07",
    "so_camera": 0,
    "tep_tuyen": "du_lieu/ninh-binh/tuyen.json",
-   "sha256_tuyen": "eafe2e4bafa6d8d36295d52a7ff451cab8d67403ed397a7960b5a9e23e3e4aac",
-   "so_tuyen": 8
+   "sha256_tuyen": "d94184e3f90715fb488594076127fc5ef453a70dbc1e237dce6002651b5d5361",
+   "so_tuyen": 8,
+   "tep_toc_do": "du_lieu/ninh-binh/toc_do.json.gz",
+   "sha256_toc_do": "afa326af82a2a3f53247af18877b964e9341b446ec638474f8a9fd67d9249966",
+   "so_doan": 92147,
+   "kich_thuoc_toc_do": 1076125
   }
  ]
 }
