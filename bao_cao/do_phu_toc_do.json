@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-16T08:25+07:00",
+ "cap_nhat_luc": "2026-12-16T17:20+07:00",
  "du_lieu_osm_ngay": "2026-12-15T21:21:14Z",
  "khu_vuc": [
   {
@@ -1877,6 +1877,31 @@
     ],
     "phan_tram_duong_chinh": 39.8,
     "phan_tram_tat_ca": 10.9
+   },
+   "bien_cam": {
+    "so_diem": 1215,
+    "so_bien": 1038,
+    "theo_loai": {
+     "no_u_turn": 153,
+     "no_left_turn": 318,
+     "no_right_turn": 208,
+     "only_straight_on": 12,
+     "no_straight_on": 58,
+     "only_right_turn": 14,
+     "no_left_turn (theo giờ)": 75,
+     "no_right_turn (theo giờ)": 77,
+     "no_straight_on (theo giờ)": 107,
+     "no_u_turn (theo giờ)": 11,
+     "only_left_turn": 5
+    },
+    "so_lan": 296,
+    "bo_qua": {
+     "quan_he_thieu_thanh_phan": 14,
+     "khong_thay_duong": 79,
+     "nga_tu_giua_duong": 15,
+     "qua_ngan": 6
+    },
+    "kich_thuoc": 291508
    }
   },
   {
@@ -2528,6 +2553,19 @@
     ],
     "phan_tram_duong_chinh": 4.7,
     "phan_tram_tat_ca": 1.1
+   },
+   "bien_cam": {
+    "so_diem": 0,
+    "so_bien": 0,
+    "theo_loai": {},
+    "so_lan": 0,
+    "bo_qua": {
+     "quan_he_thieu_thanh_phan": 0,
+     "khong_thay_duong": 0,
+     "nga_tu_giua_duong": 0,
+     "qua_ngan": 0
+    },
+    "kich_thuoc": 821
    }
   },
   {
@@ -5085,6 +5123,23 @@
     ],
     "phan_tram_duong_chinh": 9.4,
     "phan_tram_tat_ca": 1.9
+   },
+   "bien_cam": {
+    "so_diem": 7,
+    "so_bien": 7,
+    "theo_loai": {
+     "no_u_turn": 1,
+     "no_straight_on": 2,
+     "no_left_turn": 4
+    },
+    "so_lan": 0,
+    "bo_qua": {
+     "quan_he_thieu_thanh_phan": 0,
+     "khong_thay_duong": 0,
+     "nga_tu_giua_duong": 0,
+     "qua_ngan": 0
+    },
+    "kich_thuoc": 2430
    }
   },
   {
@@ -5690,6 +5745,24 @@
     ],
     "phan_tram_duong_chinh": 18.5,
     "phan_tram_tat_ca": 3.6
+   },
+   "bien_cam": {
+    "so_diem": 8,
+    "so_bien": 8,
+    "theo_loai": {
+     "no_u_turn": 3,
+     "no_right_turn": 2,
+     "no_straight_on": 2,
+     "no_left_turn": 1
+    },
+    "so_lan": 0,
+    "bo_qua": {
+     "quan_he_thieu_thanh_phan": 0,
+     "khong_thay_duong": 0,
+     "nga_tu_giua_duong": 0,
+     "qua_ngan": 0
+    },
+    "kich_thuoc": 2824
    }
   }
  ]
