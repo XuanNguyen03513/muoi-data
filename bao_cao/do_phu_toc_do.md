@@ -1,6 +1,6 @@
 # Độ phủ giới hạn tốc độ trên OpenStreetMap
 
-Lần chạy: 2026-12-17T00:22+07:00. Dữ liệu OSM tính đến: 2026-12-15T21:21:14Z.
+Lần chạy: 2026-12-17T04:23+07:00. Dữ liệu OSM tính đến: 2026-12-15T21:21:14Z.
 
 "Đường chính" gồm cao tốc, quốc lộ và đường cấp 1 đến cấp 3. Đoạn nào thiếu giới hạn, app dùng mức mặc định theo loại đường và gắn nhãn "ước tính".
 
