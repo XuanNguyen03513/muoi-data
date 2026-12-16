@@ -754,7 +754,8 @@ def main():
         print(f"   gói tốc độ: {so_doan} đoạn, {co_toc_do / 1e6:.1f} MB", flush=True)
         sha_bien_cam, tk_bien_cam = xuat_bien_cam(
             thu_muc_tinh / f"{kv['ma']}.osm.pbf", GOC / "du_lieu" / kv["ma"] / "bien_cam.json",
-            phien_ban, luc_chay, kv["ma"], don_gian_hoa, ma_hoa_polyline)
+            phien_ban, luc_chay, kv["ma"], don_gian_hoa, ma_hoa_polyline,
+            tep_bo_sung=GOC / "nguon" / "bien_cam_bo_sung.json")
         print(f"   biển cấm/làn: {tk_bien_cam}", flush=True)
         sha_tuyen = ghi_json(GOC / "du_lieu" / kv["ma"] / "tuyen.json", {
             "phien_ban": phien_ban,
