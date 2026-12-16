@@ -432,7 +432,8 @@ def doan_cao_toc(dia_chi):
     if not m:
         return set()
     dau = re.split(r"\b(?:huong|km|doan|tai|thuoc|dia ban)\b", m.group(1))[0]
-    doan = [x.replace(" ", "") for x in dau.split("-") if x.strip()]
+    viet_tat = {"cg": "caugie", "cb": "caobo", "ms": "maison", "nb": "ninhbinh", "pv": "phapvan"}
+    doan = [viet_tat.get(x.replace(" ", ""), x.replace(" ", "")) for x in dau.split("-") if x.strip()]
     cap = {a + b for a, b in zip(doan, doan[1:]) if len(a) >= 4 and len(b) >= 4}   # hai đoạn liền nhau
     le = {x for x in doan if len(x) >= 5} - CHUNG_CHUNG
     return cap | le
