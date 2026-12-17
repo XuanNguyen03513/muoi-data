@@ -69,6 +69,7 @@ class DocTramDuong(osmium.SimpleHandler):
         super().__init__()
         self.tram = []
         self.doan = []          # (loại, giờ, chiều, tên, dãy nút, dãy tọa độ, id đường)
+        self.luu_y = []         # trường học, chợ: chỗ đông người cần đi chậm
 
     def _them_tram(self, loai_osm, the, lat, lon, ma):
         ten = the.get("name") or the.get("brand") or ""
@@ -94,8 +95,24 @@ class DocTramDuong(osmium.SimpleHandler):
             return "dung_nghi"
         return None
 
+    @staticmethod
+    def _loai_luu_y(the):
+        a = the.get("amenity")
+        if a in ("school", "kindergarten"):
+            return "truong"
+        if a == "marketplace":
+            return "cho"
+        return None
+
+    def _them_luu_y(self, loai, the, lat, lon, ban_kinh, ma):
+        self.luu_y.append({"id": ma, "loai": loai, "ten": the.get("name", ""),
+                           "lat": round(lat, 6), "lon": round(lon, 6), "r": int(min(ban_kinh, 150))})
+
     def node(self, n):
         the = {t.k: t.v for t in n.tags}
+        ly = self._loai_luu_y(the)
+        if ly and n.location.valid():
+            self._them_luu_y(ly, the, n.location.lat, n.location.lon, 0, f"n{n.id}")
         lt = self._loai_tram(the)
         if lt and n.location.valid():
             self._them_tram(lt, the, n.location.lat, n.location.lon, f"n{n.id}")
@@ -108,6 +125,13 @@ class DocTramDuong(osmium.SimpleHandler):
         except osmium.InvalidLocationError:
             return
         if len(toa) < 2:
+            return
+        ly = self._loai_luu_y(the)
+        if ly and refs[0] == refs[-1]:
+            pts = toa[:-1]
+            la = sum(p[0] for p in pts) / len(pts)
+            lo = sum(p[1] for p in pts) / len(pts)
+            self._them_luu_y(ly, the, la, lo, max(_dai([(la, lo), p]) for p in pts), f"w{w.id}")
             return
         lt = self._loai_tram(the)
         if lt:
@@ -232,6 +256,16 @@ def xuat_tram_duong(pbf, thu_muc, phien_ban, luc_chay, ma_khu_vuc, don_gian_hoa,
         tram.append(t)
         luoi.setdefault((t["loai"], cy, cx), []).append(t)
 
+    # Trường, chợ: bỏ trùng (cùng loại, cách dưới 60 m: vừa vẽ điểm vừa vẽ khu đất).
+    luu_y, luoi2 = [], {}
+    for t in sorted(h.luu_y, key=lambda x: (-x["r"], x["id"])):
+        cy, cx = round(t["lat"] * 1000), round(t["lon"] * 1000)
+        gan = [u for dy in (-1, 0, 1) for dx in (-1, 0, 1) for u in luoi2.get((t["loai"], cy + dy, cx + dx), [])]
+        if any(_dai([(u["lat"], u["lon"]), (t["lat"], t["lon"])]) < 60 + u["r"] for u in gan):
+            continue
+        luu_y.append(t)
+        luoi2.setdefault((t["loai"], cy, cx), []).append(t)
+
     doan = []
     for loai, gio, chieu, ten, toa, ids in _noi_doan(h.doan):
         d = _dai(toa)
@@ -248,7 +282,9 @@ def xuat_tram_duong(pbf, thu_muc, phien_ban, luc_chay, ma_khu_vuc, don_gian_hoa,
     b_tram = json.dumps({**chung, "giai_thich": {
         "loai": "xang = cây xăng, sac = trạm sạc ô tô điện, dung_nghi = trạm dừng nghỉ",
         "hang": "hãng theo thẻ brand/operator/name; trống là bản đồ chưa ghi hãng",
-        "co_xang": "trạm dừng nghỉ có cây xăng trong vòng 400 m"}, "tram": tram},
+        "co_xang": "trạm dừng nghỉ có cây xăng trong vòng 400 m",
+        "luu_y": "truong = trường học, mầm non; cho = chợ. r = bán kính khu đất (mét, tối đa 150)"},
+        "tram": tram, "luu_y": luu_y},
         ensure_ascii=False, separators=(",", ":")).encode("utf-8")
     b_doan = json.dumps({**chung, "giai_thich": {
         "loai": "cam_vuot = cấm vượt, cam_o_to = cấm ô tô",
@@ -267,6 +303,7 @@ def xuat_tram_duong(pbf, thu_muc, phien_ban, luc_chay, ma_khu_vuc, don_gian_hoa,
     for d in doan:
         k = d["loai"] + (" (theo giờ)" if d["gio"] else "")
         dem_doan[k] = dem_doan.get(k, 0) + 1
-    tk = {"so_tram": len(tram), "tram": dem_tram, "so_doan": len(doan), "doan": dem_doan,
+    tk = {"so_truong": sum(1 for t in luu_y if t["loai"] == "truong"), "so_cho": sum(1 for t in luu_y if t["loai"] == "cho"),
+          "so_tram": len(tram), "tram": dem_tram, "so_doan": len(doan), "doan": dem_doan,
           "kich_thuoc_tram": len(b_tram), "kich_thuoc_doan": len(b_doan)}
     return (hashlib.sha256(b_tram).hexdigest(), hashlib.sha256(b_doan).hexdigest()), tk
