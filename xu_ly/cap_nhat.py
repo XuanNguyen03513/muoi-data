@@ -8,6 +8,7 @@ Việc làm:
 4. Xuất gói dữ liệu theo tỉnh (du_lieu/<ma>/camera.json) và mục lục có số phiên bản.
 5. Xuất gói giới hạn tốc độ theo đoạn đường (du_lieu/<ma>/toc_do.json.gz) cho app.
 6. Xuất biển cấm rẽ, cấm quay đầu và mũi tên làn (du_lieu/<ma>/bien_cam.json), xem bien_cam.py.
+7. Xuất trạm xăng, trạm sạc, trạm dừng nghỉ (tram.json) và đoạn cấm vượt, cấm ô tô (doan_cam.json), xem tram_duong.py.
 
 Chạy:  python xu_ly/cap_nhat.py --pbf tam/vietnam.osm.pbf
 Cần:   công cụ "osmium" (gói osmium-tool) và thư viện Python "osmium".
@@ -30,6 +31,7 @@ from pathlib import Path
 import osmium
 
 from bien_cam import xuat_bien_cam
+from tram_duong import xuat_tram_duong
 
 GOC = Path(__file__).resolve().parent.parent
 KHOANG_GOP_M = 30          # gộp điểm cách nhau dưới 30 m
@@ -757,6 +759,10 @@ def main():
             phien_ban, luc_chay, kv["ma"], don_gian_hoa, ma_hoa_polyline,
             tep_bo_sung=GOC / "nguon" / "bien_cam_bo_sung.json")
         print(f"   biển cấm/làn: {tk_bien_cam}", flush=True)
+        (sha_tram, sha_doan_cam), tk_tram_duong = xuat_tram_duong(
+            thu_muc_tinh / f"{kv['ma']}.osm.pbf", GOC / "du_lieu" / kv["ma"],
+            phien_ban, luc_chay, kv["ma"], don_gian_hoa, ma_hoa_polyline)
+        print(f"   trạm/đoạn cấm: {tk_tram_duong}", flush=True)
         sha_tuyen = ghi_json(GOC / "du_lieu" / kv["ma"] / "tuyen.json", {
             "phien_ban": phien_ban,
             "cap_nhat_luc": luc_chay,
@@ -775,14 +781,18 @@ def main():
                         "tep_toc_do": f"du_lieu/{kv['ma']}/toc_do.json.gz", "sha256_toc_do": sha_toc_do,
                         "so_doan": so_doan, "kich_thuoc_toc_do": co_toc_do,
                         "tep_bien_cam": f"du_lieu/{kv['ma']}/bien_cam.json", "sha256_bien_cam": sha_bien_cam,
-                        "so_bien_cam": tk_bien_cam["so_diem"]})
+                        "so_bien_cam": tk_bien_cam["so_diem"],
+                        "tep_tram": f"du_lieu/{kv['ma']}/tram.json", "sha256_tram": sha_tram,
+                        "so_tram": tk_tram_duong["so_tram"],
+                        "tep_doan_cam": f"du_lieu/{kv['ma']}/doan_cam.json", "sha256_doan_cam": sha_doan_cam,
+                        "so_doan_cam": tk_tram_duong["so_doan"]})
         tin_cay = {}
         for c in camera:
             tin_cay[c["tin_cay"]] = tin_cay.get(c["tin_cay"], 0) + 1
         bao_cao.append({"ma": kv["ma"], "ten": kv["ten"], "so_camera": len(camera),
                         "tin_cay": tin_cay, "phu_tong": len(phu), "phu_duoc": len(diem_phu),
                         "phu_loi": phu_loi, "tuyen": tuyen, "khong_ro_tuyen": khong_ro_tuyen, "da_mat": da_mat, "do_phu": bang_do_phu(thong_ke),
-                        "bien_cam": tk_bien_cam})
+                        "bien_cam": tk_bien_cam, "tram_duong": tk_tram_duong})
         print(f"   {len(camera)} camera, đường chính có giới hạn: "
               f"{bao_cao[-1]['do_phu']['phan_tram_duong_chinh']}%", flush=True)
 
