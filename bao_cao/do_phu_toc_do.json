@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-17T13:55+07:00",
+ "cap_nhat_luc": "2026-12-17T15:03+07:00",
  "du_lieu_osm_ngay": "2026-12-16T21:21:18Z",
  "khu_vuc": [
   {
@@ -1915,6 +1915,8 @@
     "kich_thuoc": 312490
    },
    "tram_duong": {
+    "so_truong": 1700,
+    "so_cho": 179,
     "so_tram": 543,
     "tram": {
      "dung_nghi (chưa rõ hãng)": 12,
@@ -1934,7 +1936,7 @@
      "cam_o_to": 7916,
      "cam_vuot": 37
     },
-    "kich_thuoc_tram": 56384,
+    "kich_thuoc_tram": 286845,
     "kich_thuoc_doan": 1170738
    }
   },
@@ -2612,6 +2614,8 @@
     "kich_thuoc": 821
    },
    "tram_duong": {
+    "so_truong": 104,
+    "so_cho": 25,
     "so_tram": 115,
     "tram": {
      "dung_nghi (chưa rõ hãng)": 9,
@@ -2626,7 +2630,7 @@
     "doan": {
      "cam_o_to": 59
     },
-    "kich_thuoc_tram": 12141,
+    "kich_thuoc_tram": 28158,
     "kich_thuoc_doan": 12017
    }
   },
@@ -5214,6 +5218,8 @@
     "kich_thuoc": 2430
    },
    "tram_duong": {
+    "so_truong": 151,
+    "so_cho": 17,
     "so_tram": 167,
     "tram": {
      "dung_nghi (chưa rõ hãng)": 10,
@@ -5228,7 +5234,7 @@
      "cam_o_to": 308,
      "cam_vuot": 2
     },
-    "kich_thuoc_tram": 16938,
+    "kich_thuoc_tram": 38235,
     "kich_thuoc_doan": 41266
    }
   },
@@ -5865,6 +5871,8 @@
     "kich_thuoc": 2824
    },
    "tram_duong": {
+    "so_truong": 149,
+    "so_cho": 32,
     "so_tram": 141,
     "tram": {
      "dung_nghi (chưa rõ hãng)": 4,
@@ -5877,7 +5885,7 @@
     "doan": {
      "cam_o_to": 56
     },
-    "kich_thuoc_tram": 14088,
+    "kich_thuoc_tram": 35603,
     "kich_thuoc_doan": 8726
    }
   }
