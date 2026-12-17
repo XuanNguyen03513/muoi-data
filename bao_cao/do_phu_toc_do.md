@@ -1,6 +1,6 @@
 # Độ phủ giới hạn tốc độ trên OpenStreetMap
 
-Lần chạy: 2026-12-17T04:23+07:00. Dữ liệu OSM tính đến: 2026-12-15T21:21:14Z.
+Lần chạy: 2026-12-17T13:55+07:00. Dữ liệu OSM tính đến: 2026-12-16T21:21:18Z.
 
 "Đường chính" gồm cao tốc, quốc lộ và đường cấp 1 đến cấp 3. Đoạn nào thiếu giới hạn, app dùng mức mặc định theo loại đường và gắn nhãn "ước tính".
 
@@ -19,8 +19,8 @@ Lần chạy: 2026-12-17T04:23+07:00. Dữ liệu OSM tính đến: 2026-12-15T2
 | Đường cấp 1 | 986.9 | 429.0 | 43.5% |
 | Đường cấp 2 | 974.9 | 392.8 | 40.3% |
 | Đường cấp 3 | 1898.5 | 510.8 | 26.9% |
-| Đường nhỏ | 1007.5 | 34.1 | 3.4% |
-| Đường khu dân cư | 17847.3 | 582.7 | 3.3% |
+| Đường nhỏ | 1008.5 | 34.1 | 3.4% |
+| Đường khu dân cư | 17850.2 | 582.0 | 3.3% |
 | Ngõ, phố ưu tiên đi bộ | 21.0 | 0.4 | 1.9% |
 
 Lý do chưa định vị được: hai đường cắt nhau ở nhiều nơi, không biết chỗ nào: 11; địa chỉ không đủ để định vị: 64; không thấy tên đường trên bản đồ: 122; hai đường không cắt nhau trên bản đồ: 32; ghi theo cây số, chưa định vị được: 83
@@ -58,7 +58,7 @@ Tuyến có camera (nhắc theo tuyến; 38 dòng không rõ tuyến):
 | Đường cấp 2 | 1121.7 | 58.0 | 5.2% |
 | Đường cấp 3 | 2072.1 | 15.3 | 0.7% |
 | Đường nhỏ | 4085.5 | 6.4 | 0.2% |
-| Đường khu dân cư | 10848.9 | 0.0 | 0.0% |
+| Đường khu dân cư | 10847.4 | 0.0 | 0.0% |
 | Ngõ, phố ưu tiên đi bộ | 0.0 | 0.0 |  |
 
 Lý do chưa định vị được: ghi theo cây số, chưa định vị được: 73; không thấy tên đường trên bản đồ: 1; địa chỉ không đủ để định vị: 16
@@ -90,7 +90,7 @@ Tuyến có camera (nhắc theo tuyến; 2 dòng không rõ tuyến):
 | Đường cấp 2 | 1482.7 | 24.4 | 1.6% |
 | Đường cấp 3 | 2254.3 | 61.8 | 2.7% |
 | Đường nhỏ | 2715.7 | 0.9 | 0.0% |
-| Đường khu dân cư | 18677.9 | 3.9 | 0.0% |
+| Đường khu dân cư | 18680.5 | 3.9 | 0.0% |
 | Ngõ, phố ưu tiên đi bộ | 19.2 | 0.0 | 0.0% |
 
 Lý do chưa định vị được: địa chỉ không đủ để định vị: 165; ghi theo cây số, chưa định vị được: 247; không thấy tên đường trên bản đồ: 6
@@ -133,9 +133,9 @@ Tuyến có camera (nhắc theo tuyến; 46 dòng không rõ tuyến):
 |---|---:|---:|---:|
 | Cao tốc | 180.2 | 166.8 | 92.6% |
 | Quốc lộ chính | 690.4 | 262.7 | 38.1% |
-| Đường cấp 1 | 607.0 | 155.8 | 25.7% |
+| Đường cấp 1 | 603.3 | 155.8 | 25.8% |
 | Đường cấp 2 | 985.2 | 87.9 | 8.9% |
-| Đường cấp 3 | 1343.3 | 30.7 | 2.3% |
+| Đường cấp 3 | 1347.1 | 30.7 | 2.3% |
 | Đường nhỏ | 2054.6 | 8.5 | 0.4% |
 | Đường khu dân cư | 15346.5 | 58.1 | 0.4% |
 | Ngõ, phố ưu tiên đi bộ | 10.7 | 0.5 | 4.8% |
