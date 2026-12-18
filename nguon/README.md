@@ -18,6 +18,23 @@ Danh sách gốc là ảnh chụp bảng; chép tay ngày 16/12/2026, giữ nguy
 Lấy từ kiemtraphatnguoi.com ngày 16/12/2026: địa điểm ghi nhận vi phạm, kèm đội CSGT quản lý.
 Mức tin cậy **Thấp**; trùng vị trí với nguồn khác thì nâng lên.
 
+## cong_an_tuyen_quang.csv — nguồn chính thức
+
+30 điểm do Phòng CSGT Công an tỉnh Hà Giang (nay là Tuyên Quang) công bố tại thông báo số 337
+ngày 27/3/2025, áp dụng từ 10/4/2025, danh sách đăng trên Báo Tuyên Quang:
+https://baotuyenquang.com.vn/phap-luat/202503/cong-an-tinh-trien-khai-he-thong-camera-giam-sat-toan-tinh-xu-ly-nghiem-vi-pham-giao-thong-39576f3/
+18 điểm đặt được tọa độ. Vị trí hai nút cầu Yên Biên suy ra từ việc chỉ một cầu khớp mô tả trên bản đồ.
+Chưa có danh sách chính thức nào cho phần Tuyên Quang cũ.
+
+## cong_an_ninh_binh.csv — nguồn chính thức
+
+Nút giao ghi trong các danh sách phạt nguội qua camera của Phòng CSGT Công an tỉnh Ninh Bình
+(tháng 5 đến tháng 12/2026, đăng lại trên Soha, Gia đình và Xã hội, VNeTraffic). Chỉ lấy địa điểm và loại lỗi,
+không lấy biển số. Đây là nơi camera đã ghi nhận vi phạm, không phải danh sách lắp đặt đầy đủ.
+20 điểm đặt được tọa độ. Chưa có nguồn chính thức cho phần Nam Định cũ.
+
+Tọa độ hai file trên lấy từ chỗ giao nhau của hai đường trên OpenStreetMap ngày 18/12/2026.
+
 ## Cột
 
 khu_vuc, dia_chi, don_vi, loi_vi_pham, loai (toc_do, den_do, giam_sat), lat, lon, cach_dinh_vi,
