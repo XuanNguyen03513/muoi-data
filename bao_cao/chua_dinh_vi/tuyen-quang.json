@@ -1,5 +1,65 @@
 [
  {
+  "nguon": "cong_an",
+  "dia_chi": "Km 287+150 Quốc lộ 2, phường Nguyễn Trãi, Hà Giang",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "cong_an",
+  "dia_chi": "Km 287+500 Quốc lộ 2, phường Nguyễn Trãi, Hà Giang",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "cong_an",
+  "dia_chi": "Km 263+800 Quốc lộ 2, xã Việt Lâm, Vị Xuyên",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "cong_an",
+  "dia_chi": "Km 248+400 Quốc lộ 2, xã Tân Thành, Bắc Quang",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "cong_an",
+  "dia_chi": "Km 217+900 Quốc lộ 2, xã Hùng An, Bắc Quang",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "cong_an",
+  "dia_chi": "Ngã ba Cầu Yên Biên II (Nguyễn Trãi), Hà Giang",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "cong_an",
+  "dia_chi": "Khu vực bến xe khách Hà Giang",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "cong_an",
+  "dia_chi": "Làng văn hóa thôn Pả Vi, Mèo Vạc",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "cong_an",
+  "dia_chi": "Bến xe khách Mèo Vạc",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "cong_an",
+  "dia_chi": "Khu vực cổng chào đi Cao Bằng, Mèo Vạc",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "cong_an",
+  "dia_chi": "Trục đường Hoàng Văn Thụ (Quốc lộ 279), cổng cây xăng, Yên Bình, Quang Bình",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "cong_an",
+  "dia_chi": "Cổng chợ Tân Trịnh (Quốc lộ 279) - đường đi Xuân Minh, Quang Bình",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
   "nguon": "kiemtraphatnguoi",
   "dia_chi": "Km 119+700 đường Quốc lộ số 2 thuộc xã Đội Bình, huyện Yên Sơn, tỉnh Tuyên Quang",
   "ly_do": "ghi theo cây số, chưa định vị được"

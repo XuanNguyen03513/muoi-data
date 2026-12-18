@@ -1,6 +1,6 @@
 # Độ phủ giới hạn tốc độ trên OpenStreetMap
 
-Lần chạy: 2026-12-18T04:14+07:00. Dữ liệu OSM tính đến: 2026-12-16T21:21:18Z.
+Lần chạy: 2026-12-18T11:37+07:00. Dữ liệu OSM tính đến: 2026-12-17T21:20:51Z.
 
 "Đường chính" gồm cao tốc, quốc lộ và đường cấp 1 đến cấp 3. Đoạn nào thiếu giới hạn, app dùng mức mặc định theo loại đường và gắn nhãn "ước tính".
 
@@ -46,8 +46,8 @@ Tuyến có camera (nhắc theo tuyến; 38 dòng không rõ tuyến):
 
 - Đường chính có giới hạn tốc độ: **4.7%**
 - Tất cả loại đường: **1.1%**
-- Camera trong gói: **0** (Cao 0, Vừa 0, Thấp 0)
-- Nguồn phụ: 90 dòng, định vị được 0, chưa định vị được 90
+- Camera trong gói: **18** (Cao 18, Vừa 0, Thấp 0)
+- Nguồn phụ: 120 dòng, định vị được 18, chưa định vị được 102
 - Camera OSM không còn so với hôm trước: 0
 
 | Loại đường | Tổng km | Km có giới hạn | Tỷ lệ |
@@ -61,13 +61,13 @@ Tuyến có camera (nhắc theo tuyến; 38 dòng không rõ tuyến):
 | Đường khu dân cư | 10847.4 | 0.0 | 0.0% |
 | Ngõ, phố ưu tiên đi bộ | 0.0 | 0.0 |  |
 
-Lý do chưa định vị được: ghi theo cây số, chưa định vị được: 73; không thấy tên đường trên bản đồ: 1; địa chỉ không đủ để định vị: 16
+Lý do chưa định vị được: ghi theo cây số, chưa định vị được: 78; địa chỉ không đủ để định vị: 23; không thấy tên đường trên bản đồ: 1
 
 Tuyến có camera (nhắc theo tuyến; 2 dòng không rõ tuyến):
 
 | Tuyến | Số vị trí | Km ghi trong nguồn | Có trên bản đồ |
 |---|---:|---|---|
-| Quốc lộ 2 | 53 | 58.2, 60, 62.4, 62.8, 81.2, 84.4, 84.8, 119.6, 119.7, 119.8, 139, 145.7 … | có |
+| Quốc lộ 2 | 58 | 58.2, 60, 62.4, 62.8, 81.2, 84.4, 84.8, 119.6, 119.7, 119.8, 139, 145.7 … | có |
 | Quốc lộ 4C | 9 | 3.8, 3.9, 5.7, 5.8 | có |
 | Quốc lộ 2C | 3 | 53 | có |
 | Quốc lộ 3B | 3 | 243.9 | có |
@@ -125,8 +125,8 @@ Tuyến có camera (nhắc theo tuyến; 46 dòng không rõ tuyến):
 
 - Đường chính có giới hạn tốc độ: **18.5%**
 - Tất cả loại đường: **3.6%**
-- Camera trong gói: **0** (Cao 0, Vừa 0, Thấp 0)
-- Nguồn phụ: 70 dòng, định vị được 0, chưa định vị được 70
+- Camera trong gói: **20** (Cao 20, Vừa 0, Thấp 0)
+- Nguồn phụ: 97 dòng, định vị được 20, chưa định vị được 77
 - Camera OSM không còn so với hôm trước: 0
 
 | Loại đường | Tổng km | Km có giới hạn | Tỷ lệ |
@@ -140,17 +140,18 @@ Tuyến có camera (nhắc theo tuyến; 46 dòng không rõ tuyến):
 | Đường khu dân cư | 15346.5 | 58.1 | 0.4% |
 | Ngõ, phố ưu tiên đi bộ | 10.7 | 0.5 | 4.8% |
 
-Lý do chưa định vị được: ghi theo cây số, chưa định vị được: 61; địa chỉ không đủ để định vị: 8; không thấy tên đường trên bản đồ: 1
+Lý do chưa định vị được: ghi theo cây số, chưa định vị được: 64; địa chỉ không đủ để định vị: 12; không thấy tên đường trên bản đồ: 1
 
 Tuyến có camera (nhắc theo tuyến; 20 dòng không rõ tuyến):
 
 | Tuyến | Số vị trí | Km ghi trong nguồn | Có trên bản đồ |
 |---|---:|---|---|
 | Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45 | 20 | 209, 263, 264.2, 269.9, 271, 283.8, 283.9, 284, 287.8, 289, 289.8, 289.9 … | có |
-| Quốc lộ 1 | 5 | 144.7, 222.4, 259.3, 260.6 | có |
+| Quốc lộ 1 | 6 | 144.7, 219.9, 222.4, 259.3, 260.6 | có |
 | Cao tốc Pháp Vân - Cầu Giẽ - Ninh Bình | 4 | 209, 216, 216.5, 234 | có |
 | Cao tốc Pháp Vân - CG - CB - MS Địa bàn Tỉnh Ninh Bình | 4 | 209, 263, 269.9, 270.4 | có |
 | Quốc lộ 21B | 3 | 73.5 | có |
 | Đường tỉnh 479 | 3 | 3.5, 3.7 | có |
+| Quốc lộ 21 | 2 | 129.1, 131.4 | có |
+| Cao tốc xa nam xang | 1 | 35 | chưa khớp |
 | Đường tỉnh 477 | 1 | 8.9 | có |
-| Quốc lộ 21 | 1 | 129.1 | có |

@@ -1,5 +1,40 @@
 [
  {
+  "nguon": "cong_an",
+  "dia_chi": "Km 219+900 Quốc lộ 1A, phường Đồng Văn",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "cong_an",
+  "dia_chi": "Km 131+365 Quốc lộ 21A, xã Bình Mỹ",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "cong_an",
+  "dia_chi": "Km 34+950 đường nối 2 cao tốc, xã Nam Xang",
+  "ly_do": "ghi theo cây số, chưa định vị được"
+ },
+ {
+  "nguon": "cong_an",
+  "dia_chi": "Ngã tư ĐT975 - Quốc lộ 21B, xã Bình An",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "cong_an",
+  "dia_chi": "Ngã tư Quốc lộ 21B - đường T3, phường Kim Bảng",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "cong_an",
+  "dia_chi": "Ngã tư đường nối 2 cao tốc - ĐT971, xã Nam Xang",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
+  "nguon": "cong_an",
+  "dia_chi": "Ngã tư đường nối 2 cao tốc - đường vào UBND xã Đạo Lý, xã Nam Xang",
+  "ly_do": "địa chỉ không đủ để định vị"
+ },
+ {
   "nguon": "kiemtraphatnguoi",
   "dia_chi": "km315+500, Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
   "ly_do": "ghi theo cây số, chưa định vị được"

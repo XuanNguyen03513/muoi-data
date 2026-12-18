@@ -1,13 +1,392 @@
 {
- "phien_ban": 202612180414,
- "cap_nhat_luc": "2026-12-18T04:14+07:00",
- "du_lieu_osm_ngay": "2026-12-16T21:21:18Z",
+ "phien_ban": 202612181137,
+ "cap_nhat_luc": "2026-12-18T11:37+07:00",
+ "du_lieu_osm_ngay": "2026-12-17T21:20:51Z",
  "khu_vuc": "tuyen-quang",
  "ten": "Tỉnh Tuyên Quang",
  "ten_cu": [
   "Hà Giang"
  ],
- "so_camera": 0,
+ "so_camera": 18,
  "giay_phep": "Dữ liệu OpenStreetMap © những người đóng góp OpenStreetMap (ODbL); nguồn khác ghi trong trường nguon của từng camera",
- "camera": []
+ "camera": [
+  {
+   "id": "cong_an-5510f15d0c",
+   "lat": 22.389078,
+   "lon": 104.835748,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "5510f15d0c",
+     "ngay_thay_cuoi": "2026-12-18",
+     "ghi_chu": "Ngã ba Pắc Há (Quốc lộ 2 - Quốc lộ 279), Bắc Quang"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-18",
+   "ngay_thay_cuoi": "2026-12-18",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-5644ca82b6",
+   "lat": 22.818096,
+   "lon": 104.986607,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "5644ca82b6",
+     "ngay_thay_cuoi": "2026-12-18",
+     "ghi_chu": "Ngã tư sở (Trần Phú - Minh Khai), Hà Giang"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-18",
+   "ngay_thay_cuoi": "2026-12-18",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-9527df8912",
+   "lat": 22.415868,
+   "lon": 104.807562,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "9527df8912",
+     "ngay_thay_cuoi": "2026-12-18",
+     "ghi_chu": "Ngã ba Việt Quang đi Quang Bình (Quốc lộ 2 - Quốc lộ 279), Bắc Quang"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-18",
+   "ngay_thay_cuoi": "2026-12-18",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-a27b294da3",
+   "lat": 22.830613,
+   "lon": 104.986269,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "a27b294da3",
+     "ngay_thay_cuoi": "2026-12-18",
+     "ghi_chu": "Ngã tư chợ (Nguyễn Thái Học - Trần Hưng Đạo), Hà Giang"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-18",
+   "ngay_thay_cuoi": "2026-12-18",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-a72713ae20",
+   "lat": 22.495778,
+   "lon": 104.87506,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "a72713ae20",
+     "ngay_thay_cuoi": "2026-12-18",
+     "ghi_chu": "Ngã tư Tân Quang (Quốc lộ 2 - ĐT177), Bắc Quang"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-18",
+   "ngay_thay_cuoi": "2026-12-18",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-ae1e96669d",
+   "lat": 22.830252,
+   "lon": 104.983566,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "ae1e96669d",
+     "ngay_thay_cuoi": "2026-12-18",
+     "ghi_chu": "Ngã tư Bảo tàng (Quốc lộ 4C - Trần Hưng Đạo), Hà Giang"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-18",
+   "ngay_thay_cuoi": "2026-12-18",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-ba44a50c4e",
+   "lat": 22.830306,
+   "lon": 104.987985,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "ba44a50c4e",
+     "ngay_thay_cuoi": "2026-12-18",
+     "ghi_chu": "Ngã tư Thành ủy (Trần Phú - Trần Hưng Đạo), Hà Giang"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-18",
+   "ngay_thay_cuoi": "2026-12-18",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-ebb607272f",
+   "lat": 22.837562,
+   "lon": 105.012788,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "ebb607272f",
+     "ngay_thay_cuoi": "2026-12-18",
+     "ghi_chu": "Ngã tư Ngọc Hà (Lý Thường Kiệt - Sơn Hà), Hà Giang"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-18",
+   "ngay_thay_cuoi": "2026-12-18",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-1fa6cb0c31",
+   "lat": 22.828288,
+   "lon": 104.984003,
+   "huong": null,
+   "loai": "giam_sat",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "1fa6cb0c31",
+     "ngay_thay_cuoi": "2026-12-18",
+     "ghi_chu": "Ngã tư VNPT (Nguyễn Trãi - Cầu Yên Biên), Hà Giang"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-18",
+   "ngay_thay_cuoi": "2026-12-18",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-27435549d0",
+   "lat": 22.40946,
+   "lon": 104.579218,
+   "huong": null,
+   "loai": "giam_sat",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "27435549d0",
+     "ngay_thay_cuoi": "2026-12-18",
+     "ghi_chu": "Đường đôi Trần Hưng Đạo - Trần Phú, Yên Bình, Quang Bình"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-18",
+   "ngay_thay_cuoi": "2026-12-18",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-4fff841c7d",
+   "lat": 22.410269,
+   "lon": 104.586703,
+   "huong": null,
+   "loai": "giam_sat",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "4fff841c7d",
+     "ngay_thay_cuoi": "2026-12-18",
+     "ghi_chu": "Đầu đường đôi (Trần Hưng Đạo) giao ĐT183, Yên Bình, Quang Bình"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-18",
+   "ngay_thay_cuoi": "2026-12-18",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-703df140a3",
+   "lat": 22.82532,
+   "lon": 104.987774,
+   "huong": null,
+   "loai": "giam_sat",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "703df140a3",
+     "ngay_thay_cuoi": "2026-12-18",
+     "ghi_chu": "Ngã tư Lê Hồng Phong (Trần Phú - Lê Hồng Phong), Hà Giang"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-18",
+   "ngay_thay_cuoi": "2026-12-18",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-94bf22037e",
+   "lat": 22.828238,
+   "lon": 104.985796,
+   "huong": null,
+   "loai": "giam_sat",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "94bf22037e",
+     "ngay_thay_cuoi": "2026-12-18",
+     "ghi_chu": "Ngã năm Cầu mới (Nguyễn Thái Học - Cầu Yên Biên), Hà Giang"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-18",
+   "ngay_thay_cuoi": "2026-12-18",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-b634c555cf",
+   "lat": 22.413405,
+   "lon": 104.578686,
+   "huong": null,
+   "loai": "giam_sat",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "b634c555cf",
+     "ngay_thay_cuoi": "2026-12-18",
+     "ghi_chu": "Cổng chào cũ (Quốc lộ 279 - Trần Phú), Yên Bình, Quang Bình"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-18",
+   "ngay_thay_cuoi": "2026-12-18",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-deecf1dfd0",
+   "lat": 22.816297,
+   "lon": 104.981264,
+   "huong": null,
+   "loai": "giam_sat",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "deecf1dfd0",
+     "ngay_thay_cuoi": "2026-12-18",
+     "ghi_chu": "Ngã ba Nguyễn Trãi - đường 19/5, Hà Giang"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-18",
+   "ngay_thay_cuoi": "2026-12-18",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-e491c277c1",
+   "lat": 22.828362,
+   "lon": 104.987644,
+   "huong": null,
+   "loai": "giam_sat",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "e491c277c1",
+     "ngay_thay_cuoi": "2026-12-18",
+     "ghi_chu": "Ngã tư trường cấp II Yên Biên (Trần Phú - An Cư), Hà Giang"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-18",
+   "ngay_thay_cuoi": "2026-12-18",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-ea810275d7",
+   "lat": 22.819635,
+   "lon": 104.983652,
+   "huong": null,
+   "loai": "giam_sat",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "ea810275d7",
+     "ngay_thay_cuoi": "2026-12-18",
+     "ghi_chu": "Ngã tư bệnh viện (Nguyễn Thái Học - Minh Khai), Hà Giang"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-18",
+   "ngay_thay_cuoi": "2026-12-18",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-f2483bc318",
+   "lat": 22.414335,
+   "lon": 104.5926,
+   "huong": null,
+   "loai": "giam_sat",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "f2483bc318",
+     "ngay_thay_cuoi": "2026-12-18",
+     "ghi_chu": "Ngã ba Quốc lộ 279 - ĐT178 đi Nà Chì, Yên Bình, Quang Bình"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-18",
+   "ngay_thay_cuoi": "2026-12-18",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  }
+ ]
 }

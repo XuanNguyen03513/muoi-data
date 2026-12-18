@@ -1,13 +1,13 @@
 {
- "phien_ban": 202612180414,
- "cap_nhat_luc": "2026-12-18T04:14+07:00",
+ "phien_ban": 202612181137,
+ "cap_nhat_luc": "2026-12-18T11:37+07:00",
  "khu_vuc": "tuyen-quang",
  "ghi_chu": "Tuyến có camera nhưng chưa biết vị trí chính xác (nguồn chỉ ghi số km). App nhắc theo tuyến, không đặt điểm.",
  "tuyen": [
   {
    "ma": "ql2",
    "ten": "Quốc lộ 2",
-   "so_vi_tri": 53,
+   "so_vi_tri": 58,
    "km": [
     58.2,
     60,
@@ -31,17 +31,22 @@
     162,
     175.3,
     175.5,
-    287.1
+    217.9,
+    248.4,
+    263.8,
+    287.1,
+    287.5
    ],
    "loai": {
-    "giam_sat": 15,
-    "toc_do": 38
+    "toc_do": 43,
+    "giam_sat": 15
    },
    "nguon": [
+    "cong_an",
     "kiemtraphatnguoi"
    ],
    "tren_ban_do": true,
-   "tin_cay": "thap"
+   "tin_cay": "cao"
   },
   {
    "ma": "ql4c",

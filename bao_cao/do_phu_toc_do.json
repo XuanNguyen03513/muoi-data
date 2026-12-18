@@ -1,6 +1,6 @@
 {
- "cap_nhat_luc": "2026-12-18T04:14+07:00",
- "du_lieu_osm_ngay": "2026-12-16T21:21:18Z",
+ "cap_nhat_luc": "2026-12-18T11:37+07:00",
+ "du_lieu_osm_ngay": "2026-12-17T21:20:51Z",
  "khu_vuc": [
   {
    "ma": "ha-noi",
@@ -1930,24 +1930,86 @@
      "xang PVOIL": 17,
      "xang (chưa rõ hãng)": 143
     },
-    "so_doan": 8011,
+    "so_doan": 8010,
     "doan": {
      "cam_o_to (theo giờ)": 58,
-     "cam_o_to": 7916,
+     "cam_o_to": 7915,
      "cam_vuot": 37
     },
     "kich_thuoc_tram": 286845,
-    "kich_thuoc_doan": 1170738
+    "kich_thuoc_doan": 1170571
    }
   },
   {
    "ma": "tuyen-quang",
    "ten": "Tỉnh Tuyên Quang",
-   "so_camera": 0,
-   "tin_cay": {},
-   "phu_tong": 90,
-   "phu_duoc": 0,
+   "so_camera": 18,
+   "tin_cay": {
+    "cao": 18
+   },
+   "phu_tong": 120,
+   "phu_duoc": 18,
    "phu_loi": [
+    {
+     "nguon": "cong_an",
+     "dia_chi": "Km 287+150 Quốc lộ 2, phường Nguyễn Trãi, Hà Giang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "cong_an",
+     "dia_chi": "Km 287+500 Quốc lộ 2, phường Nguyễn Trãi, Hà Giang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "cong_an",
+     "dia_chi": "Km 263+800 Quốc lộ 2, xã Việt Lâm, Vị Xuyên",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "cong_an",
+     "dia_chi": "Km 248+400 Quốc lộ 2, xã Tân Thành, Bắc Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "cong_an",
+     "dia_chi": "Km 217+900 Quốc lộ 2, xã Hùng An, Bắc Quang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "cong_an",
+     "dia_chi": "Ngã ba Cầu Yên Biên II (Nguyễn Trãi), Hà Giang",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "cong_an",
+     "dia_chi": "Khu vực bến xe khách Hà Giang",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "cong_an",
+     "dia_chi": "Làng văn hóa thôn Pả Vi, Mèo Vạc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "cong_an",
+     "dia_chi": "Bến xe khách Mèo Vạc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "cong_an",
+     "dia_chi": "Khu vực cổng chào đi Cao Bằng, Mèo Vạc",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "cong_an",
+     "dia_chi": "Trục đường Hoàng Văn Thụ (Quốc lộ 279), cổng cây xăng, Yên Bình, Quang Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "cong_an",
+     "dia_chi": "Cổng chợ Tân Trịnh (Quốc lộ 279) - đường đi Xuân Minh, Quang Bình",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
     {
      "nguon": "kiemtraphatnguoi",
      "dia_chi": "Km 119+700 đường Quốc lộ số 2 thuộc xã Đội Bình, huyện Yên Sơn, tỉnh Tuyên Quang",
@@ -2403,7 +2465,7 @@
     {
      "ma": "ql2",
      "ten": "Quốc lộ 2",
-     "so_vi_tri": 53,
+     "so_vi_tri": 58,
      "km": [
       58.2,
       60,
@@ -2427,17 +2489,22 @@
       162,
       175.3,
       175.5,
-      287.1
+      217.9,
+      248.4,
+      263.8,
+      287.1,
+      287.5
      ],
      "loai": {
-      "giam_sat": 15,
-      "toc_do": 38
+      "toc_do": 43,
+      "giam_sat": 15
      },
      "nguon": [
+      "cong_an",
       "kiemtraphatnguoi"
      ],
      "tren_ban_do": true,
-     "tin_cay": "thap"
+     "tin_cay": "cao"
     },
     {
      "ma": "ql4c",
@@ -5229,23 +5296,60 @@
      "xang PVOIL": 8,
      "xang (chưa rõ hãng)": 102
     },
-    "so_doan": 310,
+    "so_doan": 311,
     "doan": {
-     "cam_o_to": 308,
+     "cam_o_to": 309,
      "cam_vuot": 2
     },
     "kich_thuoc_tram": 38235,
-    "kich_thuoc_doan": 41266
+    "kich_thuoc_doan": 41421
    }
   },
   {
    "ma": "ninh-binh",
    "ten": "Tỉnh Ninh Bình",
-   "so_camera": 0,
-   "tin_cay": {},
-   "phu_tong": 70,
-   "phu_duoc": 0,
+   "so_camera": 20,
+   "tin_cay": {
+    "cao": 20
+   },
+   "phu_tong": 97,
+   "phu_duoc": 20,
    "phu_loi": [
+    {
+     "nguon": "cong_an",
+     "dia_chi": "Km 219+900 Quốc lộ 1A, phường Đồng Văn",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "cong_an",
+     "dia_chi": "Km 131+365 Quốc lộ 21A, xã Bình Mỹ",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "cong_an",
+     "dia_chi": "Km 34+950 đường nối 2 cao tốc, xã Nam Xang",
+     "ly_do": "ghi theo cây số, chưa định vị được"
+    },
+    {
+     "nguon": "cong_an",
+     "dia_chi": "Ngã tư ĐT975 - Quốc lộ 21B, xã Bình An",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "cong_an",
+     "dia_chi": "Ngã tư Quốc lộ 21B - đường T3, phường Kim Bảng",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "cong_an",
+     "dia_chi": "Ngã tư đường nối 2 cao tốc - ĐT971, xã Nam Xang",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
+    {
+     "nguon": "cong_an",
+     "dia_chi": "Ngã tư đường nối 2 cao tốc - đường vào UBND xã Đạo Lý, xã Nam Xang",
+     "ly_do": "địa chỉ không đủ để định vị"
+    },
     {
      "nguon": "kiemtraphatnguoi",
      "dia_chi": "km315+500, Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
@@ -5643,21 +5747,23 @@
     {
      "ma": "ql1",
      "ten": "Quốc lộ 1",
-     "so_vi_tri": 5,
+     "so_vi_tri": 6,
      "km": [
       144.7,
+      219.9,
       222.4,
       259.3,
       260.6
      ],
      "loai": {
-      "toc_do": 5
+      "toc_do": 6
      },
      "nguon": [
+      "cong_an",
       "kiemtraphatnguoi"
      ],
      "tren_ban_do": true,
-     "tin_cay": "thap"
+     "tin_cay": "cao"
     },
     {
      "ma": "ct:phapvancaugie",
@@ -5746,27 +5852,47 @@
      "tin_cay": "thap"
     },
     {
-     "ma": "477",
-     "ten": "Đường tỉnh 477",
+     "ma": "ql21",
+     "ten": "Quốc lộ 21",
+     "so_vi_tri": 2,
+     "km": [
+      129.1,
+      131.4
+     ],
+     "loai": {
+      "toc_do": 2
+     },
+     "nguon": [
+      "cong_an",
+      "kiemtraphatnguoi"
+     ],
+     "tren_ban_do": true,
+     "tin_cay": "cao"
+    },
+    {
+     "ma": "ct:xanamxang",
+     "ten": "Cao tốc xa nam xang",
      "so_vi_tri": 1,
      "km": [
-      8.9
+      35.0
      ],
      "loai": {
       "toc_do": 1
      },
      "nguon": [
-      "kiemtraphatnguoi"
+      "cong_an"
      ],
-     "tren_ban_do": true,
-     "tin_cay": "thap"
+     "ref_osm": [],
+     "ten_osm": [],
+     "tren_ban_do": false,
+     "tin_cay": "cao"
     },
     {
-     "ma": "ql21",
-     "ten": "Quốc lộ 21",
+     "ma": "477",
+     "ten": "Đường tỉnh 477",
      "so_vi_tri": 1,
      "km": [
-      129.1
+      8.9
      ],
      "loai": {
       "toc_do": 1

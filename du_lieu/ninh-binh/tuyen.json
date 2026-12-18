@@ -1,6 +1,6 @@
 {
- "phien_ban": 202612180414,
- "cap_nhat_luc": "2026-12-18T04:14+07:00",
+ "phien_ban": 202612181137,
+ "cap_nhat_luc": "2026-12-18T11:37+07:00",
  "khu_vuc": "ninh-binh",
  "ghi_chu": "Tuyến có camera nhưng chưa biết vị trí chính xác (nguồn chỉ ghi số km). App nhắc theo tuyến, không đặt điểm.",
  "tuyen": [
@@ -49,21 +49,23 @@
   {
    "ma": "ql1",
    "ten": "Quốc lộ 1",
-   "so_vi_tri": 5,
+   "so_vi_tri": 6,
    "km": [
     144.7,
+    219.9,
     222.4,
     259.3,
     260.6
    ],
    "loai": {
-    "toc_do": 5
+    "toc_do": 6
    },
    "nguon": [
+    "cong_an",
     "kiemtraphatnguoi"
    ],
    "tren_ban_do": true,
-   "tin_cay": "thap"
+   "tin_cay": "cao"
   },
   {
    "ma": "ct:phapvancaugie",
@@ -152,27 +154,47 @@
    "tin_cay": "thap"
   },
   {
-   "ma": "477",
-   "ten": "Đường tỉnh 477",
+   "ma": "ql21",
+   "ten": "Quốc lộ 21",
+   "so_vi_tri": 2,
+   "km": [
+    129.1,
+    131.4
+   ],
+   "loai": {
+    "toc_do": 2
+   },
+   "nguon": [
+    "cong_an",
+    "kiemtraphatnguoi"
+   ],
+   "tren_ban_do": true,
+   "tin_cay": "cao"
+  },
+  {
+   "ma": "ct:xanamxang",
+   "ten": "Cao tốc xa nam xang",
    "so_vi_tri": 1,
    "km": [
-    8.9
+    35.0
    ],
    "loai": {
     "toc_do": 1
    },
    "nguon": [
-    "kiemtraphatnguoi"
+    "cong_an"
    ],
-   "tren_ban_do": true,
-   "tin_cay": "thap"
+   "ref_osm": [],
+   "ten_osm": [],
+   "tren_ban_do": false,
+   "tin_cay": "cao"
   },
   {
-   "ma": "ql21",
-   "ten": "Quốc lộ 21",
+   "ma": "477",
+   "ten": "Đường tỉnh 477",
    "so_vi_tri": 1,
    "km": [
-    129.1
+    8.9
    ],
    "loai": {
     "toc_do": 1
