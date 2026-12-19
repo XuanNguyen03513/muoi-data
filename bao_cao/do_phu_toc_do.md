@@ -1,6 +1,6 @@
 # Độ phủ giới hạn tốc độ trên OpenStreetMap
 
-Lần chạy: 2026-12-19T04:08+07:00. Dữ liệu OSM tính đến: 2026-12-17T21:20:51Z.
+Lần chạy: 2026-12-20T04:03+07:00. Dữ liệu OSM tính đến: 2026-12-18T21:21:19Z.
 
 "Đường chính" gồm cao tốc, quốc lộ và đường cấp 1 đến cấp 3. Đoạn nào thiếu giới hạn, app dùng mức mặc định theo loại đường và gắn nhãn "ước tính".
 
@@ -18,9 +18,9 @@ Lần chạy: 2026-12-19T04:08+07:00. Dữ liệu OSM tính đến: 2026-12-17T2
 | Quốc lộ chính | 747.0 | 307.3 | 41.1% |
 | Đường cấp 1 | 986.9 | 429.0 | 43.5% |
 | Đường cấp 2 | 974.9 | 392.8 | 40.3% |
-| Đường cấp 3 | 1898.5 | 510.8 | 26.9% |
+| Đường cấp 3 | 1898.4 | 510.8 | 26.9% |
 | Đường nhỏ | 1008.5 | 34.1 | 3.4% |
-| Đường khu dân cư | 17850.2 | 582.0 | 3.3% |
+| Đường khu dân cư | 17850.3 | 582.2 | 3.3% |
 | Ngõ, phố ưu tiên đi bộ | 21.0 | 0.4 | 1.9% |
 
 Lý do chưa định vị được: hai đường cắt nhau ở nhiều nơi, không biết chỗ nào: 11; địa chỉ không đủ để định vị: 64; không thấy tên đường trên bản đồ: 122; hai đường không cắt nhau trên bản đồ: 32; ghi theo cây số, chưa định vị được: 83
@@ -86,11 +86,11 @@ Tuyến có camera (nhắc theo tuyến; 2 dòng không rõ tuyến):
 |---|---:|---:|---:|
 | Cao tốc | 327.0 | 309.6 | 94.7% |
 | Quốc lộ chính | 723.4 | 19.3 | 2.7% |
-| Đường cấp 1 | 682.5 | 96.8 | 14.2% |
+| Đường cấp 1 | 682.4 | 96.8 | 14.2% |
 | Đường cấp 2 | 1482.7 | 24.4 | 1.6% |
 | Đường cấp 3 | 2254.3 | 61.8 | 2.7% |
 | Đường nhỏ | 2715.7 | 0.9 | 0.0% |
-| Đường khu dân cư | 18680.5 | 3.9 | 0.0% |
+| Đường khu dân cư | 18680.6 | 3.9 | 0.0% |
 | Ngõ, phố ưu tiên đi bộ | 19.2 | 0.0 | 0.0% |
 
 Lý do chưa định vị được: địa chỉ không đủ để định vị: 165; ghi theo cây số, chưa định vị được: 247; không thấy tên đường trên bản đồ: 6
@@ -131,7 +131,7 @@ Tuyến có camera (nhắc theo tuyến; 46 dòng không rõ tuyến):
 
 | Loại đường | Tổng km | Km có giới hạn | Tỷ lệ |
 |---|---:|---:|---:|
-| Cao tốc | 180.2 | 166.8 | 92.6% |
+| Cao tốc | 179.8 | 166.8 | 92.8% |
 | Quốc lộ chính | 690.4 | 262.7 | 38.1% |
 | Đường cấp 1 | 603.3 | 155.8 | 25.8% |
 | Đường cấp 2 | 985.2 | 87.9 | 8.9% |

@@ -1,6 +1,6 @@
 {
- "cap_nhat_luc": "2026-12-19T04:08+07:00",
- "du_lieu_osm_ngay": "2026-12-17T21:20:51Z",
+ "cap_nhat_luc": "2026-12-20T04:03+07:00",
+ "du_lieu_osm_ngay": "2026-12-18T21:21:19Z",
  "khu_vuc": [
   {
    "ma": "ha-noi",
@@ -1849,7 +1849,7 @@
      {
       "loai": "tertiary",
       "ten": "Đường cấp 3",
-      "km": 1898.5,
+      "km": 1898.4,
       "km_co_gioi_han": 510.8,
       "phan_tram": 26.9
      },
@@ -1863,8 +1863,8 @@
      {
       "loai": "residential",
       "ten": "Đường khu dân cư",
-      "km": 17850.2,
-      "km_co_gioi_han": 582.0,
+      "km": 17850.3,
+      "km_co_gioi_han": 582.2,
       "phan_tram": 3.3
      },
      {
@@ -1879,10 +1879,10 @@
     "phan_tram_tat_ca": 10.9
    },
    "bien_cam": {
-    "so_diem": 1291,
-    "so_bien": 1130,
+    "so_diem": 1293,
+    "so_bien": 1131,
     "theo_loai": {
-     "no_u_turn": 154,
+     "no_u_turn": 155,
      "no_left_turn": 332,
      "no_right_turn": 222,
      "only_straight_on": 12,
@@ -1912,7 +1912,7 @@
      "bo_osm": 0,
      "tu_kiem_tra": "34/40"
     },
-    "kich_thuoc": 312490
+    "kich_thuoc": 312899
    },
    "tram_duong": {
     "so_truong": 1700,
@@ -1930,14 +1930,14 @@
      "xang PVOIL": 17,
      "xang (chưa rõ hãng)": 143
     },
-    "so_doan": 8010,
+    "so_doan": 8008,
     "doan": {
      "cam_o_to (theo giờ)": 58,
-     "cam_o_to": 7915,
+     "cam_o_to": 7913,
      "cam_vuot": 37
     },
     "kich_thuoc_tram": 286845,
-    "kich_thuoc_doan": 1170571
+    "kich_thuoc_doan": 1170273
    }
   },
   {
@@ -5214,7 +5214,7 @@
      {
       "loai": "primary",
       "ten": "Đường cấp 1",
-      "km": 682.5,
+      "km": 682.4,
       "km_co_gioi_han": 96.8,
       "phan_tram": 14.2
      },
@@ -5242,7 +5242,7 @@
      {
       "loai": "residential",
       "ten": "Đường khu dân cư",
-      "km": 18680.5,
+      "km": 18680.6,
       "km_co_gioi_han": 3.9,
       "phan_tram": 0.0
      },
@@ -5911,9 +5911,9 @@
      {
       "loai": "motorway",
       "ten": "Cao tốc",
-      "km": 180.2,
+      "km": 179.8,
       "km_co_gioi_han": 166.8,
-      "phan_tram": 92.6
+      "phan_tram": 92.8
      },
      {
       "loai": "trunk",
@@ -6007,12 +6007,12 @@
      "xang PVOIL": 25,
      "xang (chưa rõ hãng)": 70
     },
-    "so_doan": 56,
+    "so_doan": 58,
     "doan": {
-     "cam_o_to": 56
+     "cam_o_to": 58
     },
     "kich_thuoc_tram": 35603,
-    "kich_thuoc_doan": 8726
+    "kich_thuoc_doan": 9025
    }
   }
  ]

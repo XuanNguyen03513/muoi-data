@@ -1,7 +1,7 @@
 {
- "phien_ban": 202612190408,
- "cap_nhat_luc": "2026-12-19T04:08+07:00",
- "du_lieu_osm_ngay": "2026-12-17T21:20:51Z",
+ "phien_ban": 202612200403,
+ "cap_nhat_luc": "2026-12-20T04:03+07:00",
+ "du_lieu_osm_ngay": "2026-12-18T21:21:19Z",
  "khu_vuc": "ninh-binh",
  "ten": "Tỉnh Ninh Bình",
  "ten_cu": [
@@ -22,12 +22,12 @@
     {
      "ten": "cong_an",
      "ma": "05ad041917",
-     "ngay_thay_cuoi": "2026-12-19",
+     "ngay_thay_cuoi": "2026-12-20",
      "ghi_chu": "Nút giao Đinh Tiên Hoàng - Lương Văn Thăng, phường Hoa Lư"
     }
    ],
    "ngay_thay_dau": "2026-12-18",
-   "ngay_thay_cuoi": "2026-12-19",
+   "ngay_thay_cuoi": "2026-12-20",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -43,12 +43,12 @@
     {
      "ten": "cong_an",
      "ma": "0a57419402",
-     "ngay_thay_cuoi": "2026-12-19",
+     "ngay_thay_cuoi": "2026-12-20",
      "ghi_chu": "Ngã ba Lý Thường Kiệt - Quốc lộ 1A (cầu Hồng Phú), phường Phủ Lý"
     }
    ],
    "ngay_thay_dau": "2026-12-18",
-   "ngay_thay_cuoi": "2026-12-19",
+   "ngay_thay_cuoi": "2026-12-20",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -64,12 +64,12 @@
     {
      "ten": "cong_an",
      "ma": "2620e83177",
-     "ngay_thay_cuoi": "2026-12-19",
+     "ngay_thay_cuoi": "2026-12-20",
      "ghi_chu": "Ngã năm ĐT494B - đường tránh Phủ Lý - Ngô Gia Tự, phường Phù Vân"
     }
    ],
    "ngay_thay_dau": "2026-12-18",
-   "ngay_thay_cuoi": "2026-12-19",
+   "ngay_thay_cuoi": "2026-12-20",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -85,12 +85,12 @@
     {
      "ten": "cong_an",
      "ma": "3c69656c42",
-     "ngay_thay_cuoi": "2026-12-19",
+     "ngay_thay_cuoi": "2026-12-20",
      "ghi_chu": "Ngã ba Nguyễn Hữu Tiến - Nguyễn Văn Linh, phường Đồng Văn"
     }
    ],
    "ngay_thay_dau": "2026-12-18",
-   "ngay_thay_cuoi": "2026-12-19",
+   "ngay_thay_cuoi": "2026-12-20",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -106,12 +106,12 @@
     {
      "ten": "cong_an",
      "ma": "45954da8c4",
-     "ngay_thay_cuoi": "2026-12-19",
+     "ngay_thay_cuoi": "2026-12-20",
      "ghi_chu": "Ngã tư Hoàng Văn Thụ - Lê Chân, phường Liêm Tuyền"
     }
    ],
    "ngay_thay_dau": "2026-12-18",
-   "ngay_thay_cuoi": "2026-12-19",
+   "ngay_thay_cuoi": "2026-12-20",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -127,12 +127,12 @@
     {
      "ten": "cong_an",
      "ma": "4db73b8b74",
-     "ngay_thay_cuoi": "2026-12-19",
+     "ngay_thay_cuoi": "2026-12-20",
      "ghi_chu": "Ngã tư Quốc lộ 1A - Nguyễn Thị Định, phường Phủ Lý"
     }
    ],
    "ngay_thay_dau": "2026-12-18",
-   "ngay_thay_cuoi": "2026-12-19",
+   "ngay_thay_cuoi": "2026-12-20",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -148,12 +148,12 @@
     {
      "ten": "cong_an",
      "ma": "534c1a9963",
-     "ngay_thay_cuoi": "2026-12-19",
+     "ngay_thay_cuoi": "2026-12-20",
      "ghi_chu": "Ngã ba Lý Thường Kiệt - Lý Thái Tổ, phường Phù Vân"
     }
    ],
    "ngay_thay_dau": "2026-12-18",
-   "ngay_thay_cuoi": "2026-12-19",
+   "ngay_thay_cuoi": "2026-12-20",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -169,12 +169,12 @@
     {
      "ten": "cong_an",
      "ma": "5a3ca573c4",
-     "ngay_thay_cuoi": "2026-12-19",
+     "ngay_thay_cuoi": "2026-12-20",
      "ghi_chu": "Ngã tư ĐT494 - đường tránh Phủ Lý, phường Lý Thường Kiệt"
     }
    ],
    "ngay_thay_dau": "2026-12-18",
-   "ngay_thay_cuoi": "2026-12-19",
+   "ngay_thay_cuoi": "2026-12-20",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -190,12 +190,12 @@
     {
      "ten": "cong_an",
      "ma": "732045df07",
-     "ngay_thay_cuoi": "2026-12-19",
+     "ngay_thay_cuoi": "2026-12-20",
      "ghi_chu": "Ngã tư Quốc lộ 21B - Quốc lộ 37B, xã Bình Mỹ"
     }
    ],
    "ngay_thay_dau": "2026-12-18",
-   "ngay_thay_cuoi": "2026-12-19",
+   "ngay_thay_cuoi": "2026-12-20",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -211,12 +211,12 @@
     {
      "ten": "cong_an",
      "ma": "740f9f310b",
-     "ngay_thay_cuoi": "2026-12-19",
+     "ngay_thay_cuoi": "2026-12-20",
      "ghi_chu": "Ngã tư Nguyễn An Ninh - Quốc lộ 1A, phường Hà Nam"
     }
    ],
    "ngay_thay_dau": "2026-12-18",
-   "ngay_thay_cuoi": "2026-12-19",
+   "ngay_thay_cuoi": "2026-12-20",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -232,12 +232,12 @@
     {
      "ten": "cong_an",
      "ma": "96141f2d4a",
-     "ngay_thay_cuoi": "2026-12-19",
+     "ngay_thay_cuoi": "2026-12-20",
      "ghi_chu": "Nút giao Trần Hưng Đạo - Lương Văn Thăng, phường Hoa Lư"
     }
    ],
    "ngay_thay_dau": "2026-12-18",
-   "ngay_thay_cuoi": "2026-12-19",
+   "ngay_thay_cuoi": "2026-12-20",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -253,12 +253,12 @@
     {
      "ten": "cong_an",
      "ma": "c1047d42be",
-     "ngay_thay_cuoi": "2026-12-19",
+     "ngay_thay_cuoi": "2026-12-20",
      "ghi_chu": "Ngã ba Quốc lộ 21B - đường nối hai cao tốc (gần Bệnh viện Bạch Mai), phường Liêm Tuyền"
     }
    ],
    "ngay_thay_dau": "2026-12-18",
-   "ngay_thay_cuoi": "2026-12-19",
+   "ngay_thay_cuoi": "2026-12-20",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -274,12 +274,12 @@
     {
      "ten": "cong_an",
      "ma": "c1d3eb2365",
-     "ngay_thay_cuoi": "2026-12-19",
+     "ngay_thay_cuoi": "2026-12-20",
      "ghi_chu": "Nút giao Quốc lộ 10 - cầu Lim - Nguyễn Huệ, phường Hoa Lư"
     }
    ],
    "ngay_thay_dau": "2026-12-18",
-   "ngay_thay_cuoi": "2026-12-19",
+   "ngay_thay_cuoi": "2026-12-20",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -295,12 +295,12 @@
     {
      "ten": "cong_an",
      "ma": "c75804438c",
-     "ngay_thay_cuoi": "2026-12-19",
+     "ngay_thay_cuoi": "2026-12-20",
      "ghi_chu": "Nút giao Trần Hưng Đạo - Tràng An, phường Hoa Lư"
     }
    ],
    "ngay_thay_dau": "2026-12-18",
-   "ngay_thay_cuoi": "2026-12-19",
+   "ngay_thay_cuoi": "2026-12-20",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -316,12 +316,12 @@
     {
      "ten": "cong_an",
      "ma": "c79773253d",
-     "ngay_thay_cuoi": "2026-12-19",
+     "ngay_thay_cuoi": "2026-12-20",
      "ghi_chu": "Nút giao Trần Hưng Đạo - 30/6 - cầu Lim, phường Hoa Lư"
     }
    ],
    "ngay_thay_dau": "2026-12-18",
-   "ngay_thay_cuoi": "2026-12-19",
+   "ngay_thay_cuoi": "2026-12-20",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -337,12 +337,12 @@
     {
      "ten": "cong_an",
      "ma": "c804935697",
-     "ngay_thay_cuoi": "2026-12-19",
+     "ngay_thay_cuoi": "2026-12-20",
      "ghi_chu": "Ngã tư Quốc lộ 1A - ĐT495B, xã Thanh Liêm"
     }
    ],
    "ngay_thay_dau": "2026-12-18",
-   "ngay_thay_cuoi": "2026-12-19",
+   "ngay_thay_cuoi": "2026-12-20",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -358,12 +358,12 @@
     {
      "ten": "cong_an",
      "ma": "d0939e0bf8",
-     "ngay_thay_cuoi": "2026-12-19",
+     "ngay_thay_cuoi": "2026-12-20",
      "ghi_chu": "Ngã tư đường nối hai cao tốc - ĐT491, xã Bình Lục"
     }
    ],
    "ngay_thay_dau": "2026-12-18",
-   "ngay_thay_cuoi": "2026-12-19",
+   "ngay_thay_cuoi": "2026-12-20",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -379,12 +379,12 @@
     {
      "ten": "cong_an",
      "ma": "d7304dde42",
-     "ngay_thay_cuoi": "2026-12-19",
+     "ngay_thay_cuoi": "2026-12-20",
      "ghi_chu": "Ngã tư ĐT494 - ĐT494B (khu vực cầu Quế), phường Lý Thường Kiệt"
     }
    ],
    "ngay_thay_dau": "2026-12-18",
-   "ngay_thay_cuoi": "2026-12-19",
+   "ngay_thay_cuoi": "2026-12-20",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -400,12 +400,12 @@
     {
      "ten": "cong_an",
      "ma": "e2a07f080b",
-     "ngay_thay_cuoi": "2026-12-19",
+     "ngay_thay_cuoi": "2026-12-20",
      "ghi_chu": "Ngã tư Quốc lộ 1A - Đinh Tiên Hoàng (cầu Châu Sơn), phường Phủ Lý"
     }
    ],
    "ngay_thay_dau": "2026-12-18",
-   "ngay_thay_cuoi": "2026-12-19",
+   "ngay_thay_cuoi": "2026-12-20",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -421,12 +421,12 @@
     {
      "ten": "cong_an",
      "ma": "f4b5d15368",
-     "ngay_thay_cuoi": "2026-12-19",
+     "ngay_thay_cuoi": "2026-12-20",
      "ghi_chu": "Ngã năm Quốc lộ 21A - Quốc lộ 37B - đường 3/2, xã Bình Mỹ"
     }
    ],
    "ngay_thay_dau": "2026-12-18",
-   "ngay_thay_cuoi": "2026-12-19",
+   "ngay_thay_cuoi": "2026-12-20",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
