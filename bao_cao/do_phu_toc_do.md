@@ -1,6 +1,6 @@
 # Độ phủ giới hạn tốc độ trên OpenStreetMap
 
-Lần chạy: 2026-12-20T04:03+07:00. Dữ liệu OSM tính đến: 2026-12-18T21:21:19Z.
+Lần chạy: 2026-12-21T04:25+07:00. Dữ liệu OSM tính đến: 2026-12-19T21:20:56Z.
 
 "Đường chính" gồm cao tốc, quốc lộ và đường cấp 1 đến cấp 3. Đoạn nào thiếu giới hạn, app dùng mức mặc định theo loại đường và gắn nhãn "ước tính".
 
@@ -15,12 +15,12 @@ Lần chạy: 2026-12-20T04:03+07:00. Dữ liệu OSM tính đến: 2026-12-18T2
 | Loại đường | Tổng km | Km có giới hạn | Tỷ lệ |
 |---|---:|---:|---:|
 | Cao tốc | 407.7 | 355.1 | 87.1% |
-| Quốc lộ chính | 747.0 | 307.3 | 41.1% |
-| Đường cấp 1 | 986.9 | 429.0 | 43.5% |
-| Đường cấp 2 | 974.9 | 392.8 | 40.3% |
-| Đường cấp 3 | 1898.4 | 510.8 | 26.9% |
+| Quốc lộ chính | 741.6 | 302.1 | 40.7% |
+| Đường cấp 1 | 941.8 | 434.0 | 46.1% |
+| Đường cấp 2 | 1020.8 | 377.2 | 37.0% |
+| Đường cấp 3 | 1901.7 | 526.5 | 27.7% |
 | Đường nhỏ | 1008.5 | 34.1 | 3.4% |
-| Đường khu dân cư | 17850.3 | 582.2 | 3.3% |
+| Đường khu dân cư | 17850.7 | 582.2 | 3.3% |
 | Ngõ, phố ưu tiên đi bộ | 21.0 | 0.4 | 1.9% |
 
 Lý do chưa định vị được: hai đường cắt nhau ở nhiều nơi, không biết chỗ nào: 11; địa chỉ không đủ để định vị: 64; không thấy tên đường trên bản đồ: 122; hai đường không cắt nhau trên bản đồ: 32; ghi theo cây số, chưa định vị được: 83
@@ -58,7 +58,7 @@ Tuyến có camera (nhắc theo tuyến; 38 dòng không rõ tuyến):
 | Đường cấp 2 | 1121.7 | 58.0 | 5.2% |
 | Đường cấp 3 | 2072.1 | 15.3 | 0.7% |
 | Đường nhỏ | 4085.5 | 6.4 | 0.2% |
-| Đường khu dân cư | 10847.4 | 0.0 | 0.0% |
+| Đường khu dân cư | 10847.7 | 0.0 | 0.0% |
 | Ngõ, phố ưu tiên đi bộ | 0.0 | 0.0 |  |
 
 Lý do chưa định vị được: ghi theo cây số, chưa định vị được: 78; địa chỉ không đủ để định vị: 23; không thấy tên đường trên bản đồ: 1
@@ -86,11 +86,11 @@ Tuyến có camera (nhắc theo tuyến; 2 dòng không rõ tuyến):
 |---|---:|---:|---:|
 | Cao tốc | 327.0 | 309.6 | 94.7% |
 | Quốc lộ chính | 723.4 | 19.3 | 2.7% |
-| Đường cấp 1 | 682.4 | 96.8 | 14.2% |
-| Đường cấp 2 | 1482.7 | 24.4 | 1.6% |
-| Đường cấp 3 | 2254.3 | 61.8 | 2.7% |
-| Đường nhỏ | 2715.7 | 0.9 | 0.0% |
-| Đường khu dân cư | 18680.6 | 3.9 | 0.0% |
+| Đường cấp 1 | 651.7 | 96.8 | 14.9% |
+| Đường cấp 2 | 1506.9 | 24.4 | 1.6% |
+| Đường cấp 3 | 2264.3 | 61.8 | 2.7% |
+| Đường nhỏ | 2711.3 | 0.9 | 0.0% |
+| Đường khu dân cư | 18682.4 | 3.9 | 0.0% |
 | Ngõ, phố ưu tiên đi bộ | 19.2 | 0.0 | 0.0% |
 
 Lý do chưa định vị được: địa chỉ không đủ để định vị: 165; ghi theo cây số, chưa định vị được: 247; không thấy tên đường trên bản đồ: 6
