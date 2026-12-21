@@ -1,7 +1,7 @@
 {
- "phien_ban": 202612210425,
- "cap_nhat_luc": "2026-12-21T04:25+07:00",
- "du_lieu_osm_ngay": "2026-12-19T21:20:56Z",
+ "phien_ban": 202612220413,
+ "cap_nhat_luc": "2026-12-22T04:13+07:00",
+ "du_lieu_osm_ngay": "2026-12-20T21:21:20Z",
  "khu_vuc": "phu-tho",
  "ten": "Tỉnh Phú Thọ",
  "ten_cu": [
@@ -22,18 +22,18 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "19a330432e",
-     "ngay_thay_cuoi": "2026-12-21",
+     "ngay_thay_cuoi": "2026-12-22",
      "ghi_chu": "tọa độ N21°19'22.0''; E105°36'45.4'' Đường Nguyễn Tất Thành, Phường Liên Bảo, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "382ae434d6",
-     "ngay_thay_cuoi": "2026-12-21",
+     "ngay_thay_cuoi": "2026-12-22",
      "ghi_chu": "tọa độ N21°19'21.8''; E105°36'45.6'' đường Nguyễn Tất Thành, Phường Liên Bảo, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-21",
+   "ngay_thay_cuoi": "2026-12-22",
    "trang_thai": "hoat_dong",
    "vi_tri": "gps",
    "tin_cay": "thap"
@@ -49,12 +49,12 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "a7f819bea7",
-     "ngay_thay_cuoi": "2026-12-21",
+     "ngay_thay_cuoi": "2026-12-22",
      "ghi_chu": "N 21 19'16.2'' E 105 36'56.4'' đường Nguyễn Tất Thành,"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-21",
+   "ngay_thay_cuoi": "2026-12-22",
    "trang_thai": "hoat_dong",
    "vi_tri": "gps",
    "tin_cay": "thap"
@@ -70,12 +70,12 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "c1615e4118",
-     "ngay_thay_cuoi": "2026-12-21",
+     "ngay_thay_cuoi": "2026-12-22",
      "ghi_chu": "đường Lý Thái Tổ (N 21°18'13.6\", E 105°37'05.3\"), Phường Khai Quang, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-21",
+   "ngay_thay_cuoi": "2026-12-22",
    "trang_thai": "hoat_dong",
    "vi_tri": "gps",
    "tin_cay": "thap"
