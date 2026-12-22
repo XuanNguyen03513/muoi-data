@@ -1,6 +1,6 @@
 {
- "cap_nhat_luc": "2026-12-22T04:13+07:00",
- "du_lieu_osm_ngay": "2026-12-20T21:21:20Z",
+ "cap_nhat_luc": "2026-12-23T04:16+07:00",
+ "du_lieu_osm_ngay": "2026-12-21T21:22:51Z",
  "khu_vuc": [
   {
    "ma": "ha-noi",
@@ -1863,7 +1863,7 @@
      {
       "loai": "residential",
       "ten": "Đường khu dân cư",
-      "km": 17851.2,
+      "km": 17852.1,
       "km_co_gioi_han": 582.2,
       "phan_tram": 3.3
      },
@@ -1916,7 +1916,7 @@
    },
    "tram_duong": {
     "so_truong": 1700,
-    "so_cho": 179,
+    "so_cho": 180,
     "so_tram": 543,
     "tram": {
      "dung_nghi (chưa rõ hãng)": 12,
@@ -1930,14 +1930,14 @@
      "xang PVOIL": 17,
      "xang (chưa rõ hãng)": 143
     },
-    "so_doan": 8006,
+    "so_doan": 8007,
     "doan": {
      "cam_o_to (theo giờ)": 56,
-     "cam_o_to": 7913,
+     "cam_o_to": 7914,
      "cam_vuot": 37
     },
-    "kich_thuoc_tram": 286843,
-    "kich_thuoc_doan": 1169939
+    "kich_thuoc_tram": 286937,
+    "kich_thuoc_doan": 1170323
    }
   },
   {
@@ -2642,7 +2642,7 @@
      {
       "loai": "residential",
       "ten": "Đường khu dân cư",
-      "km": 10842.4,
+      "km": 10844.2,
       "km_co_gioi_han": 0.0,
       "phan_tram": 0.0
      },
@@ -2693,12 +2693,12 @@
      "xang PVOIL": 8,
      "xang (chưa rõ hãng)": 49
     },
-    "so_doan": 59,
+    "so_doan": 61,
     "doan": {
-     "cam_o_to": 59
+     "cam_o_to": 61
     },
     "kich_thuoc_tram": 28275,
-    "kich_thuoc_doan": 12011
+    "kich_thuoc_doan": 12289
    }
   },
   {
@@ -5946,14 +5946,14 @@
      {
       "loai": "unclassified",
       "ten": "Đường nhỏ",
-      "km": 2054.6,
+      "km": 2057.6,
       "km_co_gioi_han": 8.5,
       "phan_tram": 0.4
      },
      {
       "loai": "residential",
       "ten": "Đường khu dân cư",
-      "km": 15346.5,
+      "km": 15349.5,
       "km_co_gioi_han": 58.1,
       "phan_tram": 0.4
      },
