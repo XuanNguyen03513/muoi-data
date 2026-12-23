@@ -1,7 +1,7 @@
 {
- "phien_ban": 202612230416,
- "cap_nhat_luc": "2026-12-23T04:16+07:00",
- "du_lieu_osm_ngay": "2026-12-21T21:22:51Z",
+ "phien_ban": 202612240411,
+ "cap_nhat_luc": "2026-12-24T04:11+07:00",
+ "du_lieu_osm_ngay": "2026-12-22T21:21:12Z",
  "khu_vuc": "ha-noi",
  "ten": "Thành phố Hà Nội",
  "ten_cu": [],
@@ -19,17 +19,17 @@
     {
      "ten": "osm",
      "ma": "n13995843722",
-     "ngay_thay_cuoi": "2026-12-23"
+     "ngay_thay_cuoi": "2026-12-24"
     },
     {
      "ten": "cong_an_du_kien",
      "ma": "a4f04d05e6",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Vạn Hạnh - Nguyễn Cao Luyện, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "tin_cay": "cao"
   },
@@ -44,11 +44,11 @@
     {
      "ten": "osm",
      "ma": "n11890773916",
-     "ngay_thay_cuoi": "2026-12-23"
+     "ngay_thay_cuoi": "2026-12-24"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "tin_cay": "thap"
   },
@@ -63,11 +63,11 @@
     {
      "ten": "osm",
      "ma": "n14230993478",
-     "ngay_thay_cuoi": "2026-12-23"
+     "ngay_thay_cuoi": "2026-12-24"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "tin_cay": "thap"
   },
@@ -82,11 +82,11 @@
     {
      "ten": "osm",
      "ma": "n14230993479",
-     "ngay_thay_cuoi": "2026-12-23"
+     "ngay_thay_cuoi": "2026-12-24"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "tin_cay": "thap"
   },
@@ -101,11 +101,11 @@
     {
      "ten": "osm",
      "ma": "n14230993480",
-     "ngay_thay_cuoi": "2026-12-23"
+     "ngay_thay_cuoi": "2026-12-24"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "tin_cay": "thap"
   },
@@ -120,11 +120,11 @@
     {
      "ten": "osm",
      "ma": "n14230993481",
-     "ngay_thay_cuoi": "2026-12-23"
+     "ngay_thay_cuoi": "2026-12-24"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "tin_cay": "thap"
   },
@@ -139,11 +139,11 @@
     {
      "ten": "osm",
      "ma": "n309819589",
-     "ngay_thay_cuoi": "2026-12-23"
+     "ngay_thay_cuoi": "2026-12-24"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "tin_cay": "thap"
   },
@@ -158,11 +158,11 @@
     {
      "ten": "osm",
      "ma": "n4910377745",
-     "ngay_thay_cuoi": "2026-12-23"
+     "ngay_thay_cuoi": "2026-12-24"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "tin_cay": "thap"
   },
@@ -177,11 +177,11 @@
     {
      "ten": "osm",
      "ma": "n4910377746",
-     "ngay_thay_cuoi": "2026-12-23"
+     "ngay_thay_cuoi": "2026-12-24"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "tin_cay": "thap"
   },
@@ -196,78 +196,78 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "0177443303",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "tọa độ GPS: N 20° 51' 57,53'' E 105° 34' 42,24'' Đường Hồ Chí Minh, Xã Thủy Xuân Tiên, Huyện Chương Mỹ, Thành phố Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "04fb88df14",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Tọa độ GPS: N20°51'57,5'' E105°34'43,26'' đường Hồ Chí Minh, Xã Thủy Xuân Tiên, Huyện Chương Mỹ, Thành phố Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "2bac8ff4d4",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "toạ độ GPS: N 20º51'57.27\" , E 105º34'42.59\","
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "2cb78f77bf",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "toạ độ GPS: N 20º51'58.07\" , E 105º34'42.73\","
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "5920a69d08",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "tọa độ GPS: N 20º51'58.21\" , E 105º34,42.9\", Xã Thủy Xuân Tiên, Huyện Chương Mỹ, Thành phố Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "8138f7d4d8",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Tọa độ GPS: N20° 51' 57,79'' E 105° 34' 42,91'' đường Hồ Chí Minh, Xã Thủy Xuân Tiên, Huyện Chương Mỹ, Thành phố Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "9f1954cb86",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Toạ độ GPS : N 20º51'57.56\",E 105º34'42.91,"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "b028b6454f",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Toạ độ GPS : N 20º51'58.15\", E 105º34'42.35\","
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "d39e0938fb",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Toạ độ GPS N 20º51'57.69\",E 105º34'43.04\","
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "d62a7b6ac7",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "toạ độ GPS: N 20º51'57.87\" , E 105º34'42.61\","
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "ec12908f75",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Toạ độ GPS : N 20º51'57.77\", E 105º34'42.81\","
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "fcb804d950",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "toạ độ GPS: N 20º51'57.67\" , E 105º34'43.02\", Xã Thủy Xuân Tiên, Huyện Chương Mỹ, Thành phố Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "gps",
    "tin_cay": "thap"
@@ -283,12 +283,12 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "19fe32f5e5",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Toạ độ 20º54,00'36,27'',105º41,00'49,95'' đường Nguyễn Văn Trỗi thuộc thôn 2, Đại Yên,, Thị trấn Chúc Sơn, Huyện Chương Mỹ, Thành phố Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "gps",
    "tin_cay": "thap"
@@ -304,12 +304,12 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "1c508106d3",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "vị trí có tọa độ 21.01033°, 105.44984°"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "gps",
    "tin_cay": "thap"
@@ -325,24 +325,24 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "4e969d58d5",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "toạ độ GPS: N 20º51'57.84\" , E 105º34'43.23\","
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "5cfb2c2e83",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Toạ độ GPS 20.865972, 105.578732, Xã Thủy Xuân Tiên, Huyện Chương Mỹ, Thành phố Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "f0551dacc0",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "toạ độ GPS: N 20º51'58.16\" , E 105º34'43.19\","
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "gps",
    "tin_cay": "thap"
@@ -358,12 +358,12 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "6c67c0dc11",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Tọa độ GPS: N 20° 48' 2,46'', E 105° 38' 43,18'' đường Hồ Chí Minh, Xã Trần Phú, Huyện Chương Mỹ, Thành phố Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "gps",
    "tin_cay": "thap"
@@ -379,12 +379,12 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "8754fb9edb",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Toạ độ GPS : N21° 11,00' 24,11\", E105° 46,00' 52,14\" đường Võ Văn Kiệt, Thị trấn Quang Minh, Huyện Mê Linh, Thành phố Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "gps",
    "tin_cay": "thap"
@@ -400,12 +400,12 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "b7af2dfbb1",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Tọa độ GPS: N 20 ° 48' 42,17'' E 105° 38' 43,10'' đường Hồ Chí Minh, Xã Trần Phú, Huyện Chương Mỹ, Thành phố Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "gps",
    "tin_cay": "thap"
@@ -421,12 +421,12 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "e6ec46392b",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Toạ độ GPS : N21° 11,00' 23,83\", E105° 46,00' 50,57\" đường Võ Văn Kiệt, Thị trấn Quang Minh, Huyện Mê Linh, Thành phố Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "gps",
    "tin_cay": "thap"
@@ -442,36 +442,36 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "002ec55765",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lê Duẩn - Nguyễn Thái Học, Phường Điện Biên, Quận Ba Đình, Thành phố Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "10860fae44",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lê Duẩn- Nguyễn Thái Học,"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "398af72322",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lê Duẩn - Nguyễn Thái Học,Ba Đình,Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "773ffcb6c1",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lê Duẩn- Nguyễn Thái Học, Phường Điện Biên, Quận Ba Đình, Thành phố Hà Nội"
     },
     {
      "ten": "cong_an_du_kien",
      "ma": "f1fd778cfd",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lê Duẩn - Nguyễn Thái Học, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -487,60 +487,60 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "05893e8ea8",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Võ Chí Công - Xuân La, Phường Xuân La, Quận Tây Hồ, Thành phố Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "78f97f1bd5",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Võ Chí Công- Xuân La, Phường Xuân La, Quận Tây Hồ, Thành phố Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "87a4b29686",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Võ Chí Công - Xuân La,Hai Bà Trưng,Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "92a495a218",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Võ Chí Công-Xuân La,"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "a1a08894eb",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Võ Chí Công-Xuân La, Quận Hai Bà Trưng, Thành phố Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "cae201018f",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Võ Chí Công - Xuân La"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "d12f10e3b7",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Võ Chí Công- Xuân La,"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "f0b793fe3f",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Võ Chí Công - Xuân La,"
     },
     {
      "ten": "cong_an",
      "ma": "341cfeae53",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Võ Chí Công - Xuân La, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -556,36 +556,36 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "0c7a8fe1b2",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Láng Hạ - Láng,Đống Đa,Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "46e0744286",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Láng- Láng Hạ,"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "871e3d95d1",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Láng Hạ- Láng,"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "e86a9064b2",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Láng Hạ- Láng, Phường Láng Hạ, Quận Đống Đa, Thành phố Hà Nội"
     },
     {
      "ten": "cong_an",
      "ma": "363308f55f",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Láng Hạ - Đường Láng, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -601,48 +601,48 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "0ec4f10f36",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trần Duy Hưng- Hoàng Minh Giám,"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "5ebef57832",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trần Duy Hưng - Hoàng Minh Giám"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "7d4f38f089",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trần Duy Hưng - Hoàng Minh Giám, Phường Trung Hoà, Quận Cầu Giấy, Thành phố Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "929803bada",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trần Duy Hưng - Hoàng Minh Giám,"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "9c3d385a85",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trần Duy Hưng - Hoàng Minh Giám,Cầu Giấy, Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "f36d31b87e",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trần Duy Hưng- Hoàng Minh Giám, Phường Trung Hoà, Quận Cầu Giấy, Thành phố Hà Nội"
     },
     {
      "ten": "cong_an",
      "ma": "ca5d551d12",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trần Duy Hưng - Hoàng Minh Giám, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -658,54 +658,54 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "129bb80bbf",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phạm Hùng - Mễ Trì,Nam Từ Liêm, Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "2e9ff5674d",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phạm Hùng - Mễ Trì,"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "6aa25a6ae1",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phạm Hùng - Mễ Trì"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "7d0413e3fa",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phạm Hùng - Mễ Trì,Nam,Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "9413c6ec36",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phạm Hùng- Mễ Trì,"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "e092b2ae97",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phạm Hùng- Mễ Trì, Phường Mễ Trì, Quận Nam Từ Liêm, Thành phố Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "e19a20be1e",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phạm Hùng - Mễ Trì, Phường Mễ Trì, Quận Nam Từ Liêm, Thành phố Hà Nội"
     },
     {
      "ten": "cong_an",
      "ma": "43d8acbe27",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phạm Hùng - Mễ Trì, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -721,72 +721,72 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "14aa638c26",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Võ Chí Công - Nguyễn Hoàng Tôn, Quận Tây Hồ, Thành phố Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "2d448e1339",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Võ Chí Công - Nguyễn Hoàng Tôn, Tây Hồ - Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "4056893ccd",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Võ Chí Công - Nguyễn Hoàng Tôn, Tây Hồ -Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "75b7a332cc",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Võ Chí Công - Nguyễn Hoàng Tôn"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "823adf914b",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Võ Chí Công-Nguyễn Hoàng Tôn,"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "8e37ebc281",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Võ Chí Công-Nguyễn Hoàng Tôn, Quận Tây Hồ, Thành phố Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "afab048537",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Võ Chí Công - Nguyễn Hoàng Tôn, Phường Xuân La, Quận Tây Hồ, Thành phố Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "d4bf9ce2c7",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Võ Chí công- Nguyễn Hoàng Tôn,"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "f790347e04",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Võ Chí Công - Nguyễn Hoàng Tôn,"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "f985186315",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Võ Chí Công- Nguyễn Hoàng Tôn, Phường Xuân La, Quận Tây Hồ, Thành phố Hà Nội"
     },
     {
      "ten": "cong_an",
      "ma": "a673c4d260",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Võ Chí Công - Nguyễn Hoàng Tôn, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -802,30 +802,30 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "1743928b81",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phố Huế - Trần Khát Chân, Phường Cầu Dền, Quận Hai Bà Trưng, Thành phố Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "a452adc343",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phố Huế - Trần Khát Chân,Hai Bà Trưng,Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "f4f04035b9",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phố Huế- Trần Khát Chân, Phường Cầu Dền, Quận Hai Bà Trưng, Thành phố Hà Nội"
     },
     {
      "ten": "cong_an",
      "ma": "a8807aa290",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Bạch Mai - Đại Cồ Việt - Trần Khát Chân - Phố Huế, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -841,54 +841,54 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "1b7841d0f5",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Quán Thánh - Thanh Niên, Quận Ba Đình, Thành phố Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "37832a220c",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Quán Thánh - Thanh Niên,Ba Đình, Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "38c812c29b",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Quán Thánh- Thanh Niên, Phường Quán Thánh, Quận Ba Đình, Thành phố Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "50835f2da5",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Quán Thánh - Thanh Niên, Phường Quán Thánh, Quận Ba Đình, Thành phố Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "80f09eed51",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Quán Thánh - Thanh Niên"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "9b388a8d14",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Quán Thánh- Thanh Niên,"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "fd3e6c5a19",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Quán Thánh - Thanh Niên,"
     },
     {
      "ten": "cong_an",
      "ma": "82a005d936",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Quán Thánh - Thanh Niên, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -904,48 +904,48 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "1bcce3f3dd",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Giải Phóng - Đại Cồ Việt"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "634ef0e31f",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Giải Phóng- Đại Cồ Việt,"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "63e682e0eb",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Giải Phóng - Đại Cồ Việt, Hai Bà Trưng,Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "778d2bd351",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Giải Phóng - Đại Cồ Việt, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "b8772f0247",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Giải Phóng - Đại Cồ Việt,"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "d413a65725",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Giải Phóng- Đại Cồ Việt, Phường Đồng Tâm, Quận Hai Bà Trưng, Thành phố Hà Nội"
     },
     {
      "ten": "cong_an_du_kien",
      "ma": "35b92f1177",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Giải Phóng - Đại Cồ Việt, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -961,36 +961,36 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "20bcec4145",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lý Thường Kiệt- Bà Triệu, Phường Trần Hưng Đạo, Quận Hoàn Kiếm, Thành phố Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "4ab4103340",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lý Thường Kiệt- Bà TRiệu,"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "5ab643c6f8",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lý Thường Kiệt - Bà Triệu, Phường Trần Hưng Đạo, Quận Hoàn Kiếm, Thành phố Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "fae1e38e17",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lý Thường Kiệt - Bà Triệu,Hoàn Kiếm,Hà Nội"
     },
     {
      "ten": "cong_an",
      "ma": "03320f8e62",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lý Thường Kiệt - Bà Triệu, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1006,24 +1006,24 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "278a602807",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hàng Giấy- Hàng Đậu,"
     },
     {
      "ten": "cong_an",
      "ma": "becd848d90",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hàng Giấy - Hàng Đậu, Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "f0698535ad",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hàng Giấy- Hàng Đậu, Phường Đồng Xuân, Quận Hoàn Kiếm, Thành phố Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1039,42 +1039,42 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "2cfd7298ec",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lý Thường Kiệt- Hàng Bài,"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "5c7258eeda",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lý Thường Kiệt - Hàng Bài, Phường Hàng Bài, Quận Hoàn Kiếm, Thành phố Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "888595a54b",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lý Thường Kiệt - Hàng Bài,Hoàn Kiếm, Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "b0024be5a1",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lý Thường Kiệt- Hàng Bài, Phường Hàng Bài, Quận Hoàn Kiếm, Thành phố Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "c4dcfa70e0",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lý Thường Kiệt - Hàng Bài"
     },
     {
      "ten": "cong_an",
      "ma": "8c68e7cd03",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lý Thường Kiệt - Hàng Bài, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1090,18 +1090,18 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "744abe12bc",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Thái Học- Trịnh Hoài Đức, Phường Cát Linh, Quận Đống Đa, Thành phố Hà Nội"
     },
     {
      "ten": "cong_an",
      "ma": "d7d5a740bc",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Thái Học - Trịnh Hoài Đức, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1117,18 +1117,18 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "9919a68436",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phan Đình Phùng - Hùng Vương,"
     },
     {
      "ten": "cong_an_du_kien",
      "ma": "d7a8054ed7",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phan Đình Phùng - Hùng Vương, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1144,24 +1144,24 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "9d4656dddf",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Giảng Võ - Láng Hạ, Phường Giảng Võ, Quận Ba Đình, Thành phố Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "cfdc920b16",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Giảng Võ - Láng Hạ,Ba Đình,Hà Nội"
     },
     {
      "ten": "cong_an",
      "ma": "5efa86e355",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Giảng Võ - Láng Hạ - La Thành, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1177,18 +1177,18 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "c106c9d31d",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Giảng Võ - Cát Linh,Ba Đình,Hà Nội"
     },
     {
      "ten": "cong_an",
      "ma": "09ee81b256",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Giảng Võ - Cát Linh, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1204,12 +1204,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "006d1955ca",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "QL3 - QL2, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -1225,12 +1225,12 @@
     {
      "ten": "cong_an",
      "ma": "01ea58faeb",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lý Thường Kiệt - Dã Tượng, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1246,12 +1246,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "038a48a11d",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trần Nhân Tông - Trần Bình Trọng, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -1267,12 +1267,12 @@
     {
      "ten": "cong_an",
      "ma": "03c1279b32",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Văn Cừ - Nguyễn Sơn (BX Gia Lâm), Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1288,12 +1288,12 @@
     {
      "ten": "cong_an",
      "ma": "03f3ff5820",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hàng Khay - Bà Triệu, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1309,12 +1309,12 @@
     {
      "ten": "cong_an",
      "ma": "03f7c02b4e",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Du - Quang Trung, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1330,12 +1330,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "047fe5745c",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phương Canh - Đường 70, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -1351,12 +1351,12 @@
     {
      "ten": "cong_an",
      "ma": "0550861208",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Đào Tấn - Liễu Giai, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1372,12 +1372,12 @@
     {
      "ten": "cong_an",
      "ma": "05d6b3cbec",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Thạch Bàn - Cổ Linh, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1393,12 +1393,12 @@
     {
      "ten": "cong_an",
      "ma": "06a1ab1a86",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Tràng Thi - Quán Sứ, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1414,12 +1414,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "0806df4fc0",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lê Thanh Nghị - Trần Đại Nghĩa, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -1435,12 +1435,12 @@
     {
      "ten": "cong_an",
      "ma": "08671bd2a1",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hùng Vương - Lê Hồng Phong, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1456,12 +1456,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "08ba40ffdc",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Điện Biên Phủ - Cửa Nam, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -1477,12 +1477,12 @@
     {
      "ten": "cong_an",
      "ma": "08e08b7b8a",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Đại Cồ Việt - Hoa Lư, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1498,12 +1498,12 @@
     {
      "ten": "cong_an",
      "ma": "09969a7e55",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Chí Thanh - Chùa Láng, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1519,12 +1519,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "0998927d40",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hồng Tiến - Lâm Hạ, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -1540,12 +1540,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "09ee64aee4",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lê Văn Lương - Nguyễn Ngọc Vũ, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -1561,12 +1561,12 @@
     {
      "ten": "cong_an",
      "ma": "0a6fb11cd7",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Thanh Niên - Yên Phụ, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1582,12 +1582,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "0ac073cfd6",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Quang Trung - Chu Văn An (Bưu điện Hà Đông), Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -1603,12 +1603,12 @@
     {
      "ten": "cong_an",
      "ma": "0b21036b3d",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trần Quang Khải - Chương Dương Độ, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1624,12 +1624,12 @@
     {
      "ten": "cong_an",
      "ma": "0beff30bf2",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lò Đúc - Hòa Mã, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1645,12 +1645,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "0df74c1385",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lò Sũ - Lý Thái Tổ, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -1666,12 +1666,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "0eca6d67bb",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Đặng Vũ Hỷ - Thanh Am, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -1687,12 +1687,12 @@
     {
      "ten": "cong_an",
      "ma": "0efd17844d",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Bà Triệu - Tô Hiến Thành, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1708,12 +1708,12 @@
     {
      "ten": "cong_an",
      "ma": "0f50cfd4ea",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Giải Phóng - Trường Chinh, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1729,12 +1729,12 @@
     {
      "ten": "cong_an",
      "ma": "0f711cdcfb",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Liễu Giai - Đội Cấn, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1750,12 +1750,12 @@
     {
      "ten": "cong_an",
      "ma": "0fae473c8d",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phố Huế - Tô Hiến Thành, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1771,12 +1771,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "107168602d",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lưu Khánh Đàm - Phúc Lợi - Mai Chí Thọ, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -1792,12 +1792,12 @@
     {
      "ten": "cong_an",
      "ma": "10c09878cf",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Đường Láng - Cầu 361, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1813,12 +1813,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "11c3bf270a",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Võ Văn Dũng - Hoàng Cầu, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -1834,12 +1834,12 @@
     {
      "ten": "cong_an",
      "ma": "124334ac4c",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trần Đăng Ninh - Nguyễn Phong Sắc, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1855,12 +1855,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "1414a384dd",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Ngụy Như Kon Tum - Lê Văn Thiêm, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -1876,12 +1876,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "154ce5b55e",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Cao Lỗ - Cổ Loa, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -1897,30 +1897,30 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "159120dc19",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Quang Trung - Lê Trọng Tấn, Phường Quang Trung, Quận Hà Đông, Thành phố Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "81f1fe6527",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Quang Trung - Lê Trọng Tấn,"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "996c0bcc1e",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Quang Trung - Lê Trọng Tấn,Hà Đông, Hà Nội"
     },
     {
      "ten": "cong_an_du_kien",
      "ma": "b0116204cc",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Quang Trung - Lê Trọng Tấn, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1936,12 +1936,12 @@
     {
      "ten": "cong_an",
      "ma": "166ec2d7b8",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Tràng Tiền - Trần Quang Khải, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1957,12 +1957,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "182bc4084b",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Du - Trần Bình Trọng, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -1978,12 +1978,12 @@
     {
      "ten": "cong_an",
      "ma": "18b08df611",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Chu Văn An - Lê Hồng Phong, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -1999,12 +1999,12 @@
     {
      "ten": "cong_an",
      "ma": "18d8d9fb5b",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Tràng Tiền - Hàng Bài, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2020,12 +2020,12 @@
     {
      "ten": "cong_an",
      "ma": "197184b716",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lương Yên - Trần Khánh Dư, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2041,12 +2041,12 @@
     {
      "ten": "cong_an",
      "ma": "19f313c300",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Yên Phụ - Hàng Than, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2062,12 +2062,12 @@
     {
      "ten": "cong_an",
      "ma": "1c67ace70b",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trần Khát Chân - Võ Thị Sáu, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2083,12 +2083,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "202695ee42",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Cửa Bắc - Nguyễn Trường Tộ, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -2104,12 +2104,12 @@
     {
      "ten": "cong_an",
      "ma": "21068c79d9",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Âu Cơ - Nghi Tàm - Xuân Diệu, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2125,12 +2125,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "218e297f78",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Điện Biên Phủ - Trần Phú, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -2146,12 +2146,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "23a38eb076",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Vũ Xuân Thiều - Phúc Lợi, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -2167,12 +2167,12 @@
     {
      "ten": "cong_an",
      "ma": "24670ce61f",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Khoái - Lãng Yên, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2188,12 +2188,12 @@
     {
      "ten": "cong_an",
      "ma": "25680b7d0c",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phạm Hùng - Đỗ Đức Dục, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2209,12 +2209,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "26870f702a",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Hoàng - Trần Bình, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -2230,12 +2230,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "298b216f7b",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Đoàn Khuê - Đào Văn Tập, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -2251,12 +2251,12 @@
     {
      "ten": "cong_an",
      "ma": "29fe7fa01b",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Liễu Giai - Kim Mã, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2272,12 +2272,12 @@
     {
      "ten": "cong_an",
      "ma": "2a9b4b44eb",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lý Thường Kiệt - Phan Chu Trinh, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2293,12 +2293,12 @@
     {
      "ten": "cong_an",
      "ma": "2b5c925f45",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Minh Khai - cầu Mai Động - Tam Trinh, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2314,12 +2314,12 @@
     {
      "ten": "cong_an",
      "ma": "2c16be2386",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Bà Triệu - Lê Đại Hành, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2335,12 +2335,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "2d5b40346e",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Thị Thập - Hoàng Đạo Thúy, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -2356,12 +2356,12 @@
     {
      "ten": "cong_an",
      "ma": "2daabfdaba",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lò Đúc - Nguyễn Công Trứ, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2377,12 +2377,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "2dffbd1bca",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lê Đức Thọ - Trần Hữu Dực, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -2398,12 +2398,12 @@
     {
      "ten": "cong_an",
      "ma": "2eeb5356db",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Bà Triệu - Trần Nhân Tông, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2419,12 +2419,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "32dcb00a05",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Vũ Phạm Hàm - Trung Kính, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -2440,12 +2440,12 @@
     {
      "ten": "cong_an",
      "ma": "33ffe77d4b",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Huỳnh Thúc Kháng - Nguyên Hồng, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2461,12 +2461,12 @@
     {
      "ten": "cong_an",
      "ma": "3585f4aebd",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hai Bà Trưng - Quán Sứ, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2482,12 +2482,12 @@
     {
      "ten": "cong_an",
      "ma": "359da129ce",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Quán Sứ - Thợ Nhuộm, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2503,12 +2503,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "364cd92da7",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Kim Mã - Giang Văn Minh, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -2524,36 +2524,36 @@
     {
      "ten": "kiemtraphatnguoi",
      "ma": "36a2b388c2",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lê Văn Lương - Hoàng Đạo Thuý,"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "5633c84984",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lê Văn Lương - Hoàng Đạo Thuý,Thanh Xuân,Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "72317b1fbf",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lê Văn Lương- Hoàng Đạo Thuý, Phường Nhân Chính, Quận Thanh Xuân, Thành phố Hà Nội"
     },
     {
      "ten": "cong_an",
      "ma": "a6c7a90585",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lê Văn Lương - Hoàng Đạo Thúy, Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "c06dea0938",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lê Văn Lương- Hoàng Đạo Thuý,"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2569,12 +2569,12 @@
     {
      "ten": "cong_an",
      "ma": "36ed0638cf",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Ngô Thì Nhậm - Hòa Mã, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2590,12 +2590,12 @@
     {
      "ten": "cong_an",
      "ma": "37ce331219",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Giảng Võ - Trần Huy Liệu, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2611,18 +2611,18 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "3a13b614ce",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trần Quang Khải - Lò Sũ - Hàm Tử Quan, Hà Nội"
     },
     {
      "ten": "cong_an",
      "ma": "c34f0a85c2",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hàm Tử Quan - Trần Quang Khải, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2638,12 +2638,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "3b07d47e47",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hoàng Sa - Vân Trì, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -2659,12 +2659,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "3b13651bea",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lê Thanh Nghị - Tạ Quang Bửu, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -2680,12 +2680,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "3b8787ecf7",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Sa Đôi - Đường 70, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -2701,12 +2701,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "3cbf134091",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Dương Đình Nghệ - Nguyễn Chánh, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -2722,12 +2722,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "3d51a5af46",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Mễ Trì - Vũ Quỳnh, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -2743,12 +2743,12 @@
     {
      "ten": "cong_an",
      "ma": "3d53f048a3",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Chùa Bộc - Tôn Thất Tùng, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2764,12 +2764,12 @@
     {
      "ten": "cong_an",
      "ma": "3d5a212091",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trần Phú - Sơn Tây - Lê Trực, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2785,12 +2785,12 @@
     {
      "ten": "cong_an",
      "ma": "40731980ca",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Đội Cấn - Ngọc Hà, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2806,12 +2806,12 @@
     {
      "ten": "cong_an",
      "ma": "43191978b1",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hoàng Diệu - Phan Đình Phùng, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2827,12 +2827,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "436de0ad4d",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trung Kính - Dương Đình Nghệ - Phạm Văn Bạch, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -2848,12 +2848,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "43c63c38ef",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Quốc Trị - Mạc Thái Tông, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -2869,12 +2869,12 @@
     {
      "ten": "cong_an",
      "ma": "44952a9399",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phạm Ngọc Thạch - Lương Đình Của, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2890,12 +2890,12 @@
     {
      "ten": "cong_an",
      "ma": "44de022aee",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Thái Học - Tôn Đức Thắng, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2911,12 +2911,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "452e6841fa",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Lam - Chu Huy Mân, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -2932,12 +2932,12 @@
     {
      "ten": "cong_an",
      "ma": "46398d8b96",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lê Duẩn - Nguyễn Du, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -2953,12 +2953,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "466097db62",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Ngô Gia Tự - Vũ Đức Thận, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -2974,12 +2974,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "47b2e7a9d5",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hàm Nghi - Nguyễn Văn Giáp, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -2995,12 +2995,12 @@
     {
      "ten": "cong_an",
      "ma": "482a5318b9",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Tây Sơn - Thái Thịnh, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -3016,12 +3016,12 @@
     {
      "ten": "cong_an",
      "ma": "487ae3b36c",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phan Kế Bính - Liễu Giai, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -3037,12 +3037,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "48e4d5768a",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Thanh Nhàn - Võ Thị Sáu, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -3058,12 +3058,12 @@
     {
      "ten": "cong_an",
      "ma": "491883042c",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lê Văn Lương - Khuất Duy Tiến, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -3079,12 +3079,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "494aa9bb0a",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trần Thái Tông - Duy Tân, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -3100,12 +3100,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "4ce2d55dc6",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Vương Thừa Vũ - Nguyễn Ngọc Nại, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -3121,12 +3121,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "4d004e85a9",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Cao Luyện - Trần Văn Trà, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -3142,12 +3142,12 @@
     {
      "ten": "cong_an",
      "ma": "4e34acbe58",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Quán Thánh - Hàng Bún, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -3163,12 +3163,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "50330a1800",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Ngô Huy Quỳnh - Bùi Thiện Ngộ, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -3184,12 +3184,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "50457f579d",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lê Trọng Tấn - Trần Điền, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -3205,12 +3205,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "505e2b96d1",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Cơ Thạch - Trần Hữu Dực, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -3226,12 +3226,12 @@
     {
      "ten": "cong_an",
      "ma": "51cd847b06",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Cầu Giấy - Trần Quý Kiên, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -3247,12 +3247,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "51fa35939d",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Giải Phóng - Nguyễn Hữu Thọ, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -3268,12 +3268,12 @@
     {
      "ten": "cong_an",
      "ma": "5223bbe3bd",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Đào Tấn - Bưởi, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -3289,12 +3289,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "52dd1d6437",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Cương Kiên - Đại Linh, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -3310,12 +3310,12 @@
     {
      "ten": "cong_an",
      "ma": "5514bac36f",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trần Hưng Đạo - Hàng Bài, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -3331,12 +3331,12 @@
     {
      "ten": "cong_an",
      "ma": "5628223f30",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Quán Thánh - Nguyễn Biểu, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -3352,12 +3352,12 @@
     {
      "ten": "cong_an",
      "ma": "57ba8e77d6",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Xuân Thủy - Nguyễn Phong Sắc, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -3373,12 +3373,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "58158cbc55",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phùng Hưng - Tô Hiệu (Cầu Đen), Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -3394,12 +3394,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "58203726a8",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hàng Thùng - Nguyễn Hữu Huân, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -3415,12 +3415,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "5833f01ccb",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hàng Bông - Quán Sứ, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -3436,12 +3436,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "58e47d89f8",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Tô Hiệu - Nguyễn Phong Sắc, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -3457,12 +3457,12 @@
     {
      "ten": "cong_an",
      "ma": "5a8130f302",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "La Thành - Hoàng Cầu, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -3478,12 +3478,12 @@
     {
      "ten": "cong_an",
      "ma": "5ac829b87c",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Đại Cồ Việt - Nguyễn Đình Chiểu, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -3499,12 +3499,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "5b935aefc2",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Dương Đình Nghệ - Nguyễn Xuân Nham, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -3520,12 +3520,12 @@
     {
      "ten": "cong_an",
      "ma": "5bc335dc68",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hoàng Quốc Việt - Phạm Tuấn Tài, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -3541,12 +3541,12 @@
     {
      "ten": "cong_an",
      "ma": "5bf50c7f59",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nghiêm Xuân Yêm - Cầu Dậu, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -3562,12 +3562,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "5bf511bee0",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Bạch Mai - Lê Thanh Nghị, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -3583,12 +3583,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "5fff62ce72",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hàng Bông - Lý Quốc Sư, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -3604,12 +3604,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "6040ef37bc",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hàng Bông - Phủ Doãn, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -3625,12 +3625,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "612edbfe48",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "đường 23B - Vân Trì, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -3646,12 +3646,12 @@
     {
      "ten": "cong_an",
      "ma": "617c2ea3cf",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Láng Hạ - Hoàng Ngọc Phách - Thái Thịnh, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -3667,12 +3667,12 @@
     {
      "ten": "cong_an",
      "ma": "6491599884",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hai Bà Trưng - Đặng Thái Thân, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -3688,12 +3688,12 @@
     {
      "ten": "cong_an",
      "ma": "64e631f58c",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Tràng Thi - Quang Trung, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -3709,12 +3709,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "6548c5e17e",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hàm Nghi - Nguyễn Đổng Chi, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -3730,12 +3730,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "65c70011eb",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hồ Tùng Mậu - Nguyễn Đổng Chi, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -3751,12 +3751,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "663a075923",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Tô Hiệu - Lê Lợi, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -3772,12 +3772,12 @@
     {
      "ten": "cong_an",
      "ma": "6786132544",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hoàng Quốc Việt - Nguyễn Phong Sắc, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -3793,12 +3793,12 @@
     {
      "ten": "cong_an",
      "ma": "69db2d5a4f",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phố Huế - Tuệ Tĩnh, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -3814,12 +3814,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "6ae009fdb9",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hồ Tùng Mậu - Nguyễn Cơ Thạch, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -3835,24 +3835,24 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "6d17671ad6",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Tố Hữu - Trung Văn, Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "7158a5fa32",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Tố Hữu - Trung Văn, Phường Trung Văn, Quận Nam Từ Liêm, Thành phố Hà Nội"
     },
     {
      "ten": "kiemtraphatnguoi",
      "ma": "c833dd7720",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Tố Hữu - Trung Văn,"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -3868,12 +3868,12 @@
     {
      "ten": "cong_an",
      "ma": "6fb09c48ea",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phan Đình Phùng - Cửa Bắc, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -3889,12 +3889,12 @@
     {
      "ten": "cong_an",
      "ma": "708f69251c",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Tràng Tiền - Ngô Quyền, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -3910,12 +3910,12 @@
     {
      "ten": "cong_an",
      "ma": "7333c51744",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hai Bà Trưng - Hàng Bài, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -3931,12 +3931,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "75867b0ede",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Yên Lãng - Thái Thịnh, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -3952,12 +3952,12 @@
     {
      "ten": "cong_an",
      "ma": "75c93ce2a9",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Văn Huyên - Nguyễn Khánh Toàn, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -3973,12 +3973,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "7610128600",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Tôn Thất Thuyết - Ngõ 11 Duy Tân, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -3994,12 +3994,12 @@
     {
      "ten": "cong_an",
      "ma": "7774f7c426",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Huỳnh Thúc Kháng - Nguyễn Chí Thanh, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -4015,12 +4015,12 @@
     {
      "ten": "cong_an",
      "ma": "77b7ed3a95",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Thái Hà - Yên Lãng, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -4036,12 +4036,12 @@
     {
      "ten": "cong_an",
      "ma": "784ab147d0",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Bà Triệu - Nguyễn Du, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -4057,12 +4057,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "784acbf874",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Ngụy Như Kon Tum - Nguyễn Tuân, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -4078,12 +4078,12 @@
     {
      "ten": "cong_an",
      "ma": "78d7b885d1",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phạm Văn Đồng - Xuân Đỉnh, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -4099,12 +4099,12 @@
     {
      "ten": "cong_an",
      "ma": "79421b4ef9",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trần Hưng Đạo - Phan Huy Chú, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -4120,12 +4120,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "7b0154a7b7",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hoàng Cầu - Mai Anh Tuấn, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -4141,12 +4141,12 @@
     {
      "ten": "cong_an",
      "ma": "7c8711aaef",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phạm Ngọc Thạch - Xã Đàn, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -4162,12 +4162,12 @@
     {
      "ten": "cong_an",
      "ma": "7dad3c2fd1",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Ngô Thì Nhậm - Trần Xuân Soạn, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -4183,12 +4183,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "7e9e3a71f3",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "đường Văn Phú - Hà Cầu, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -4204,12 +4204,12 @@
     {
      "ten": "cong_an",
      "ma": "7f2387e059",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trần Khánh Dư - Cầu Đất - Bát Cổ, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -4225,12 +4225,12 @@
     {
      "ten": "cong_an",
      "ma": "7f8037a969",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Cầu Giấy - Trần Đăng Ninh, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -4246,12 +4246,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "820aeb4363",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lê Duẩn - Khâm Thiên, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -4267,12 +4267,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "84020576c3",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hàng Tre - Hàng Thùng, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -4288,12 +4288,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "851de0c36a",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Tứ Hiệp - Ngọc Hồi, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -4309,12 +4309,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "865da71d46",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Giải Phóng - Phương Mai, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -4330,12 +4330,12 @@
     {
      "ten": "cong_an",
      "ma": "87d753ddfd",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hai Bà Trưng - Bà Triệu, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -4351,12 +4351,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "88548b3361",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Đoàn Khuê - Việt Hưng, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -4372,12 +4372,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "8acc8073d6",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Chánh - Tú Mỡ, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -4393,12 +4393,12 @@
     {
      "ten": "cong_an",
      "ma": "8c65a893f5",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trần Phú - Nguyễn Văn Lộc, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -4414,12 +4414,12 @@
     {
      "ten": "cong_an",
      "ma": "8ce7490229",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hàng Đậu - Trần Nhật Duật, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -4435,12 +4435,12 @@
     {
      "ten": "cong_an",
      "ma": "8ddb8051dd",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trần Khát Chân - Lò Đúc, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -4456,12 +4456,12 @@
     {
      "ten": "cong_an",
      "ma": "8e7c8e4e0d",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nghĩa Tân - Hoàng Quốc Việt, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -4477,12 +4477,12 @@
     {
      "ten": "cong_an",
      "ma": "923c9be720",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Điện Biên Phủ - Hoàng Diệu, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -4498,12 +4498,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "94e6a17dcf",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hàng Đường - Hàng Chiếu, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -4519,12 +4519,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "9538b0ea5a",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lê Văn Lương - Hoàng Ngân, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -4540,12 +4540,12 @@
     {
      "ten": "cong_an",
      "ma": "98154c559c",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phạm Hùng - Tôn Thất Thuyết - BX Mỹ Đình, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -4561,12 +4561,12 @@
     {
      "ten": "cong_an",
      "ma": "986d216929",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trường Chinh - Tôn Thất Tùng, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -4582,12 +4582,12 @@
     {
      "ten": "cong_an",
      "ma": "9958f072e6",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Láng Hạ - Thái Hà, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -4603,12 +4603,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "99799dbf0c",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hàng Gai - Lương Văn Can, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -4624,12 +4624,12 @@
     {
      "ten": "cong_an",
      "ma": "9b5acf6d66",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trần Duy Hưng - Hoàng Đạo Thúy, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -4645,12 +4645,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "9f2b17e40d",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Cơ Thạch - Hàm Nghi, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -4666,12 +4666,12 @@
     {
      "ten": "cong_an",
      "ma": "9f47f6a45d",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Khang - Trần Duy Hưng, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -4687,12 +4687,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "9fec8056ed",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Cơ Thạch - Lưu Hữu Phước, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -4708,12 +4708,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "9ff51951a7",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Thọ Tháp - Khúc Thừa Dụ, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -4729,12 +4729,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "a1353e6fe4",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Huỳnh Văn Nghệ - Nguyễn Lam, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -4750,12 +4750,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "a194ca05f1",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Tố Hữu - Lương Thế Vinh, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -4771,12 +4771,12 @@
     {
      "ten": "cong_an",
      "ma": "a2b4e3b920",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hoàng Quốc Việt - Nguyễn Văn Huyên, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -4792,12 +4792,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "a2b98f029a",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lương Văn Can - Hàng Bồ, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -4813,12 +4813,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "a2c7696b3b",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hoàng Đạo Thúy - Hoàng Ngân, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -4834,12 +4834,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "a2e4bad67a",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trung Hòa - Vũ Phạm Hàm, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -4855,12 +4855,12 @@
     {
      "ten": "cong_an",
      "ma": "a587dd260c",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Quán Thánh - Cửa Bắc, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -4876,12 +4876,12 @@
     {
      "ten": "cong_an",
      "ma": "a5931278fd",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Giải Phóng - Trương Định, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -4897,12 +4897,12 @@
     {
      "ten": "cong_an",
      "ma": "a6cb50e7f4",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phan Đình Phùng - Hàng Cót, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -4918,12 +4918,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "a8f2d6bd7e",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Bạch Mai - Hồng Mai, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -4939,12 +4939,12 @@
     {
      "ten": "cong_an",
      "ma": "a9ac87bc0a",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lê Văn Lương - Nguyễn Tuân - Hoàng Minh Giám, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -4960,12 +4960,12 @@
     {
      "ten": "cong_an",
      "ma": "a9d0f1b4a1",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Chu Văn An - Trần Phú, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -4981,12 +4981,12 @@
     {
      "ten": "cong_an",
      "ma": "aa16e547cf",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hai Bà Trưng - Phan Chu Trinh, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5002,12 +5002,12 @@
     {
      "ten": "cong_an",
      "ma": "ab63c95bd4",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phạm Văn Đồng - Hoàng Quốc Việt, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5023,12 +5023,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "abf236bda1",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Văn Huyên - Tô Hiệu, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -5044,12 +5044,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "ac31ea2421",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Quang Trung - Văn La, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -5065,12 +5065,12 @@
     {
      "ten": "cong_an",
      "ma": "ac6f0eee23",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Tràng Thi - Phủ Doãn, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5086,12 +5086,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "aded40ae5b",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Văn Linh - Việt Hưng, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -5107,12 +5107,12 @@
     {
      "ten": "cong_an",
      "ma": "ae1bb8f025",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lý Thường Kiệt - Phan Bội Châu, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5128,12 +5128,12 @@
     {
      "ten": "cong_an",
      "ma": "af034f99a4",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Núi Trúc - Kim Mã, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5149,12 +5149,12 @@
     {
      "ten": "cong_an",
      "ma": "b1977a1da8",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Quang Trung - Thợ Nhuộm, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5170,12 +5170,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "b1efb5eb11",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hàng Gai - Hàng Trống, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -5191,12 +5191,12 @@
     {
      "ten": "cong_an",
      "ma": "b215fce4b0",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Đường Láng - Yên Lãng, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5212,12 +5212,12 @@
     {
      "ten": "cong_an",
      "ma": "b4136089c7",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phố Huế - Trần Xuân Soạn, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5233,12 +5233,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "b41cc09539",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hoàng Minh Giám - Nguyễn Thị Thập, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -5254,12 +5254,12 @@
     {
      "ten": "cong_an",
      "ma": "b521a7b95b",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Bà Triệu - Đoàn Trần Nghiệp, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5275,12 +5275,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "b708a5471d",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lương Đình Của - Phương Mai, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -5296,12 +5296,12 @@
     {
      "ten": "cong_an",
      "ma": "b73f44b7c3",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lò Đúc - Phan Chu Trinh, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5317,12 +5317,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "bb7414c7ea",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Đường 70 - Chu Văn An, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -5338,12 +5338,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "bbdca5cf61",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Thanh Nhàn - Kim Ngưu, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -5359,12 +5359,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "bc1e3cd6e4",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Yết Kiêu - Nguyễn Du, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -5380,12 +5380,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "bc4f605c32",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Ngô Gia Tự - Nguyễn Cao Luyện, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -5401,12 +5401,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "bdc17653cb",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Quang Trung - Ba La, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -5422,12 +5422,12 @@
     {
      "ten": "cong_an",
      "ma": "c01303d94d",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Tây Sơn - Hồ Đắc Di, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5443,12 +5443,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "c0152c28c4",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Tố Hữu - Vạn Phúc (đường 70), Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -5464,12 +5464,12 @@
     {
      "ten": "cong_an",
      "ma": "c18fd4a82c",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lý Thường Kiệt - Quang Trung, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5485,12 +5485,12 @@
     {
      "ten": "cong_an",
      "ma": "c2b45da0f5",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Yên Phụ - Cửa Bắc, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5506,12 +5506,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "c34ad64fd9",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trần Nhật Duật - Hàng Muối, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -5527,12 +5527,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "c66ff8ff80",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Quang Trung - Ngô Thì Nhậm, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -5548,12 +5548,12 @@
     {
      "ten": "cong_an",
      "ma": "c6a6cf7fb6",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Tôn Đức Thắng - Cát Linh, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5569,12 +5569,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "c6db36f239",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Tô Hiệu - Bà Triệu, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -5590,12 +5590,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "c73da1ec9d",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phan Văn Trường - Trần Quốc Hoàn, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -5611,12 +5611,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "c756ce355b",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Bặc - Nguyễn Bồ, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -5632,12 +5632,12 @@
     {
      "ten": "cong_an",
      "ma": "c7bb3f2a55",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trần Hưng Đạo - Lê Thánh Tông, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5653,12 +5653,12 @@
     {
      "ten": "cong_an",
      "ma": "c90ac33ad4",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Võ Văn Kiệt - Quang Minh, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5674,12 +5674,12 @@
     {
      "ten": "cong_an",
      "ma": "c9aa907626",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hai Bà Trưng - Ngô Quyền, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5695,12 +5695,12 @@
     {
      "ten": "cong_an",
      "ma": "c9c0ccc3db",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Ngô Quyền - Hàm Long, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5716,12 +5716,12 @@
     {
      "ten": "cong_an",
      "ma": "ce980a95ea",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hai Bà Trưng - Phan Bội Châu, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5737,12 +5737,12 @@
     {
      "ten": "cong_an",
      "ma": "cf365dec8c",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Trãi - Khuất Duy Tiến, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5758,12 +5758,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "cf5ca60907",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hai Bà Trưng - Lê Duẩn, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -5779,12 +5779,12 @@
     {
      "ten": "cong_an",
      "ma": "d075f4537d",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trần Hưng Đạo - Quang Trung, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5800,12 +5800,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "d0eb968ca5",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Minh Khai - Lạc Trung, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -5821,12 +5821,12 @@
     {
      "ten": "cong_an",
      "ma": "d1b105c9f2",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trần Nhân Tông - Lê Duẩn, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5842,12 +5842,12 @@
     {
      "ten": "cong_an",
      "ma": "d1bfcbf527",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Khánh Toàn - Dương Quảng Hàm, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5863,12 +5863,12 @@
     {
      "ten": "cong_an",
      "ma": "d24bf88710",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lò Đúc - Yecxanh, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5884,12 +5884,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "d3d90daba8",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Chánh - Mạc Thái Tổ, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -5905,12 +5905,12 @@
     {
      "ten": "cong_an",
      "ma": "d41829307f",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Giải Phóng - Tương Mai, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5926,12 +5926,12 @@
     {
      "ten": "cong_an",
      "ma": "d4aaa115af",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Xã Đàn - Nam Đồng, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5947,12 +5947,12 @@
     {
      "ten": "cong_an",
      "ma": "d4b485574a",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lê Duẩn - Lý Thường Kiệt, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5968,12 +5968,12 @@
     {
      "ten": "cong_an",
      "ma": "d67d407d0d",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Đại La - Trần Đại Nghĩa, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -5989,12 +5989,12 @@
     {
      "ten": "cong_an",
      "ma": "d85503087e",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lý Thường Kiệt - Quán Sứ, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -6010,12 +6010,12 @@
     {
      "ten": "cong_an",
      "ma": "d9d193c175",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Chí Thanh - La Thành, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -6031,12 +6031,12 @@
     {
      "ten": "cong_an",
      "ma": "dd31a0b7dd",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hùng Vương - Nguyễn Thái Học, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -6052,12 +6052,12 @@
     {
      "ten": "cong_an",
      "ma": "dd74ec5c49",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Khuyến - Trần Phú - đường 36m, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -6073,12 +6073,12 @@
     {
      "ten": "cong_an",
      "ma": "ddd33e1ad1",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hai Bà Trưng - Quang Trung, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -6094,12 +6094,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "de066a58a1",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lưu Khánh Đàm - Bùi Thiện Ngộ, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -6115,12 +6115,12 @@
     {
      "ten": "cong_an",
      "ma": "e086223073",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Bạch Mai - Đại La, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -6136,12 +6136,12 @@
     {
      "ten": "cong_an",
      "ma": "e0ec80e126",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phố Huế - Nguyễn Du, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -6157,12 +6157,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "e3bbf476ee",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lê Trọng Tấn - Hoàng Văn Thái, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -6178,12 +6178,12 @@
     {
      "ten": "cong_an",
      "ma": "e3e858ccfe",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Phạm Hùng - Trần Duy Hưng, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -6199,12 +6199,12 @@
     {
      "ten": "cong_an",
      "ma": "e54ba43f46",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Văn Cừ - Ngọc Lâm, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -6220,12 +6220,12 @@
     {
      "ten": "cong_an",
      "ma": "e56c87469c",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Hữu Thọ - Nghiêm Xuân Yêm, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -6241,12 +6241,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "e573fdc750",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lò Sũ - Hàng Vôi, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -6262,12 +6262,12 @@
     {
      "ten": "cong_an",
      "ma": "e5a8e15c40",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trần Phú - Hoàng Diệu, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -6283,12 +6283,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "e8a0e99d7c",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Giáp Hải - Lý Thánh Tông, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -6304,12 +6304,12 @@
     {
      "ten": "cong_an",
      "ma": "eaca0aaea5",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hàng Bài - Hàm Long, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -6325,12 +6325,12 @@
     {
      "ten": "cong_an",
      "ma": "eb36368990",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lạc Long Quân - Thụy Khuê, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -6346,12 +6346,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "eb7c1f0d26",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Vạn Hạnh - Đoàn Khuê, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -6367,12 +6367,12 @@
     {
      "ten": "cong_an",
      "ma": "eca7057b4a",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lê Đức Thọ - Hồ Tùng Mậu - Trần Vỹ, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -6388,12 +6388,12 @@
     {
      "ten": "cong_an",
      "ma": "ed1169edfd",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Chí Thanh - Láng, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -6409,12 +6409,12 @@
     {
      "ten": "cong_an",
      "ma": "ed14f21abc",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hùng Vương - Trần Phú, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -6430,12 +6430,12 @@
     {
      "ten": "cong_an",
      "ma": "edcb0e867b",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Ngô Thì Nhậm - Lê Văn Hưu, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -6451,12 +6451,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "edff521d4d",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Ngô Gia Tự - Đức Giang, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -6472,12 +6472,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "ee6402fe89",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Trần Nguyên Hãn - Lý Thái Tổ, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -6493,12 +6493,12 @@
     {
      "ten": "cong_an",
      "ma": "ef49b42538",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Trãi - Cự Lộc, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -6514,12 +6514,12 @@
     {
      "ten": "cong_an",
      "ma": "f01dcf88a9",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "QL2 - Võ Văn Kiệt, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -6535,12 +6535,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "f214aae7d2",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Đa Tốn - Giáp Hải, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -6556,12 +6556,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "f2b86a7dd9",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Láng - Cầu Yên Hoà, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -6577,12 +6577,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "f4369e04d9",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Cầu Diễn - Văn Tiến Dũng, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -6598,12 +6598,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "f7293a1d48",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hàng Đào - Hàng Bạc, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -6619,12 +6619,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "f97e887ca3",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Cầu Tó - Đường 70, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -6640,12 +6640,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "fa2316091a",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Đoàn Khuê - Nguyễn Cao Luyện, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -6661,12 +6661,12 @@
     {
      "ten": "cong_an",
      "ma": "fb4440e8ac",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lạc Long Quân - Hoàng Hoa Thám - Bưởi, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -6682,12 +6682,12 @@
     {
      "ten": "cong_an",
      "ma": "fb633ce682",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lý Thường Kiệt - Ngô Quyền, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -6703,12 +6703,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "fc017847b6",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Chùa Láng - Huỳnh Thúc Kháng, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -6724,12 +6724,12 @@
     {
      "ten": "cong_an",
      "ma": "fc0bca9b86",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Bà Triệu - Tuệ Tĩnh, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -6745,12 +6745,12 @@
     {
      "ten": "cong_an",
      "ma": "fc48b32cd0",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Kim Mã - Ngọc Khánh - Vạn Bảo, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -6766,12 +6766,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "fe7041a531",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Nguyễn Huy Tưởng - Nguyễn Tuân, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -6787,12 +6787,12 @@
     {
      "ten": "cong_an",
      "ma": "fe7431c982",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Lê Đức Thọ - Hàm Nghi, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "cao"
@@ -6808,12 +6808,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "ff44478a06",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Hàng Buồm - Hàng Ngang, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"
@@ -6829,12 +6829,12 @@
     {
      "ten": "cong_an_du_kien",
      "ma": "ff995d6911",
-     "ngay_thay_cuoi": "2026-12-23",
+     "ngay_thay_cuoi": "2026-12-24",
      "ghi_chu": "Cát Linh - Trịnh Hoài Đức, Hà Nội"
     }
    ],
    "ngay_thay_dau": "2026-12-16",
-   "ngay_thay_cuoi": "2026-12-23",
+   "ngay_thay_cuoi": "2026-12-24",
    "trang_thai": "hoat_dong",
    "vi_tri": "nut_giao",
    "tin_cay": "vua"

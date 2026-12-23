@@ -1,6 +1,6 @@
 {
- "cap_nhat_luc": "2026-12-23T04:16+07:00",
- "du_lieu_osm_ngay": "2026-12-21T21:22:51Z",
+ "cap_nhat_luc": "2026-12-24T04:11+07:00",
+ "du_lieu_osm_ngay": "2026-12-22T21:21:12Z",
  "khu_vuc": [
   {
    "ma": "ha-noi",
@@ -1828,15 +1828,15 @@
      {
       "loai": "trunk",
       "ten": "Quốc lộ chính",
-      "km": 741.6,
-      "km_co_gioi_han": 302.1,
+      "km": 741.3,
+      "km_co_gioi_han": 301.8,
       "phan_tram": 40.7
      },
      {
       "loai": "primary",
       "ten": "Đường cấp 1",
-      "km": 941.8,
-      "km_co_gioi_han": 434.0,
+      "km": 943.1,
+      "km_co_gioi_han": 435.1,
       "phan_tram": 46.1
      },
      {
@@ -1863,7 +1863,7 @@
      {
       "loai": "residential",
       "ten": "Đường khu dân cư",
-      "km": 17852.1,
+      "km": 17852.4,
       "km_co_gioi_han": 582.2,
       "phan_tram": 3.3
      },
@@ -1930,14 +1930,14 @@
      "xang PVOIL": 17,
      "xang (chưa rõ hãng)": 143
     },
-    "so_doan": 8007,
+    "so_doan": 8014,
     "doan": {
      "cam_o_to (theo giờ)": 56,
-     "cam_o_to": 7914,
+     "cam_o_to": 7921,
      "cam_vuot": 37
     },
-    "kich_thuoc_tram": 286937,
-    "kich_thuoc_doan": 1170323
+    "kich_thuoc_tram": 286946,
+    "kich_thuoc_doan": 1171371
    }
   },
   {
@@ -2607,42 +2607,42 @@
      {
       "loai": "trunk",
       "ten": "Quốc lộ chính",
-      "km": 925.9,
-      "km_co_gioi_han": 16.5,
-      "phan_tram": 1.8
+      "km": 925.5,
+      "km_co_gioi_han": 15.1,
+      "phan_tram": 1.6
      },
      {
       "loai": "primary",
       "ten": "Đường cấp 1",
-      "km": 371.9,
-      "km_co_gioi_han": 6.4,
-      "phan_tram": 1.7
+      "km": 267.5,
+      "km_co_gioi_han": 6.6,
+      "phan_tram": 2.5
      },
      {
       "loai": "secondary",
       "ten": "Đường cấp 2",
-      "km": 1210.0,
-      "km_co_gioi_han": 58.0,
-      "phan_tram": 4.8
+      "km": 1282.3,
+      "km_co_gioi_han": 59.4,
+      "phan_tram": 4.6
      },
      {
       "loai": "tertiary",
       "ten": "Đường cấp 3",
-      "km": 1991.0,
+      "km": 2023.2,
       "km_co_gioi_han": 15.3,
       "phan_tram": 0.8
      },
      {
       "loai": "unclassified",
       "ten": "Đường nhỏ",
-      "km": 4079.5,
+      "km": 4080.3,
       "km_co_gioi_han": 6.4,
       "phan_tram": 0.2
      },
      {
       "loai": "residential",
       "ten": "Đường khu dân cư",
-      "km": 10844.2,
+      "km": 10843.7,
       "km_co_gioi_han": 0.0,
       "phan_tram": 0.0
      },
@@ -2681,7 +2681,7 @@
     "kich_thuoc": 821
    },
    "tram_duong": {
-    "so_truong": 105,
+    "so_truong": 106,
     "so_cho": 25,
     "so_tram": 115,
     "tram": {
@@ -2697,7 +2697,7 @@
     "doan": {
      "cam_o_to": 61
     },
-    "kich_thuoc_tram": 28275,
+    "kich_thuoc_tram": 28397,
     "kich_thuoc_doan": 12289
    }
   },
@@ -5221,21 +5221,21 @@
      {
       "loai": "secondary",
       "ten": "Đường cấp 2",
-      "km": 1506.9,
+      "km": 1508.2,
       "km_co_gioi_han": 24.4,
       "phan_tram": 1.6
      },
      {
       "loai": "tertiary",
       "ten": "Đường cấp 3",
-      "km": 2264.3,
+      "km": 2264.1,
       "km_co_gioi_han": 61.8,
       "phan_tram": 2.7
      },
      {
       "loai": "unclassified",
       "ten": "Đường nhỏ",
-      "km": 2711.3,
+      "km": 2710.2,
       "km_co_gioi_han": 0.9,
       "phan_tram": 0.0
      },
@@ -5925,28 +5925,28 @@
      {
       "loai": "primary",
       "ten": "Đường cấp 1",
-      "km": 603.3,
+      "km": 604.9,
       "km_co_gioi_han": 155.8,
       "phan_tram": 25.8
      },
      {
       "loai": "secondary",
       "ten": "Đường cấp 2",
-      "km": 985.2,
+      "km": 984.7,
       "km_co_gioi_han": 87.9,
       "phan_tram": 8.9
      },
      {
       "loai": "tertiary",
       "ten": "Đường cấp 3",
-      "km": 1347.1,
+      "km": 1352.0,
       "km_co_gioi_han": 30.7,
       "phan_tram": 2.3
      },
      {
       "loai": "unclassified",
       "ten": "Đường nhỏ",
-      "km": 2057.6,
+      "km": 2059.1,
       "km_co_gioi_han": 8.5,
       "phan_tram": 0.4
      },
