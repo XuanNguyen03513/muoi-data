@@ -260,6 +260,7 @@ class DocChinh(osmium.SimpleHandler):
         self.can_ten = can_ten          # tên đường (đã chuẩn hóa) cần tìm nút giao
         self.nut_theo_ten = {}          # tên -> {số hiệu nút: (lat, lon)}
         self.khung = [90.0, 180.0, -90.0, -180.0]   # khung bao của khu vực
+        self.hinh = {}                  # tên đường / cao tốc (đã chuẩn hóa) -> các đoạn [(lat, lon), ...]
         self.cao_toc = {}               # tên cao tốc (đã chuẩn hóa) -> các số hiệu trên bản đồ
         self.duong = []                 # đoạn đường cho gói giới hạn tốc độ
         self.mat_do = {}                # ô lưới 0,01 độ -> mét đường khu dân cư
@@ -309,11 +310,20 @@ class DocChinh(osmium.SimpleHandler):
                 for nd in w.nodes:
                     if nd.location.valid():
                         nut[nd.ref] = (nd.location.lat, nd.location.lon)
+                # "Đường/phố Thăng Long" chuẩn hóa ra cùng mã với "Đại lộ Thăng Long": chỉ lấy đại lộ.
+                if t == "thanglong" and not any(
+                        "dai lo" in bo_dau(w.tags.get(k) or "") for k in ("name", "alt_name", "old_name")):
+                    continue
+                if la_tuyen_lon(t) and hw in DUONG_CHINH + DUONG_PHU:
+                    self.hinh.setdefault(t, []).append(
+                        [(nd.location.lat, nd.location.lon) for nd in w.nodes if nd.location.valid()])
         if hw in ("motorway", "trunk"):
             ten_ct = chuan_hoa_ten(w.tags.get("name") or "")
             if ten_ct.startswith("caotoc"):
                 self.cao_toc.setdefault(ten_ct, set()).update(
                     x.strip() for x in (w.tags.get("ref") or "").split(";") if x.strip())
+                self.hinh.setdefault(ten_ct, []).append(
+                    [(nd.location.lat, nd.location.lon) for nd in w.nodes if nd.location.valid()])
         loai = hw[:-5] if hw.endswith("_link") else hw
         if loai not in self.thong_ke:
             return
@@ -506,6 +516,15 @@ def bo_dau(s):
     return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9+\- ]+", " ", s)).strip()
 
 
+# Đường có tên (không có số hiệu) nhưng dài và chỉ có một trong vùng: được xuất hình để app nhắc theo tuyến.
+# Các phố khác thì không: tên phố trùng nhau giữa các thành phố, nhắc sẽ nhầm chỗ.
+TEN_DEP = {"hochiminh": "Đường Hồ Chí Minh", "thanglong": "Đại lộ Thăng Long"}
+
+
+def la_tuyen_lon(ma):
+    return bool(re.fullmatch(r"ql\d+[a-z]?|\d{3}[a-z]?", ma)) or ma in TEN_DEP
+
+
 def doc_tuyen(dia_chi):
     """'Km 147+200 đường Quốc lộ 2 ...' -> ('ql2', 'Quốc lộ 2', 147.2). Không rõ tuyến thì mã là None."""
     s = bo_dau(dia_chi)
@@ -515,6 +534,8 @@ def doc_tuyen(dia_chi):
         km = int(m.group(1)) + (int(m.group(2)) / 1000 if m.group(2) else 0)
     ql = re.search(r"\b(?:quoc lo|ql)\s*(?:so\s*)?(\d+[a-z]?)\b", s)
     m = re.search(r"cao toc\s+([a-z0-9 \-]+)", s)
+    if not ql and re.search(r"\b(?:dai lo thang long|lang\s*-?\s*hoa lac)\b", s):
+        return "thanglong", TEN_DEP["thanglong"], km
     if ql and not (m and m.start() < ql.start()):
         so = re.sub(r"^(\d+)a$", r"\1", ql.group(1))   # QL1A, QL2A, QL6A là QL1, QL2, QL6 trên bản đồ
         return "ql" + so, "Quốc lộ " + so.upper(), km
@@ -532,7 +553,7 @@ def doc_tuyen(dia_chi):
         ten = re.split(r"\b(?:phuong|xa|thanh pho|tp|tinh|huyen|thi tran|tt|dia ban|doan|thuoc|qua)\b",
                        m.group(1))[0].strip()
         ma = chuan_hoa_ten(ten) if len(ten) >= 4 else ""
-        return (ma, "Đường " + ten.title(), km) if ma else (None, None, km)
+        return (ma, TEN_DEP.get(ma) or "Đường " + ten.title(), km) if ma else (None, None, km)
     return None, None, km
 
 
@@ -552,6 +573,31 @@ def doan_cao_toc(dia_chi):
     cap = {a + b for a, b in zip(doan, doan[1:]) if len(a) >= 4 and len(b) >= 4}   # hai đoạn liền nhau
     le = {x for x in doan if len(x) >= 5} - CHUNG_CHUNG
     return cap | le
+
+
+def gop_cao_toc(ds):
+    """Một cao tốc hay được ghi nhiều kiểu ('Pháp Vân - Cầu Giẽ', 'Pháp Vân - CG - CB'): cùng tên trên bản đồ thì là một."""
+    ra = []
+    for t in ds:
+        cu = next((x for x in ra if x["ma"].startswith("ct:") and t["ma"].startswith("ct:")
+                   and set(x.get("ten_osm", [])) & set(t.get("ten_osm", []))), None)
+        if cu is None:
+            ra.append(t)
+            continue
+        cu["so_vi_tri"] += t["so_vi_tri"]
+        cu["km"] = sorted(set(cu["km"]) | set(t["km"]))
+        for k, v in t["loai"].items():
+            cu["loai"][k] = cu["loai"].get(k, 0) + v
+        for k in ("nguon", "ref_osm", "ten_osm"):
+            cu[k] = sorted(set(cu[k]) | set(t[k]))
+        cu["tin_cay"] = cham_tin_cay({"nguon": [{"ten": n} for n in cu["nguon"]], "loai": "toc_do"})
+    return ra
+
+
+def hinh_tuyen(t, doc):
+    """Hình của tuyến trong khu vực (encoded polyline), để app biết xe đang đi trên tuyến. Lệch không quá 6 m."""
+    ten = t.get("ten_osm", []) if t["ma"].startswith("ct:") else [t["ma"]]
+    return [ma_hoa_polyline(don_gian_hoa(d, 6.0)) for k in ten for d in doc.hinh.get(k, []) if len(d) >= 2]
 
 
 def gom_tuyen(dong, doc):
@@ -588,6 +634,9 @@ def gom_tuyen(dong, doc):
         t["nguon"] = sorted(t["nguon"])
         t["tin_cay"] = cham_tin_cay({"nguon": [{"ten": n} for n in t["nguon"]], "loai": "toc_do"})
         ket_qua.append(t)
+    ket_qua = gop_cao_toc(ket_qua)
+    for t in ket_qua:
+        t["hinh"] = hinh_tuyen(t, doc)
     return ket_qua, khong_ro
 
 
@@ -791,7 +840,9 @@ def main():
             tin_cay[c["tin_cay"]] = tin_cay.get(c["tin_cay"], 0) + 1
         bao_cao.append({"ma": kv["ma"], "ten": kv["ten"], "so_camera": len(camera),
                         "tin_cay": tin_cay, "phu_tong": len(phu), "phu_duoc": len(diem_phu),
-                        "phu_loi": phu_loi, "tuyen": tuyen, "khong_ro_tuyen": khong_ro_tuyen, "da_mat": da_mat, "do_phu": bang_do_phu(thong_ke),
+                        "phu_loi": phu_loi,
+                        "tuyen": [{k: v for k, v in t.items() if k != "hinh"} for t in tuyen],
+                        "khong_ro_tuyen": khong_ro_tuyen, "da_mat": da_mat, "do_phu": bang_do_phu(thong_ke),
                         "bien_cam": tk_bien_cam, "tram_duong": tk_tram_duong})
         print(f"   {len(camera)} camera, đường chính có giới hạn: "
               f"{bao_cao[-1]['do_phu']['phan_tram_duong_chinh']}%", flush=True)
