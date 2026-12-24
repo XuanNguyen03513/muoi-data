@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-24T09:35+07:00",
+ "cap_nhat_luc": "2026-12-24T09:50+07:00",
  "du_lieu_osm_ngay": "2026-12-23T21:21:27Z",
  "khu_vuc": [
   {
@@ -5541,9 +5541,12 @@
     {
      "ma": "ct:phapvancaobo",
      "ten": "Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
-     "so_vi_tri": 24,
+     "so_vi_tri": 28,
      "km": [
       209,
+      216,
+      216.5,
+      234,
       263,
       264.2,
       269.9,
@@ -5566,7 +5569,8 @@
       324
      ],
      "loai": {
-      "toc_do": 24
+      "toc_do": 25,
+      "giam_sat": 3
      },
      "nguon": [
       "kiemtraphatnguoi"
@@ -5602,32 +5606,6 @@
      ],
      "tren_ban_do": true,
      "tin_cay": "cao"
-    },
-    {
-     "ma": "ct:phapvancaugie",
-     "ten": "Cao tốc Pháp Vân - Cầu Giẽ - Ninh Bình",
-     "so_vi_tri": 4,
-     "km": [
-      209,
-      216,
-      216.5,
-      234
-     ],
-     "loai": {
-      "toc_do": 1,
-      "giam_sat": 3
-     },
-     "nguon": [
-      "kiemtraphatnguoi"
-     ],
-     "ref_osm": [
-      "CT.01"
-     ],
-     "ten_osm": [
-      "caotoccaugieninhbinh"
-     ],
-     "tren_ban_do": true,
-     "tin_cay": "thap"
     },
     {
      "ma": "ql21b",
