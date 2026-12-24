@@ -12,6 +12,10 @@ Danh sách gốc là ảnh chụp bảng; chép tay ngày 16/12/2026, giữ nguy
 - Đợt 1: 195 vị trí, 1.837 camera AI đang hoạt động. Nguồn `cong_an`, mức tin cậy **Cao**.
 - Đợt 2: 276 vị trí, 2.460 camera AI dự kiến đưa vào dùng từ tháng 7/2026. Nguồn `cong_an_du_kien`,
   mức tin cậy **Vừa** (danh sách dự kiến); có thêm một nguồn khác cùng ghi thì nâng lên Cao.
+  Thành phố xác nhận 2.460 camera này hoạt động từ 01/7/2026, lắp tại 238 nút
+  (https://thanglong.chinhphu.vn/english/ha-noi-deploys-2460-more-ai-powered-surveillance-cameras-11026070209053885.htm).
+  Chưa biết 238 nút nào trong 276 vị trí dự kiến đã lắp, nên vẫn giữ mức Vừa.
+- Ngày 24/12/2026 đặt thêm tọa độ cho 29 vị trí, lấy từ OpenStreetMap (nút giao, hoặc chỗ trên đường gần mốc nhất, trong 120 m).
 
 ## kiemtraphatnguoi.csv — nguồn phụ, chưa kiểm chứng
 
@@ -33,7 +37,13 @@ Nút giao ghi trong các danh sách phạt nguội qua camera của Phòng CSGT 
 không lấy biển số. Đây là nơi camera đã ghi nhận vi phạm, không phải danh sách lắp đặt đầy đủ.
 20 điểm đặt được tọa độ. Chưa có nguồn chính thức cho phần Nam Định cũ.
 
-Tọa độ hai file trên lấy từ chỗ giao nhau của hai đường trên OpenStreetMap ngày 18/12/2026.
+## cong_an_phu_tho.csv — nguồn chính thức
+
+Địa điểm ghi trong danh sách 3.055 xe vi phạm tháng 7/2026 của Công an tỉnh Phú Thọ (đăng lại trên VietNamNet, CafeF).
+Chỉ lấy địa điểm và loại lỗi, không lấy biển số. 36 điểm ở Việt Trì, Vĩnh Yên đặt được tọa độ.
+Đây là nơi camera đã ghi nhận vi phạm, không phải danh sách lắp đặt đầy đủ.
+
+Tọa độ ba file trên lấy từ chỗ giao nhau của hai đường trên OpenStreetMap ngày 18/12/2026.
 
 ## Cột
 
