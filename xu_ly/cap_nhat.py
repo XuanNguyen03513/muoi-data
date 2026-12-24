@@ -577,13 +577,7 @@ def doan_cao_toc(dia_chi):
 
 def gop_cao_toc(ds):
     """Một cao tốc hay được ghi nhiều kiểu ('Pháp Vân - Cầu Giẽ', 'Pháp Vân - CG - CB'): cùng tên trên bản đồ thì là một."""
-    ra = []
-    for t in ds:
-        cu = next((x for x in ra if x["ma"].startswith("ct:") and t["ma"].startswith("ct:")
-                   and set(x.get("ten_osm", [])) & set(t.get("ten_osm", []))), None)
-        if cu is None:
-            ra.append(t)
-            continue
+    def gop(cu, t):
         cu["so_vi_tri"] += t["so_vi_tri"]
         cu["km"] = sorted(set(cu["km"]) | set(t["km"]))
         for k, v in t["loai"].items():
@@ -591,6 +585,19 @@ def gop_cao_toc(ds):
         for k in ("nguon", "ref_osm", "ten_osm"):
             cu[k] = sorted(set(cu[k]) | set(t[k]))
         cu["tin_cay"] = cham_tin_cay({"nguon": [{"ten": n} for n in cu["nguon"]], "loai": "toc_do"})
+
+    ra = []
+    for t in ds:
+        # Một mục mới có thể nối hai mục đang tách rời: gộp hết vào mục đầu.
+        trung = [x for x in ra if x["ma"].startswith("ct:") and t["ma"].startswith("ct:")
+                 and set(x["ten_osm"]) & set(t["ten_osm"])]
+        if not trung:
+            ra.append(t)
+            continue
+        gop(trung[0], t)
+        for x in trung[1:]:
+            gop(trung[0], x)
+            ra.remove(x)
     return ra
 
 
