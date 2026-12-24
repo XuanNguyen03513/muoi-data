@@ -1,6 +1,6 @@
 # Độ phủ giới hạn tốc độ trên OpenStreetMap
 
-Lần chạy: 2026-12-24T09:06+07:00. Dữ liệu OSM tính đến: 2026-12-23T21:21:27Z.
+Lần chạy: 2026-12-24T09:35+07:00. Dữ liệu OSM tính đến: 2026-12-23T21:21:27Z.
 
 "Đường chính" gồm cao tốc, quốc lộ và đường cấp 1 đến cấp 3. Đoạn nào thiếu giới hạn, app dùng mức mặc định theo loại đường và gắn nhãn "ước tính".
 
@@ -25,21 +25,19 @@ Lần chạy: 2026-12-24T09:06+07:00. Dữ liệu OSM tính đến: 2026-12-23T2
 
 Lý do chưa định vị được: địa chỉ không đủ để định vị: 61; không thấy tên đường trên bản đồ: 107; hai đường không cắt nhau trên bản đồ: 26; hai đường cắt nhau ở nhiều nơi, không biết chỗ nào: 6; ghi theo cây số, chưa định vị được: 83
 
-Tuyến có camera (nhắc theo tuyến; 38 dòng không rõ tuyến):
+Tuyến có camera (nhắc theo tuyến; 27 dòng không rõ tuyến):
 
 | Tuyến | Số vị trí | Km ghi trong nguồn | Có trên bản đồ |
 |---|---:|---|---|
-| Đường Dai Lo Thang Long | 11 | 26.9, 29.6, 29.7 | có |
+| Đại lộ Thăng Long | 24 | 2.5, 8.8, 9.4, 11.5, 13.4, 14.2, 15, 15.8, 18.5, 21.4, 22.7, 22.8 … | có |
 | Cao tốc Hà Nội - Hải Phòng | 11 | 2, 2.5, 3, 3.4, 4, 10.5, 67.3, 74, 86, 87, 102 | có |
 | Đường Lang Van Hoa | 7 | 1.2, 1.3, 1.4 | có |
 | Cao tốc Bắc Giang - Lạng Sơn | 5 | 66, 74, 75, 87, 96 | chưa khớp |
-| Đường Ho Chi Minh | 3 | 414.9, 415.8, 416.8 | có |
+| Đường Hồ Chí Minh | 3 | 414.9, 415.8, 416.8 | có |
 | Quốc lộ 5 | 2 | 3.5, 4 | có |
 | Quốc lộ 32 | 1 | 30.7 | có |
 | Đường tỉnh 419 | 1 | 10.4 | có |
-| Cao tốc Đại Lộ Thăng Long | 1 | 14.2 | chưa khớp |
 | Đường Nhat Tan Noi Bai | 1 | 11 | chưa khớp |
-| Đường Thang Long Ha Noi | 1 | 2.5 | chưa khớp |
 | Cao tốc Hà Nội - Thái Nguyên | 1 | 56 | có |
 
 ## Tỉnh Tuyên Quang
@@ -101,7 +99,7 @@ Tuyến có camera (nhắc theo tuyến; 46 dòng không rõ tuyến):
 |---|---:|---|---|
 | Quốc lộ 2 | 93 | 0.9, 4, 4.5, 15.3, 28.8, 34.1, 38.1, 75, 76.7, 83.9, 84, 84.1 … | có |
 | Quốc lộ 6 | 40 | 39.5, 40.2, 42.9, 54.1, 64.1, 68.2, 68.3, 80.4, 83.4, 85.9, 86, 86.8 … | có |
-| Đường Ho Chi Minh | 14 | 489.7, 493.2, 493.3, 500 | có |
+| Đường Hồ Chí Minh | 14 | 489.7, 493.2, 493.3, 500 | có |
 | Quốc lộ 32C | 9 | 1.5, 1.8, 20 | có |
 | Đường tỉnh 310 | 7 | 7.9, 8, 8.1 | có |
 | Quốc lộ 12B | 6 | 32.6, 68, 91.8, 92.7 | có |
@@ -146,10 +144,9 @@ Tuyến có camera (nhắc theo tuyến; 20 dòng không rõ tuyến):
 
 | Tuyến | Số vị trí | Km ghi trong nguồn | Có trên bản đồ |
 |---|---:|---|---|
-| Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45 | 20 | 209, 263, 264.2, 269.9, 271, 283.8, 283.9, 284, 287.8, 289, 289.8, 289.9 … | có |
+| Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45 | 24 | 209, 263, 264.2, 269.9, 270.4, 271, 283.8, 283.9, 284, 287.8, 289, 289.8 … | có |
 | Quốc lộ 1 | 6 | 144.7, 219.9, 222.4, 259.3, 260.6 | có |
 | Cao tốc Pháp Vân - Cầu Giẽ - Ninh Bình | 4 | 209, 216, 216.5, 234 | có |
-| Cao tốc Pháp Vân - CG - CB - MS Địa bàn Tỉnh Ninh Bình | 4 | 209, 263, 269.9, 270.4 | có |
 | Quốc lộ 21B | 3 | 73.5 | có |
 | Đường tỉnh 479 | 3 | 3.5, 3.7 | có |
 | Quốc lộ 21 | 2 | 129.1, 131.4 | có |

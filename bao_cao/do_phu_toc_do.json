@@ -1,5 +1,5 @@
 {
- "cap_nhat_luc": "2026-12-24T09:06+07:00",
+ "cap_nhat_luc": "2026-12-24T09:35+07:00",
  "du_lieu_osm_ngay": "2026-12-23T21:21:27Z",
  "khu_vuc": [
   {
@@ -1433,23 +1433,37 @@
    "tuyen": [
     {
      "ma": "thanglong",
-     "ten": "Đường Dai Lo Thang Long",
-     "so_vi_tri": 11,
+     "ten": "Đại lộ Thăng Long",
+     "so_vi_tri": 24,
      "km": [
+      2.5,
+      8.8,
+      9.4,
+      11.5,
+      13.4,
+      14.2,
+      15.0,
+      15.8,
+      18.5,
+      21.4,
+      22.7,
+      22.8,
+      24.1,
       26.9,
       29.6,
       29.7
      ],
      "loai": {
-      "giam_sat": 4,
+      "giam_sat": 16,
       "den_do": 2,
-      "toc_do": 5
+      "toc_do": 6
      },
      "nguon": [
+      "cong_an_du_kien",
       "kiemtraphatnguoi"
      ],
      "tren_ban_do": true,
-     "tin_cay": "thap"
+     "tin_cay": "cao"
     },
     {
      "ma": "ct:hanoihaiphong",
@@ -1529,7 +1543,7 @@
     },
     {
      "ma": "hochiminh",
-     "ten": "Đường Ho Chi Minh",
+     "ten": "Đường Hồ Chí Minh",
      "so_vi_tri": 3,
      "km": [
       414.9,
@@ -1596,24 +1610,6 @@
      "tin_cay": "vua"
     },
     {
-     "ma": "ct:dailothanglonghanoi",
-     "ten": "Cao tốc Đại Lộ Thăng Long",
-     "so_vi_tri": 1,
-     "km": [
-      14.2
-     ],
-     "loai": {
-      "giam_sat": 1
-     },
-     "nguon": [
-      "cong_an_du_kien"
-     ],
-     "ref_osm": [],
-     "ten_osm": [],
-     "tren_ban_do": false,
-     "tin_cay": "vua"
-    },
-    {
      "ma": "nhattannoibai",
      "ten": "Đường Nhat Tan Noi Bai",
      "so_vi_tri": 1,
@@ -1628,22 +1624,6 @@
      ],
      "tren_ban_do": false,
      "tin_cay": "vua"
-    },
-    {
-     "ma": "thanglonghanoi",
-     "ten": "Đường Thang Long Ha Noi",
-     "so_vi_tri": 1,
-     "km": [
-      2.5
-     ],
-     "loai": {
-      "toc_do": 1
-     },
-     "nguon": [
-      "kiemtraphatnguoi"
-     ],
-     "tren_ban_do": false,
-     "tin_cay": "thap"
     },
     {
      "ma": "ct:hanoithainguyen",
@@ -1669,7 +1649,7 @@
      "tin_cay": "thap"
     }
    ],
-   "khong_ro_tuyen": 38,
+   "khong_ro_tuyen": 27,
    "da_mat": [],
    "do_phu": {
     "theo_loai": [
@@ -4727,7 +4707,7 @@
     },
     {
      "ma": "hochiminh",
-     "ten": "Đường Ho Chi Minh",
+     "ten": "Đường Hồ Chí Minh",
      "so_vi_tri": 14,
      "km": [
       489.7,
@@ -5561,12 +5541,13 @@
     {
      "ma": "ct:phapvancaobo",
      "ten": "Cao tốc Pháp Vân - Cao Bồ - Mai Sơn - Quốc lộ 45",
-     "so_vi_tri": 20,
+     "so_vi_tri": 24,
      "km": [
       209,
       263,
       264.2,
       269.9,
+      270.4,
       271,
       283.8,
       283.9,
@@ -5585,7 +5566,7 @@
       324
      ],
      "loai": {
-      "toc_do": 20
+      "toc_do": 24
      },
      "nguon": [
       "kiemtraphatnguoi"
@@ -5595,6 +5576,7 @@
      ],
      "ten_osm": [
       "caotoccaobomaison",
+      "caotoccaugieninhbinh",
       "caotocmaisonquoclo45"
      ],
      "tren_ban_do": true,
@@ -5643,33 +5625,6 @@
      ],
      "ten_osm": [
       "caotoccaugieninhbinh"
-     ],
-     "tren_ban_do": true,
-     "tin_cay": "thap"
-    },
-    {
-     "ma": "ct:phapvancg",
-     "ten": "Cao tốc Pháp Vân - CG - CB - MS Địa bàn Tỉnh Ninh Bình",
-     "so_vi_tri": 4,
-     "km": [
-      209,
-      263,
-      269.9,
-      270.4
-     ],
-     "loai": {
-      "toc_do": 4
-     },
-     "nguon": [
-      "kiemtraphatnguoi"
-     ],
-     "ref_osm": [
-      "CT.01"
-     ],
-     "ten_osm": [
-      "caotoccaobomaison",
-      "caotoccaugieninhbinh",
-      "caotocmaisonquoclo45"
      ],
      "tren_ban_do": true,
      "tin_cay": "thap"
