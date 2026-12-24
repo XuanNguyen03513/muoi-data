@@ -1,16 +1,35 @@
 {
- "phien_ban": 202612240411,
- "cap_nhat_luc": "2026-12-24T04:11+07:00",
- "du_lieu_osm_ngay": "2026-12-22T21:21:12Z",
+ "phien_ban": 202612240906,
+ "cap_nhat_luc": "2026-12-24T09:06+07:00",
+ "du_lieu_osm_ngay": "2026-12-23T21:21:27Z",
  "khu_vuc": "phu-tho",
  "ten": "Tỉnh Phú Thọ",
  "ten_cu": [
   "Vĩnh Phúc",
   "Hòa Bình"
  ],
- "so_camera": 3,
+ "so_camera": 40,
  "giay_phep": "Dữ liệu OpenStreetMap © những người đóng góp OpenStreetMap (ODbL); nguồn khác ghi trong trường nguon của từng camera",
  "camera": [
+  {
+   "id": "osm-n14516030593",
+   "lat": 21.29387,
+   "lon": 105.252336,
+   "huong": null,
+   "loai": "giam_sat",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "osm",
+     "ma": "n14516030593",
+     "ngay_thay_cuoi": "2026-12-24"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "tin_cay": "thap"
+  },
   {
    "id": "kiemtraphatnguoi-19a330432e",
    "lat": 21.322778,
@@ -37,6 +56,48 @@
    "trang_thai": "hoat_dong",
    "vi_tri": "gps",
    "tin_cay": "thap"
+  },
+  {
+   "id": "cong_an-3e9e08cfe8",
+   "lat": 21.343699,
+   "lon": 105.37151,
+   "huong": null,
+   "loai": "toc_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "3e9e08cfe8",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Nguyễn Tất Thành (gần đường Lê Lợi), Việt Trì"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "gps",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-6854b94b6d",
+   "lat": 21.316563,
+   "lon": 105.412968,
+   "huong": null,
+   "loai": "toc_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "6854b94b6d",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Nguyễn Tất Thành (cổng Thi hành án dân sự tỉnh), Việt Trì"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "gps",
+   "tin_cay": "cao"
   },
   {
    "id": "kiemtraphatnguoi-a7f819bea7",
@@ -79,6 +140,720 @@
    "trang_thai": "hoat_dong",
    "vi_tri": "gps",
    "tin_cay": "thap"
+  },
+  {
+   "id": "cong_an-0fe529260a",
+   "lat": 21.360955,
+   "lon": 105.380218,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "0fe529260a",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Trường Chinh - Phù Đổng, Việt Trì"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-12c3a2fd62",
+   "lat": 21.324776,
+   "lon": 105.3827,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "12c3a2fd62",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Hùng Vương - Quang Trung, Việt Trì"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-13f9ee894e",
+   "lat": 21.305599,
+   "lon": 105.431816,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "13f9ee894e",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Nguyễn Tất Thành - Hùng Vương, Việt Trì"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-1447cec4e4",
+   "lat": 21.313577,
+   "lon": 105.351928,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "1447cec4e4",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Trường Chinh - QL32C, Việt Trì"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-2012f8b648",
+   "lat": 21.336349,
+   "lon": 105.39471,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "2012f8b648",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Phù Đổng - Nguyễn Du, Việt Trì"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-2018ba388e",
+   "lat": 21.319995,
+   "lon": 105.386672,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "2018ba388e",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Hùng Vương - Châu Phong, Việt Trì"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-2ce87ae837",
+   "lat": 21.332337,
+   "lon": 105.395167,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "2ce87ae837",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Phù Đổng - Quang Trung, Việt Trì"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-2e0f35c063",
+   "lat": 21.291616,
+   "lon": 105.618031,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "2e0f35c063",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Lý Nam Đế - Đinh Tiên Hoàng, Vĩnh Yên"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-3b726e383c",
+   "lat": 21.322094,
+   "lon": 105.600613,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "3b726e383c",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Bà Triệu - Nguyễn Tất Thành, Vĩnh Yên"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-43e912df78",
+   "lat": 21.306071,
+   "lon": 105.609274,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "43e912df78",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Tôn Đức Thắng - Lý Thái Tổ, Vĩnh Yên"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-4a48faebcf",
+   "lat": 21.361492,
+   "lon": 105.318162,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "4a48faebcf",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Lạc Hồng - Nguyễn Tất Thành, Việt Trì"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-6973402103",
+   "lat": 21.317011,
+   "lon": 105.600571,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "6973402103",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Tôn Thất Tùng - Bà Triệu, Vĩnh Yên"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-6e553d2bd7",
+   "lat": 21.312925,
+   "lon": 105.584111,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "6e553d2bd7",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Nguyễn Tất Thành - Phạm Văn Đồng, Vĩnh Yên"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-74d2419c88",
+   "lat": 21.357128,
+   "lon": 105.352651,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "74d2419c88",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Trường Chinh - Hùng Vương, Việt Trì"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-78490b2a8d",
+   "lat": 21.332467,
+   "lon": 105.375346,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "78490b2a8d",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Hùng Vương - Nguyệt Cư, Việt Trì"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-8498859d4d",
+   "lat": 21.312952,
+   "lon": 105.615358,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "8498859d4d",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Tôn Đức Thắng - Ngô Gia Tự, Vĩnh Yên"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-961cc59c20",
+   "lat": 21.304405,
+   "lon": 105.415114,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "961cc59c20",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Hùng Vương - Hai Bà Trưng, Việt Trì"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-9871dbb66a",
+   "lat": 21.308876,
+   "lon": 105.603194,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "9871dbb66a",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Nguyễn Trãi - Lý Thái Tổ, Vĩnh Yên"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-b2b4f57311",
+   "lat": 21.309225,
+   "lon": 105.624216,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "b2b4f57311",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Nguyễn Tất Thành - Lạc Long Quân, Vĩnh Yên"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-b5051ed0be",
+   "lat": 21.34367,
+   "lon": 105.406117,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "b5051ed0be",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Trần Phú - Âu Cơ, Việt Trì"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-b6bb34e93d",
+   "lat": 21.313595,
+   "lon": 105.600146,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "b6bb34e93d",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Bà Triệu - Mê Linh, Vĩnh Yên"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-c310fd184c",
+   "lat": 21.365653,
+   "lon": 105.347169,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "c310fd184c",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Lạc Hồng - Hùng Vương, Việt Trì"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-c44ab4164f",
+   "lat": 21.314052,
+   "lon": 105.41558,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "c44ab4164f",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Nguyễn Tất Thành - Hai Bà Trưng, Việt Trì"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-c7a20796ba",
+   "lat": 21.312418,
+   "lon": 105.59596,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "c7a20796ba",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Lý Thái Tổ - Kim Ngọc, Vĩnh Yên"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-e6e619538a",
+   "lat": 21.321913,
+   "lon": 105.401483,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "e6e619538a",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Nguyễn Tất Thành - Trần Phú, Việt Trì"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-e87f67635e",
+   "lat": 21.323101,
+   "lon": 105.603431,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "e87f67635e",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Chu Văn An - Nguyễn Tất Thành, Vĩnh Yên"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-f2f4d1551b",
+   "lat": 21.307916,
+   "lon": 105.596545,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "f2f4d1551b",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Trần Quốc Tuấn - Ngô Quyền, Vĩnh Yên"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-f721097971",
+   "lat": 21.328237,
+   "lon": 105.379303,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "f721097971",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Hùng Vương - Nguyễn Du, Việt Trì"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-fc9eb92916",
+   "lat": 21.313351,
+   "lon": 105.611047,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "fc9eb92916",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Phan Bội Châu - Mê Linh, Vĩnh Yên"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-feb591db25",
+   "lat": 21.313569,
+   "lon": 105.39472,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "feb591db25",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Hùng Vương - Trần Phú, Việt Trì"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-ff1934e9dd",
+   "lat": 21.315569,
+   "lon": 105.604484,
+   "huong": null,
+   "loai": "den_do",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "ff1934e9dd",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Chu Văn An - Nguyễn Văn Linh, Vĩnh Yên"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-6cb3bff8ea",
+   "lat": 21.304034,
+   "lon": 105.440708,
+   "huong": null,
+   "loai": "giam_sat",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "6cb3bff8ea",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Hùng Vương - Lạc Long Quân, Việt Trì"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-a0003ed4ee",
+   "lat": 21.350677,
+   "lon": 105.347548,
+   "huong": null,
+   "loai": "giam_sat",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "a0003ed4ee",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Nguyễn Tất Thành - Trường Chinh, Việt Trì"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
+  },
+  {
+   "id": "cong_an-d87f3da437",
+   "lat": 21.309393,
+   "lon": 105.35549,
+   "huong": null,
+   "loai": "giam_sat",
+   "gioi_han": null,
+   "nguon": [
+    {
+     "ten": "cong_an",
+     "ma": "d87f3da437",
+     "ngay_thay_cuoi": "2026-12-24",
+     "ghi_chu": "Lạc Long Quân - Trường Chinh, Việt Trì"
+    }
+   ],
+   "ngay_thay_dau": "2026-12-24",
+   "ngay_thay_cuoi": "2026-12-24",
+   "trang_thai": "hoat_dong",
+   "vi_tri": "nut_giao",
+   "tin_cay": "cao"
   }
  ]
 }

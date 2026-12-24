@@ -1,21 +1,6 @@
 [
  {
   "nguon": "cong_an",
-  "dia_chi": "Trần Hưng Đạo - Bà Triệu, Hà Nội",
-  "ly_do": "hai đường cắt nhau ở nhiều nơi, không biết chỗ nào"
- },
- {
-  "nguon": "cong_an",
-  "dia_chi": "Trần Hưng Đạo - Ngô Quyền, Hà Nội",
-  "ly_do": "hai đường cắt nhau ở nhiều nơi, không biết chỗ nào"
- },
- {
-  "nguon": "cong_an",
-  "dia_chi": "Trần Hưng Đạo - Phan Chu Trinh, Hà Nội",
-  "ly_do": "hai đường cắt nhau ở nhiều nơi, không biết chỗ nào"
- },
- {
-  "nguon": "cong_an",
   "dia_chi": "Nút đi bộ Quán Thánh, Hà Nội",
   "ly_do": "địa chỉ không đủ để định vị"
  },
@@ -26,32 +11,7 @@
  },
  {
   "nguon": "cong_an",
-  "dia_chi": "Kim Mã - trụ sở Liên Hợp Quốc, Hà Nội",
-  "ly_do": "không thấy tên đường trên bản đồ"
- },
- {
-  "nguon": "cong_an",
-  "dia_chi": "Âu Cơ - UBND Nhật Tân, Hà Nội",
-  "ly_do": "không thấy tên đường trên bản đồ"
- },
- {
-  "nguon": "cong_an",
   "dia_chi": "Âu Cơ - ngõ 124, Hà Nội",
-  "ly_do": "không thấy tên đường trên bản đồ"
- },
- {
-  "nguon": "cong_an",
-  "dia_chi": "Nguyễn Khoái - Dốc Vạn Kiếp, Hà Nội",
-  "ly_do": "không thấy tên đường trên bản đồ"
- },
- {
-  "nguon": "cong_an",
-  "dia_chi": "Ô Chợ Dừa, Hà Nội",
-  "ly_do": "địa chỉ không đủ để định vị"
- },
- {
-  "nguon": "cong_an",
-  "dia_chi": "Giải Phóng - bến xe phía nam, Hà Nội",
   "ly_do": "không thấy tên đường trên bản đồ"
  },
  {
@@ -61,23 +21,8 @@
  },
  {
   "nguon": "cong_an",
-  "dia_chi": "Bệnh Viện Đống Đa - Nguyễn Lương Bằng, Hà Nội",
-  "ly_do": "không thấy tên đường trên bản đồ"
- },
- {
-  "nguon": "cong_an",
   "dia_chi": "Chùa Bộc - HV Ngân Hàng, Hà Nội",
   "ly_do": "không thấy tên đường trên bản đồ"
- },
- {
-  "nguon": "cong_an",
-  "dia_chi": "Thái Hà - Chùa Bộc, Hà Nội",
-  "ly_do": "hai đường không cắt nhau trên bản đồ"
- },
- {
-  "nguon": "cong_an",
-  "dia_chi": "Cổ Linh - Cầu Vĩnh Tuy, Hà Nội",
-  "ly_do": "hai đường không cắt nhau trên bản đồ"
  },
  {
   "nguon": "cong_an",
@@ -106,33 +51,8 @@
  },
  {
   "nguon": "cong_an",
-  "dia_chi": "Ngã tư Cầu Giấy, Hà Nội",
-  "ly_do": "địa chỉ không đủ để định vị"
- },
- {
-  "nguon": "cong_an",
-  "dia_chi": "Ngã tư Sở, Hà Nội",
-  "ly_do": "địa chỉ không đủ để định vị"
- },
- {
-  "nguon": "cong_an",
-  "dia_chi": "Lạc Long Quân - Âu Cơ, Hà Nội",
-  "ly_do": "hai đường cắt nhau ở nhiều nơi, không biết chỗ nào"
- },
- {
-  "nguon": "cong_an",
   "dia_chi": "Xuân Thủy - PICO, Hà Nội",
   "ly_do": "không thấy tên đường trên bản đồ"
- },
- {
-  "nguon": "cong_an",
-  "dia_chi": "Mai Dịch - Xuân Thủy - Phạm Hùng, Hà Nội",
-  "ly_do": "hai đường không cắt nhau trên bản đồ"
- },
- {
-  "nguon": "cong_an",
-  "dia_chi": "Phùng Hưng - Trần Phú (Cầu Trắng), Hà Nội",
-  "ly_do": "hai đường cắt nhau ở nhiều nơi, không biết chỗ nào"
  },
  {
   "nguon": "cong_an",
@@ -171,11 +91,6 @@
  },
  {
   "nguon": "cong_an_du_kien",
-  "dia_chi": "Trần Đại Nghĩa - Ký túc xá đại học Bách khoa Hà Nội, Hà Nội",
-  "ly_do": "không thấy tên đường trên bản đồ"
- },
- {
-  "nguon": "cong_an_du_kien",
   "dia_chi": "Nam Thăng Long - Giám 1, Hà Nội",
   "ly_do": "không thấy tên đường trên bản đồ"
  },
@@ -203,16 +118,6 @@
   "nguon": "cong_an_du_kien",
   "dia_chi": "Nguyễn Quốc Trị - Nguyễn Chánh, Hà Nội",
   "ly_do": "hai đường không cắt nhau trên bản đồ"
- },
- {
-  "nguon": "cong_an_du_kien",
-  "dia_chi": "QL 6 - huyện Ủy Chương Mỹ, Hà Nội",
-  "ly_do": "không thấy tên đường trên bản đồ"
- },
- {
-  "nguon": "cong_an_du_kien",
-  "dia_chi": "QL 6 - Bưu điện Chương Mỹ, Hà Nội",
-  "ly_do": "không thấy tên đường trên bản đồ"
  },
  {
   "nguon": "cong_an_du_kien",
@@ -301,11 +206,6 @@
  },
  {
   "nguon": "cong_an_du_kien",
-  "dia_chi": "QL5 - May 10, Hà Nội",
-  "ly_do": "không thấy tên đường trên bản đồ"
- },
- {
-  "nguon": "cong_an_du_kien",
   "dia_chi": "Yên Nghĩa Km0+420, Hà Nội",
   "ly_do": "ghi theo cây số, chưa định vị được"
  },
@@ -318,11 +218,6 @@
   "nguon": "cong_an_du_kien",
   "dia_chi": "Lê Trọng Tấn - ParkCity, Hà Nội",
   "ly_do": "không thấy tên đường trên bản đồ"
- },
- {
-  "nguon": "cong_an_du_kien",
-  "dia_chi": "Phúc La - Cầu Bươu, Hà Nội",
-  "ly_do": "hai đường không cắt nhau trên bản đồ"
  },
  {
   "nguon": "cong_an_du_kien",
@@ -421,11 +316,6 @@
  },
  {
   "nguon": "cong_an_du_kien",
-  "dia_chi": "Minh Khai - Đê Nguyễn Khoái, Hà Nội",
-  "ly_do": "không thấy tên đường trên bản đồ"
- },
- {
-  "nguon": "cong_an_du_kien",
   "dia_chi": "Ngã tư Trôi - QL32, Hà Nội",
   "ly_do": "không thấy tên đường trên bản đồ"
  },
@@ -461,22 +351,7 @@
  },
  {
   "nguon": "cong_an_du_kien",
-  "dia_chi": "Tam Chinh - Đền Lừ, Hà Nội",
-  "ly_do": "không thấy tên đường trên bản đồ"
- },
- {
-  "nguon": "cong_an_du_kien",
-  "dia_chi": "Giải Phóng - Pháp Vân (Đỗ Mười), Hà Nội",
-  "ly_do": "hai đường không cắt nhau trên bản đồ"
- },
- {
-  "nguon": "cong_an_du_kien",
   "dia_chi": "Cầu Lủ - Khương Đình, Hà Nội",
-  "ly_do": "hai đường không cắt nhau trên bản đồ"
- },
- {
-  "nguon": "cong_an_du_kien",
-  "dia_chi": "Trương Định - Đền Lừ - Tân Mai, Hà Nội",
   "ly_do": "hai đường không cắt nhau trên bản đồ"
  },
  {
@@ -512,11 +387,6 @@
  {
   "nguon": "cong_an_du_kien",
   "dia_chi": "đường 40 - Hoàng Như Tiếp, Hà Nội",
-  "ly_do": "không thấy tên đường trên bản đồ"
- },
- {
-  "nguon": "cong_an_du_kien",
-  "dia_chi": "Xuân Quan - Cổ Linh - Lâm Du, Hà Nội",
   "ly_do": "không thấy tên đường trên bản đồ"
  },
  {
@@ -557,11 +427,6 @@
  {
   "nguon": "cong_an_du_kien",
   "dia_chi": "QL 23B - đường trụ sở Công an huyện Mê Linh, Hà Nội",
-  "ly_do": "không thấy tên đường trên bản đồ"
- },
- {
-  "nguon": "cong_an_du_kien",
-  "dia_chi": "Lê Quang Đạo - ĐL Thăng Long, Hà Nội",
   "ly_do": "không thấy tên đường trên bản đồ"
  },
  {
@@ -711,11 +576,6 @@
  },
  {
   "nguon": "cong_an_du_kien",
-  "dia_chi": "Trung Kính - đường vào Nam Trung Yên (Trung Kính, Mạc Thái Tổ), Hà Nội",
-  "ly_do": "không thấy tên đường trên bản đồ"
- },
- {
-  "nguon": "cong_an_du_kien",
   "dia_chi": "Vũ Phạm Hàm (Mạc Thái Tông) - Nguyễn Chánh, Hà Nội",
   "ly_do": "hai đường không cắt nhau trên bản đồ"
  },
@@ -757,11 +617,6 @@
  {
   "nguon": "cong_an_du_kien",
   "dia_chi": "Minh Khai - Cổng Time city, Hà Nội",
-  "ly_do": "không thấy tên đường trên bản đồ"
- },
- {
-  "nguon": "cong_an_du_kien",
-  "dia_chi": "Nút Chả Cá - Lãn Ông, Hà Nội",
   "ly_do": "không thấy tên đường trên bản đồ"
  },
  {

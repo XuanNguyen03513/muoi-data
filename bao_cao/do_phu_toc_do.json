@@ -1,34 +1,19 @@
 {
- "cap_nhat_luc": "2026-12-24T04:11+07:00",
- "du_lieu_osm_ngay": "2026-12-22T21:21:12Z",
+ "cap_nhat_luc": "2026-12-24T09:06+07:00",
+ "du_lieu_osm_ngay": "2026-12-23T21:21:27Z",
  "khu_vuc": [
   {
    "ma": "ha-noi",
    "ten": "Thành phố Hà Nội",
-   "so_camera": 299,
+   "so_camera": 327,
    "tin_cay": {
-    "cao": 167,
-    "thap": 16,
-    "vua": 116
+    "cao": 183,
+    "thap": 15,
+    "vua": 129
    },
    "phu_tong": 697,
-   "phu_duoc": 385,
+   "phu_duoc": 414,
    "phu_loi": [
-    {
-     "nguon": "cong_an",
-     "dia_chi": "Trần Hưng Đạo - Bà Triệu, Hà Nội",
-     "ly_do": "hai đường cắt nhau ở nhiều nơi, không biết chỗ nào"
-    },
-    {
-     "nguon": "cong_an",
-     "dia_chi": "Trần Hưng Đạo - Ngô Quyền, Hà Nội",
-     "ly_do": "hai đường cắt nhau ở nhiều nơi, không biết chỗ nào"
-    },
-    {
-     "nguon": "cong_an",
-     "dia_chi": "Trần Hưng Đạo - Phan Chu Trinh, Hà Nội",
-     "ly_do": "hai đường cắt nhau ở nhiều nơi, không biết chỗ nào"
-    },
     {
      "nguon": "cong_an",
      "dia_chi": "Nút đi bộ Quán Thánh, Hà Nội",
@@ -41,32 +26,7 @@
     },
     {
      "nguon": "cong_an",
-     "dia_chi": "Kim Mã - trụ sở Liên Hợp Quốc, Hà Nội",
-     "ly_do": "không thấy tên đường trên bản đồ"
-    },
-    {
-     "nguon": "cong_an",
-     "dia_chi": "Âu Cơ - UBND Nhật Tân, Hà Nội",
-     "ly_do": "không thấy tên đường trên bản đồ"
-    },
-    {
-     "nguon": "cong_an",
      "dia_chi": "Âu Cơ - ngõ 124, Hà Nội",
-     "ly_do": "không thấy tên đường trên bản đồ"
-    },
-    {
-     "nguon": "cong_an",
-     "dia_chi": "Nguyễn Khoái - Dốc Vạn Kiếp, Hà Nội",
-     "ly_do": "không thấy tên đường trên bản đồ"
-    },
-    {
-     "nguon": "cong_an",
-     "dia_chi": "Ô Chợ Dừa, Hà Nội",
-     "ly_do": "địa chỉ không đủ để định vị"
-    },
-    {
-     "nguon": "cong_an",
-     "dia_chi": "Giải Phóng - bến xe phía nam, Hà Nội",
      "ly_do": "không thấy tên đường trên bản đồ"
     },
     {
@@ -76,23 +36,8 @@
     },
     {
      "nguon": "cong_an",
-     "dia_chi": "Bệnh Viện Đống Đa - Nguyễn Lương Bằng, Hà Nội",
-     "ly_do": "không thấy tên đường trên bản đồ"
-    },
-    {
-     "nguon": "cong_an",
      "dia_chi": "Chùa Bộc - HV Ngân Hàng, Hà Nội",
      "ly_do": "không thấy tên đường trên bản đồ"
-    },
-    {
-     "nguon": "cong_an",
-     "dia_chi": "Thái Hà - Chùa Bộc, Hà Nội",
-     "ly_do": "hai đường không cắt nhau trên bản đồ"
-    },
-    {
-     "nguon": "cong_an",
-     "dia_chi": "Cổ Linh - Cầu Vĩnh Tuy, Hà Nội",
-     "ly_do": "hai đường không cắt nhau trên bản đồ"
     },
     {
      "nguon": "cong_an",
@@ -121,33 +66,8 @@
     },
     {
      "nguon": "cong_an",
-     "dia_chi": "Ngã tư Cầu Giấy, Hà Nội",
-     "ly_do": "địa chỉ không đủ để định vị"
-    },
-    {
-     "nguon": "cong_an",
-     "dia_chi": "Ngã tư Sở, Hà Nội",
-     "ly_do": "địa chỉ không đủ để định vị"
-    },
-    {
-     "nguon": "cong_an",
-     "dia_chi": "Lạc Long Quân - Âu Cơ, Hà Nội",
-     "ly_do": "hai đường cắt nhau ở nhiều nơi, không biết chỗ nào"
-    },
-    {
-     "nguon": "cong_an",
      "dia_chi": "Xuân Thủy - PICO, Hà Nội",
      "ly_do": "không thấy tên đường trên bản đồ"
-    },
-    {
-     "nguon": "cong_an",
-     "dia_chi": "Mai Dịch - Xuân Thủy - Phạm Hùng, Hà Nội",
-     "ly_do": "hai đường không cắt nhau trên bản đồ"
-    },
-    {
-     "nguon": "cong_an",
-     "dia_chi": "Phùng Hưng - Trần Phú (Cầu Trắng), Hà Nội",
-     "ly_do": "hai đường cắt nhau ở nhiều nơi, không biết chỗ nào"
     },
     {
      "nguon": "cong_an",
@@ -186,11 +106,6 @@
     },
     {
      "nguon": "cong_an_du_kien",
-     "dia_chi": "Trần Đại Nghĩa - Ký túc xá đại học Bách khoa Hà Nội, Hà Nội",
-     "ly_do": "không thấy tên đường trên bản đồ"
-    },
-    {
-     "nguon": "cong_an_du_kien",
      "dia_chi": "Nam Thăng Long - Giám 1, Hà Nội",
      "ly_do": "không thấy tên đường trên bản đồ"
     },
@@ -218,16 +133,6 @@
      "nguon": "cong_an_du_kien",
      "dia_chi": "Nguyễn Quốc Trị - Nguyễn Chánh, Hà Nội",
      "ly_do": "hai đường không cắt nhau trên bản đồ"
-    },
-    {
-     "nguon": "cong_an_du_kien",
-     "dia_chi": "QL 6 - huyện Ủy Chương Mỹ, Hà Nội",
-     "ly_do": "không thấy tên đường trên bản đồ"
-    },
-    {
-     "nguon": "cong_an_du_kien",
-     "dia_chi": "QL 6 - Bưu điện Chương Mỹ, Hà Nội",
-     "ly_do": "không thấy tên đường trên bản đồ"
     },
     {
      "nguon": "cong_an_du_kien",
@@ -316,11 +221,6 @@
     },
     {
      "nguon": "cong_an_du_kien",
-     "dia_chi": "QL5 - May 10, Hà Nội",
-     "ly_do": "không thấy tên đường trên bản đồ"
-    },
-    {
-     "nguon": "cong_an_du_kien",
      "dia_chi": "Yên Nghĩa Km0+420, Hà Nội",
      "ly_do": "ghi theo cây số, chưa định vị được"
     },
@@ -333,11 +233,6 @@
      "nguon": "cong_an_du_kien",
      "dia_chi": "Lê Trọng Tấn - ParkCity, Hà Nội",
      "ly_do": "không thấy tên đường trên bản đồ"
-    },
-    {
-     "nguon": "cong_an_du_kien",
-     "dia_chi": "Phúc La - Cầu Bươu, Hà Nội",
-     "ly_do": "hai đường không cắt nhau trên bản đồ"
     },
     {
      "nguon": "cong_an_du_kien",
@@ -436,11 +331,6 @@
     },
     {
      "nguon": "cong_an_du_kien",
-     "dia_chi": "Minh Khai - Đê Nguyễn Khoái, Hà Nội",
-     "ly_do": "không thấy tên đường trên bản đồ"
-    },
-    {
-     "nguon": "cong_an_du_kien",
      "dia_chi": "Ngã tư Trôi - QL32, Hà Nội",
      "ly_do": "không thấy tên đường trên bản đồ"
     },
@@ -476,22 +366,7 @@
     },
     {
      "nguon": "cong_an_du_kien",
-     "dia_chi": "Tam Chinh - Đền Lừ, Hà Nội",
-     "ly_do": "không thấy tên đường trên bản đồ"
-    },
-    {
-     "nguon": "cong_an_du_kien",
-     "dia_chi": "Giải Phóng - Pháp Vân (Đỗ Mười), Hà Nội",
-     "ly_do": "hai đường không cắt nhau trên bản đồ"
-    },
-    {
-     "nguon": "cong_an_du_kien",
      "dia_chi": "Cầu Lủ - Khương Đình, Hà Nội",
-     "ly_do": "hai đường không cắt nhau trên bản đồ"
-    },
-    {
-     "nguon": "cong_an_du_kien",
-     "dia_chi": "Trương Định - Đền Lừ - Tân Mai, Hà Nội",
      "ly_do": "hai đường không cắt nhau trên bản đồ"
     },
     {
@@ -527,11 +402,6 @@
     {
      "nguon": "cong_an_du_kien",
      "dia_chi": "đường 40 - Hoàng Như Tiếp, Hà Nội",
-     "ly_do": "không thấy tên đường trên bản đồ"
-    },
-    {
-     "nguon": "cong_an_du_kien",
-     "dia_chi": "Xuân Quan - Cổ Linh - Lâm Du, Hà Nội",
      "ly_do": "không thấy tên đường trên bản đồ"
     },
     {
@@ -572,11 +442,6 @@
     {
      "nguon": "cong_an_du_kien",
      "dia_chi": "QL 23B - đường trụ sở Công an huyện Mê Linh, Hà Nội",
-     "ly_do": "không thấy tên đường trên bản đồ"
-    },
-    {
-     "nguon": "cong_an_du_kien",
-     "dia_chi": "Lê Quang Đạo - ĐL Thăng Long, Hà Nội",
      "ly_do": "không thấy tên đường trên bản đồ"
     },
     {
@@ -726,11 +591,6 @@
     },
     {
      "nguon": "cong_an_du_kien",
-     "dia_chi": "Trung Kính - đường vào Nam Trung Yên (Trung Kính, Mạc Thái Tổ), Hà Nội",
-     "ly_do": "không thấy tên đường trên bản đồ"
-    },
-    {
-     "nguon": "cong_an_du_kien",
      "dia_chi": "Vũ Phạm Hàm (Mạc Thái Tông) - Nguyễn Chánh, Hà Nội",
      "ly_do": "hai đường không cắt nhau trên bản đồ"
     },
@@ -772,11 +632,6 @@
     {
      "nguon": "cong_an_du_kien",
      "dia_chi": "Minh Khai - Cổng Time city, Hà Nội",
-     "ly_do": "không thấy tên đường trên bản đồ"
-    },
-    {
-     "nguon": "cong_an_du_kien",
-     "dia_chi": "Nút Chả Cá - Lãn Ông, Hà Nội",
      "ly_do": "không thấy tên đường trên bản đồ"
     },
     {
@@ -1835,16 +1690,16 @@
      {
       "loai": "primary",
       "ten": "Đường cấp 1",
-      "km": 943.1,
+      "km": 944.8,
       "km_co_gioi_han": 435.1,
       "phan_tram": 46.1
      },
      {
       "loai": "secondary",
       "ten": "Đường cấp 2",
-      "km": 1020.8,
+      "km": 1021.3,
       "km_co_gioi_han": 377.2,
-      "phan_tram": 37.0
+      "phan_tram": 36.9
      },
      {
       "loai": "tertiary",
@@ -1856,15 +1711,15 @@
      {
       "loai": "unclassified",
       "ten": "Đường nhỏ",
-      "km": 1008.5,
+      "km": 1002.0,
       "km_co_gioi_han": 34.1,
       "phan_tram": 3.4
      },
      {
       "loai": "residential",
       "ten": "Đường khu dân cư",
-      "km": 17852.4,
-      "km_co_gioi_han": 582.2,
+      "km": 17833.5,
+      "km_co_gioi_han": 581.8,
       "phan_tram": 3.3
      },
      {
@@ -1883,23 +1738,23 @@
     "so_bien": 1132,
     "theo_loai": {
      "no_u_turn": 155,
-     "no_left_turn": 332,
+     "no_left_turn": 334,
      "no_right_turn": 222,
-     "only_straight_on": 12,
+     "only_straight_on": 11,
      "no_straight_on": 60,
      "only_right_turn": 15,
      "no_left_turn (theo giờ)": 97,
      "no_right_turn (theo giờ)": 98,
      "no_straight_on (theo giờ)": 123,
      "no_u_turn (theo giờ)": 12,
-     "only_left_turn": 5,
+     "only_left_turn": 4,
      "only_u_turn": 1
     },
     "so_lan": 296,
     "bo_qua": {
      "quan_he_thieu_thanh_phan": 10,
-     "khong_thay_duong": 11,
-     "nga_tu_giua_duong": 14,
+     "khong_thay_duong": 9,
+     "nga_tu_giua_duong": 15,
      "qua_ngan": 7
     },
     "so_bo_sung": {
@@ -1912,7 +1767,7 @@
      "bo_osm": 0,
      "tu_kiem_tra": "34/40"
     },
-    "kich_thuoc": 313193
+    "kich_thuoc": 313277
    },
    "tram_duong": {
     "so_truong": 1700,
@@ -1930,14 +1785,14 @@
      "xang PVOIL": 17,
      "xang (chưa rõ hãng)": 143
     },
-    "so_doan": 8014,
+    "so_doan": 8011,
     "doan": {
      "cam_o_to (theo giờ)": 56,
-     "cam_o_to": 7921,
+     "cam_o_to": 7918,
      "cam_vuot": 37
     },
     "kich_thuoc_tram": 286946,
-    "kich_thuoc_doan": 1171371
+    "kich_thuoc_doan": 1171066
    }
   },
   {
@@ -2607,16 +2462,16 @@
      {
       "loai": "trunk",
       "ten": "Quốc lộ chính",
-      "km": 925.5,
+      "km": 925.4,
       "km_co_gioi_han": 15.1,
       "phan_tram": 1.6
      },
      {
       "loai": "primary",
       "ten": "Đường cấp 1",
-      "km": 267.5,
-      "km_co_gioi_han": 6.6,
-      "phan_tram": 2.5
+      "km": 267.4,
+      "km_co_gioi_han": 6.4,
+      "phan_tram": 2.4
      },
      {
       "loai": "secondary",
@@ -2704,12 +2559,13 @@
   {
    "ma": "phu-tho",
    "ten": "Tỉnh Phú Thọ",
-   "so_camera": 3,
+   "so_camera": 40,
    "tin_cay": {
-    "thap": 3
+    "thap": 4,
+    "cao": 36
    },
-   "phu_tong": 422,
-   "phu_duoc": 4,
+   "phu_tong": 458,
+   "phu_duoc": 40,
    "phu_loi": [
     {
      "nguon": "kiemtraphatnguoi",
@@ -5215,8 +5071,8 @@
       "loai": "primary",
       "ten": "Đường cấp 1",
       "km": 651.7,
-      "km_co_gioi_han": 96.8,
-      "phan_tram": 14.9
+      "km_co_gioi_han": 101.2,
+      "phan_tram": 15.5
      },
      {
       "loai": "secondary",
@@ -5235,14 +5091,14 @@
      {
       "loai": "unclassified",
       "ten": "Đường nhỏ",
-      "km": 2710.2,
+      "km": 2695.4,
       "km_co_gioi_han": 0.9,
       "phan_tram": 0.0
      },
      {
       "loai": "residential",
       "ten": "Đường khu dân cư",
-      "km": 18682.4,
+      "km": 18675.9,
       "km_co_gioi_han": 3.9,
       "phan_tram": 0.0
      },
@@ -5287,21 +5143,21 @@
    "tram_duong": {
     "so_truong": 151,
     "so_cho": 17,
-    "so_tram": 167,
+    "so_tram": 168,
     "tram": {
      "dung_nghi (chưa rõ hãng)": 10,
      "sac VinFast": 1,
      "sac (chưa rõ hãng)": 1,
      "xang Petrolimex": 45,
      "xang PVOIL": 8,
-     "xang (chưa rõ hãng)": 102
+     "xang (chưa rõ hãng)": 103
     },
     "so_doan": 311,
     "doan": {
      "cam_o_to": 309,
      "cam_vuot": 2
     },
-    "kich_thuoc_tram": 38235,
+    "kich_thuoc_tram": 38353,
     "kich_thuoc_doan": 41421
    }
   },
@@ -5946,14 +5802,14 @@
      {
       "loai": "unclassified",
       "ten": "Đường nhỏ",
-      "km": 2059.1,
+      "km": 2032.6,
       "km_co_gioi_han": 8.5,
       "phan_tram": 0.4
      },
      {
       "loai": "residential",
       "ten": "Đường khu dân cư",
-      "km": 15349.5,
+      "km": 15348.0,
       "km_co_gioi_han": 58.1,
       "phan_tram": 0.4
      },
