@@ -1,6 +1,6 @@
 {
- "cap_nhat_luc": "2026-12-25T04:09+07:00",
- "du_lieu_osm_ngay": "2026-12-23T21:21:27Z",
+ "cap_nhat_luc": "2026-12-26T04:09+07:00",
+ "du_lieu_osm_ngay": "2026-12-24T21:21:14Z",
  "khu_vuc": [
   {
    "ma": "ha-noi",
@@ -1698,7 +1698,7 @@
      {
       "loai": "residential",
       "ten": "Đường khu dân cư",
-      "km": 17833.5,
+      "km": 17833.4,
       "km_co_gioi_han": 581.8,
       "phan_tram": 3.3
      },
@@ -1714,13 +1714,13 @@
     "phan_tram_tat_ca": 10.9
    },
    "bien_cam": {
-    "so_diem": 1294,
-    "so_bien": 1132,
+    "so_diem": 1292,
+    "so_bien": 1129,
     "theo_loai": {
      "no_u_turn": 155,
-     "no_left_turn": 334,
-     "no_right_turn": 222,
-     "only_straight_on": 11,
+     "no_left_turn": 333,
+     "no_right_turn": 221,
+     "only_straight_on": 10,
      "no_straight_on": 60,
      "only_right_turn": 15,
      "no_left_turn (theo giờ)": 97,
@@ -1747,7 +1747,7 @@
      "bo_osm": 0,
      "tu_kiem_tra": "34/40"
     },
-    "kich_thuoc": 313277
+    "kich_thuoc": 312695
    },
    "tram_duong": {
     "so_truong": 1700,
@@ -1771,8 +1771,8 @@
      "cam_o_to": 7918,
      "cam_vuot": 37
     },
-    "kich_thuoc_tram": 286946,
-    "kich_thuoc_doan": 1171066
+    "kich_thuoc_tram": 286942,
+    "kich_thuoc_doan": 1171082
    }
   },
   {
@@ -2539,8 +2539,9 @@
   {
    "ma": "phu-tho",
    "ten": "Tỉnh Phú Thọ",
-   "so_camera": 40,
+   "so_camera": 42,
    "tin_cay": {
+    "vua": 2,
     "thap": 4,
     "cao": 36
    },
@@ -5078,14 +5079,14 @@
      {
       "loai": "residential",
       "ten": "Đường khu dân cư",
-      "km": 18675.9,
+      "km": 18671.7,
       "km_co_gioi_han": 3.9,
       "phan_tram": 0.0
      },
      {
       "loai": "living_street",
       "ten": "Ngõ, phố ưu tiên đi bộ",
-      "km": 19.2,
+      "km": 23.5,
       "km_co_gioi_han": 0.0,
       "phan_tram": 0.0
      }
@@ -5123,21 +5124,21 @@
    "tram_duong": {
     "so_truong": 151,
     "so_cho": 17,
-    "so_tram": 168,
+    "so_tram": 173,
     "tram": {
      "dung_nghi (chưa rõ hãng)": 10,
      "sac VinFast": 1,
      "sac (chưa rõ hãng)": 1,
-     "xang Petrolimex": 45,
+     "xang Petrolimex": 47,
      "xang PVOIL": 8,
-     "xang (chưa rõ hãng)": 103
+     "xang (chưa rõ hãng)": 106
     },
     "so_doan": 311,
     "doan": {
      "cam_o_to": 309,
      "cam_vuot": 2
     },
-    "kich_thuoc_tram": 38353,
+    "kich_thuoc_tram": 38968,
     "kich_thuoc_doan": 41421
    }
   },

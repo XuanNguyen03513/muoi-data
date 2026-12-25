@@ -1,6 +1,6 @@
 # Độ phủ giới hạn tốc độ trên OpenStreetMap
 
-Lần chạy: 2026-12-25T04:09+07:00. Dữ liệu OSM tính đến: 2026-12-23T21:21:27Z.
+Lần chạy: 2026-12-26T04:09+07:00. Dữ liệu OSM tính đến: 2026-12-24T21:21:14Z.
 
 "Đường chính" gồm cao tốc, quốc lộ và đường cấp 1 đến cấp 3. Đoạn nào thiếu giới hạn, app dùng mức mặc định theo loại đường và gắn nhãn "ước tính".
 
@@ -20,7 +20,7 @@ Lần chạy: 2026-12-25T04:09+07:00. Dữ liệu OSM tính đến: 2026-12-23T2
 | Đường cấp 2 | 1021.3 | 377.2 | 36.9% |
 | Đường cấp 3 | 1901.7 | 526.5 | 27.7% |
 | Đường nhỏ | 1002.0 | 34.1 | 3.4% |
-| Đường khu dân cư | 17833.5 | 581.8 | 3.3% |
+| Đường khu dân cư | 17833.4 | 581.8 | 3.3% |
 | Ngõ, phố ưu tiên đi bộ | 21.0 | 0.4 | 1.9% |
 
 Lý do chưa định vị được: địa chỉ không đủ để định vị: 61; không thấy tên đường trên bản đồ: 107; hai đường không cắt nhau trên bản đồ: 26; hai đường cắt nhau ở nhiều nơi, không biết chỗ nào: 6; ghi theo cây số, chưa định vị được: 83
@@ -76,7 +76,7 @@ Tuyến có camera (nhắc theo tuyến; 2 dòng không rõ tuyến):
 
 - Đường chính có giới hạn tốc độ: **9.4%**
 - Tất cả loại đường: **1.9%**
-- Camera trong gói: **40** (Cao 36, Vừa 0, Thấp 4)
+- Camera trong gói: **42** (Cao 36, Vừa 2, Thấp 4)
 - Nguồn phụ: 458 dòng, định vị được 40, chưa định vị được 418
 - Camera OSM không còn so với hôm trước: 0
 
@@ -88,8 +88,8 @@ Tuyến có camera (nhắc theo tuyến; 2 dòng không rõ tuyến):
 | Đường cấp 2 | 1508.2 | 24.4 | 1.6% |
 | Đường cấp 3 | 2264.1 | 61.8 | 2.7% |
 | Đường nhỏ | 2695.4 | 0.9 | 0.0% |
-| Đường khu dân cư | 18675.9 | 3.9 | 0.0% |
-| Ngõ, phố ưu tiên đi bộ | 19.2 | 0.0 | 0.0% |
+| Đường khu dân cư | 18671.7 | 3.9 | 0.0% |
+| Ngõ, phố ưu tiên đi bộ | 23.5 | 0.0 | 0.0% |
 
 Lý do chưa định vị được: địa chỉ không đủ để định vị: 165; ghi theo cây số, chưa định vị được: 247; không thấy tên đường trên bản đồ: 6
 
