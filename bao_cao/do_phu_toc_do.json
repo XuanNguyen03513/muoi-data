@@ -1,6 +1,6 @@
 {
- "cap_nhat_luc": "2026-12-26T04:09+07:00",
- "du_lieu_osm_ngay": "2026-12-24T21:21:14Z",
+ "cap_nhat_luc": "2026-12-27T04:05+07:00",
+ "du_lieu_osm_ngay": "2026-12-25T21:21:35Z",
  "khu_vuc": [
   {
    "ma": "ha-noi",
@@ -1678,28 +1678,28 @@
       "loai": "secondary",
       "ten": "Đường cấp 2",
       "km": 1021.3,
-      "km_co_gioi_han": 377.2,
-      "phan_tram": 36.9
+      "km_co_gioi_han": 377.4,
+      "phan_tram": 37.0
      },
      {
       "loai": "tertiary",
       "ten": "Đường cấp 3",
-      "km": 1901.7,
-      "km_co_gioi_han": 526.5,
+      "km": 1899.9,
+      "km_co_gioi_han": 526.4,
       "phan_tram": 27.7
      },
      {
       "loai": "unclassified",
       "ten": "Đường nhỏ",
-      "km": 1002.0,
+      "km": 1004.0,
       "km_co_gioi_han": 34.1,
       "phan_tram": 3.4
      },
      {
       "loai": "residential",
       "ten": "Đường khu dân cư",
-      "km": 17833.4,
-      "km_co_gioi_han": 581.8,
+      "km": 17832.0,
+      "km_co_gioi_han": 583.9,
       "phan_tram": 3.3
      },
      {
@@ -1711,7 +1711,7 @@
      }
     ],
     "phan_tram_duong_chinh": 39.8,
-    "phan_tram_tat_ca": 10.9
+    "phan_tram_tat_ca": 11.0
    },
    "bien_cam": {
     "so_diem": 1292,
@@ -1750,9 +1750,9 @@
     "kich_thuoc": 312695
    },
    "tram_duong": {
-    "so_truong": 1700,
+    "so_truong": 1701,
     "so_cho": 180,
-    "so_tram": 543,
+    "so_tram": 542,
     "tram": {
      "dung_nghi (chưa rõ hãng)": 12,
      "sac VinFast": 213,
@@ -1763,16 +1763,16 @@
      "xang Mipec": 16,
      "xang Petrolimex": 130,
      "xang PVOIL": 17,
-     "xang (chưa rõ hãng)": 143
+     "xang (chưa rõ hãng)": 142
     },
-    "so_doan": 8011,
+    "so_doan": 8012,
     "doan": {
      "cam_o_to (theo giờ)": 56,
-     "cam_o_to": 7918,
+     "cam_o_to": 7919,
      "cam_vuot": 37
     },
-    "kich_thuoc_tram": 286942,
-    "kich_thuoc_doan": 1171082
+    "kich_thuoc_tram": 286991,
+    "kich_thuoc_doan": 1171272
    }
   },
   {
@@ -5058,14 +5058,14 @@
      {
       "loai": "secondary",
       "ten": "Đường cấp 2",
-      "km": 1508.2,
+      "km": 1501.3,
       "km_co_gioi_han": 24.4,
       "phan_tram": 1.6
      },
      {
       "loai": "tertiary",
       "ten": "Đường cấp 3",
-      "km": 2264.1,
+      "km": 2271.1,
       "km_co_gioi_han": 61.8,
       "phan_tram": 2.7
      },

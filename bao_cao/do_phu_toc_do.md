@@ -1,13 +1,13 @@
 # Độ phủ giới hạn tốc độ trên OpenStreetMap
 
-Lần chạy: 2026-12-26T04:09+07:00. Dữ liệu OSM tính đến: 2026-12-24T21:21:14Z.
+Lần chạy: 2026-12-27T04:05+07:00. Dữ liệu OSM tính đến: 2026-12-25T21:21:35Z.
 
 "Đường chính" gồm cao tốc, quốc lộ và đường cấp 1 đến cấp 3. Đoạn nào thiếu giới hạn, app dùng mức mặc định theo loại đường và gắn nhãn "ước tính".
 
 ## Thành phố Hà Nội
 
 - Đường chính có giới hạn tốc độ: **39.8%**
-- Tất cả loại đường: **10.9%**
+- Tất cả loại đường: **11.0%**
 - Camera trong gói: **327** (Cao 183, Vừa 129, Thấp 15)
 - Nguồn phụ: 697 dòng, định vị được 414, chưa định vị được 283
 - Camera OSM không còn so với hôm trước: 0
@@ -17,10 +17,10 @@ Lần chạy: 2026-12-26T04:09+07:00. Dữ liệu OSM tính đến: 2026-12-24T2
 | Cao tốc | 407.7 | 355.1 | 87.1% |
 | Quốc lộ chính | 741.3 | 301.8 | 40.7% |
 | Đường cấp 1 | 944.8 | 435.1 | 46.1% |
-| Đường cấp 2 | 1021.3 | 377.2 | 36.9% |
-| Đường cấp 3 | 1901.7 | 526.5 | 27.7% |
-| Đường nhỏ | 1002.0 | 34.1 | 3.4% |
-| Đường khu dân cư | 17833.4 | 581.8 | 3.3% |
+| Đường cấp 2 | 1021.3 | 377.4 | 37.0% |
+| Đường cấp 3 | 1899.9 | 526.4 | 27.7% |
+| Đường nhỏ | 1004.0 | 34.1 | 3.4% |
+| Đường khu dân cư | 17832.0 | 583.9 | 3.3% |
 | Ngõ, phố ưu tiên đi bộ | 21.0 | 0.4 | 1.9% |
 
 Lý do chưa định vị được: địa chỉ không đủ để định vị: 61; không thấy tên đường trên bản đồ: 107; hai đường không cắt nhau trên bản đồ: 26; hai đường cắt nhau ở nhiều nơi, không biết chỗ nào: 6; ghi theo cây số, chưa định vị được: 83
@@ -85,8 +85,8 @@ Tuyến có camera (nhắc theo tuyến; 2 dòng không rõ tuyến):
 | Cao tốc | 327.0 | 309.6 | 94.7% |
 | Quốc lộ chính | 723.4 | 19.3 | 2.7% |
 | Đường cấp 1 | 651.7 | 101.2 | 15.5% |
-| Đường cấp 2 | 1508.2 | 24.4 | 1.6% |
-| Đường cấp 3 | 2264.1 | 61.8 | 2.7% |
+| Đường cấp 2 | 1501.3 | 24.4 | 1.6% |
+| Đường cấp 3 | 2271.1 | 61.8 | 2.7% |
 | Đường nhỏ | 2695.4 | 0.9 | 0.0% |
 | Đường khu dân cư | 18671.7 | 3.9 | 0.0% |
 | Ngõ, phố ưu tiên đi bộ | 23.5 | 0.0 | 0.0% |
