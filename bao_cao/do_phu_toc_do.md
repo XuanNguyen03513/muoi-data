@@ -1,6 +1,6 @@
 # Độ phủ giới hạn tốc độ trên OpenStreetMap
 
-Lần chạy: 2026-12-27T04:05+07:00. Dữ liệu OSM tính đến: 2026-12-25T21:21:35Z.
+Lần chạy: 2026-12-28T04:03+07:00. Dữ liệu OSM tính đến: 2026-12-26T21:21:21Z.
 
 "Đường chính" gồm cao tốc, quốc lộ và đường cấp 1 đến cấp 3. Đoạn nào thiếu giới hạn, app dùng mức mặc định theo loại đường và gắn nhãn "ước tính".
 
@@ -20,7 +20,7 @@ Lần chạy: 2026-12-27T04:05+07:00. Dữ liệu OSM tính đến: 2026-12-25T2
 | Đường cấp 2 | 1021.3 | 377.4 | 37.0% |
 | Đường cấp 3 | 1899.9 | 526.4 | 27.7% |
 | Đường nhỏ | 1004.0 | 34.1 | 3.4% |
-| Đường khu dân cư | 17832.0 | 583.9 | 3.3% |
+| Đường khu dân cư | 17831.8 | 583.9 | 3.3% |
 | Ngõ, phố ưu tiên đi bộ | 21.0 | 0.4 | 1.9% |
 
 Lý do chưa định vị được: địa chỉ không đủ để định vị: 61; không thấy tên đường trên bản đồ: 107; hai đường không cắt nhau trên bản đồ: 26; hai đường cắt nhau ở nhiều nơi, không biết chỗ nào: 6; ghi theo cây số, chưa định vị được: 83

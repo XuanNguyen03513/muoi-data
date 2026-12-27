@@ -1,6 +1,6 @@
 {
- "cap_nhat_luc": "2026-12-27T04:05+07:00",
- "du_lieu_osm_ngay": "2026-12-25T21:21:35Z",
+ "cap_nhat_luc": "2026-12-28T04:03+07:00",
+ "du_lieu_osm_ngay": "2026-12-26T21:21:21Z",
  "khu_vuc": [
   {
    "ma": "ha-noi",
@@ -1698,7 +1698,7 @@
      {
       "loai": "residential",
       "ten": "Đường khu dân cư",
-      "km": 17832.0,
+      "km": 17831.8,
       "km_co_gioi_han": 583.9,
       "phan_tram": 3.3
      },
@@ -1772,7 +1772,7 @@
      "cam_vuot": 37
     },
     "kich_thuoc_tram": 286991,
-    "kich_thuoc_doan": 1171272
+    "kich_thuoc_doan": 1171287
    }
   },
   {
@@ -5138,7 +5138,7 @@
      "cam_o_to": 309,
      "cam_vuot": 2
     },
-    "kich_thuoc_tram": 38968,
+    "kich_thuoc_tram": 38969,
     "kich_thuoc_doan": 41421
    }
   },
