@@ -1,6 +1,6 @@
 {
- "cap_nhat_luc": "2026-12-28T04:03+07:00",
- "du_lieu_osm_ngay": "2026-12-26T21:21:21Z",
+ "cap_nhat_luc": "2026-12-29T04:10+07:00",
+ "du_lieu_osm_ngay": "2026-12-27T21:21:36Z",
  "khu_vuc": [
   {
    "ma": "ha-noi",
@@ -1656,50 +1656,50 @@
      {
       "loai": "motorway",
       "ten": "Cao tốc",
-      "km": 407.7,
-      "km_co_gioi_han": 355.1,
-      "phan_tram": 87.1
+      "km": 387.7,
+      "km_co_gioi_han": 343.5,
+      "phan_tram": 88.6
      },
      {
       "loai": "trunk",
       "ten": "Quốc lộ chính",
-      "km": 741.3,
-      "km_co_gioi_han": 301.8,
-      "phan_tram": 40.7
+      "km": 744.7,
+      "km_co_gioi_han": 314.2,
+      "phan_tram": 42.2
      },
      {
       "loai": "primary",
       "ten": "Đường cấp 1",
       "km": 944.8,
-      "km_co_gioi_han": 435.1,
-      "phan_tram": 46.1
+      "km_co_gioi_han": 437.1,
+      "phan_tram": 46.3
      },
      {
       "loai": "secondary",
       "ten": "Đường cấp 2",
-      "km": 1021.3,
-      "km_co_gioi_han": 377.4,
+      "km": 1021.2,
+      "km_co_gioi_han": 377.7,
       "phan_tram": 37.0
      },
      {
       "loai": "tertiary",
       "ten": "Đường cấp 3",
       "km": 1899.9,
-      "km_co_gioi_han": 526.4,
-      "phan_tram": 27.7
+      "km_co_gioi_han": 530.6,
+      "phan_tram": 27.9
      },
      {
       "loai": "unclassified",
       "ten": "Đường nhỏ",
       "km": 1004.0,
-      "km_co_gioi_han": 34.1,
-      "phan_tram": 3.4
+      "km_co_gioi_han": 34.9,
+      "phan_tram": 3.5
      },
      {
       "loai": "residential",
       "ten": "Đường khu dân cư",
-      "km": 17831.8,
-      "km_co_gioi_han": 583.9,
+      "km": 17831.9,
+      "km_co_gioi_han": 590.6,
       "phan_tram": 3.3
      },
      {
@@ -1710,7 +1710,7 @@
       "phan_tram": 1.9
      }
     ],
-    "phan_tram_duong_chinh": 39.8,
+    "phan_tram_duong_chinh": 40.1,
     "phan_tram_tat_ca": 11.0
    },
    "bien_cam": {
@@ -1772,7 +1772,7 @@
      "cam_vuot": 37
     },
     "kich_thuoc_tram": 286991,
-    "kich_thuoc_doan": 1171287
+    "kich_thuoc_doan": 1171356
    }
   },
   {
@@ -2477,7 +2477,7 @@
      {
       "loai": "residential",
       "ten": "Đường khu dân cư",
-      "km": 10843.7,
+      "km": 10842.7,
       "km_co_gioi_han": 0.0,
       "phan_tram": 0.0
      },

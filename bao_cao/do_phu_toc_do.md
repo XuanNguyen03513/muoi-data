@@ -1,12 +1,12 @@
 # Độ phủ giới hạn tốc độ trên OpenStreetMap
 
-Lần chạy: 2026-12-28T04:03+07:00. Dữ liệu OSM tính đến: 2026-12-26T21:21:21Z.
+Lần chạy: 2026-12-29T04:10+07:00. Dữ liệu OSM tính đến: 2026-12-27T21:21:36Z.
 
 "Đường chính" gồm cao tốc, quốc lộ và đường cấp 1 đến cấp 3. Đoạn nào thiếu giới hạn, app dùng mức mặc định theo loại đường và gắn nhãn "ước tính".
 
 ## Thành phố Hà Nội
 
-- Đường chính có giới hạn tốc độ: **39.8%**
+- Đường chính có giới hạn tốc độ: **40.1%**
 - Tất cả loại đường: **11.0%**
 - Camera trong gói: **327** (Cao 183, Vừa 129, Thấp 15)
 - Nguồn phụ: 697 dòng, định vị được 414, chưa định vị được 283
@@ -14,13 +14,13 @@ Lần chạy: 2026-12-28T04:03+07:00. Dữ liệu OSM tính đến: 2026-12-26T2
 
 | Loại đường | Tổng km | Km có giới hạn | Tỷ lệ |
 |---|---:|---:|---:|
-| Cao tốc | 407.7 | 355.1 | 87.1% |
-| Quốc lộ chính | 741.3 | 301.8 | 40.7% |
-| Đường cấp 1 | 944.8 | 435.1 | 46.1% |
-| Đường cấp 2 | 1021.3 | 377.4 | 37.0% |
-| Đường cấp 3 | 1899.9 | 526.4 | 27.7% |
-| Đường nhỏ | 1004.0 | 34.1 | 3.4% |
-| Đường khu dân cư | 17831.8 | 583.9 | 3.3% |
+| Cao tốc | 387.7 | 343.5 | 88.6% |
+| Quốc lộ chính | 744.7 | 314.2 | 42.2% |
+| Đường cấp 1 | 944.8 | 437.1 | 46.3% |
+| Đường cấp 2 | 1021.2 | 377.7 | 37.0% |
+| Đường cấp 3 | 1899.9 | 530.6 | 27.9% |
+| Đường nhỏ | 1004.0 | 34.9 | 3.5% |
+| Đường khu dân cư | 17831.9 | 590.6 | 3.3% |
 | Ngõ, phố ưu tiên đi bộ | 21.0 | 0.4 | 1.9% |
 
 Lý do chưa định vị được: địa chỉ không đủ để định vị: 61; không thấy tên đường trên bản đồ: 107; hai đường không cắt nhau trên bản đồ: 26; hai đường cắt nhau ở nhiều nơi, không biết chỗ nào: 6; ghi theo cây số, chưa định vị được: 83
@@ -56,7 +56,7 @@ Tuyến có camera (nhắc theo tuyến; 27 dòng không rõ tuyến):
 | Đường cấp 2 | 1282.3 | 59.4 | 4.6% |
 | Đường cấp 3 | 2023.2 | 15.3 | 0.8% |
 | Đường nhỏ | 4080.3 | 6.4 | 0.2% |
-| Đường khu dân cư | 10843.7 | 0.0 | 0.0% |
+| Đường khu dân cư | 10842.7 | 0.0 | 0.0% |
 | Ngõ, phố ưu tiên đi bộ | 0.0 | 0.0 |  |
 
 Lý do chưa định vị được: ghi theo cây số, chưa định vị được: 78; địa chỉ không đủ để định vị: 23; không thấy tên đường trên bản đồ: 1
