@@ -1,6 +1,6 @@
 {
- "cap_nhat_luc": "2026-12-29T04:10+07:00",
- "du_lieu_osm_ngay": "2026-12-27T21:21:36Z",
+ "cap_nhat_luc": "2026-12-30T04:17+07:00",
+ "du_lieu_osm_ngay": "2026-12-28T21:21:02Z",
  "khu_vuc": [
   {
    "ma": "ha-noi",
@@ -1670,36 +1670,36 @@
      {
       "loai": "primary",
       "ten": "Đường cấp 1",
-      "km": 944.8,
+      "km": 945.8,
       "km_co_gioi_han": 437.1,
-      "phan_tram": 46.3
+      "phan_tram": 46.2
      },
      {
       "loai": "secondary",
       "ten": "Đường cấp 2",
-      "km": 1021.2,
-      "km_co_gioi_han": 377.7,
-      "phan_tram": 37.0
+      "km": 1022.6,
+      "km_co_gioi_han": 379.1,
+      "phan_tram": 37.1
      },
      {
       "loai": "tertiary",
       "ten": "Đường cấp 3",
-      "km": 1899.9,
-      "km_co_gioi_han": 530.6,
+      "km": 1899.8,
+      "km_co_gioi_han": 530.5,
       "phan_tram": 27.9
      },
      {
       "loai": "unclassified",
       "ten": "Đường nhỏ",
-      "km": 1004.0,
-      "km_co_gioi_han": 34.9,
-      "phan_tram": 3.5
+      "km": 1011.6,
+      "km_co_gioi_han": 42.0,
+      "phan_tram": 4.1
      },
      {
       "loai": "residential",
       "ten": "Đường khu dân cư",
-      "km": 17831.9,
-      "km_co_gioi_han": 590.6,
+      "km": 17824.4,
+      "km_co_gioi_han": 583.7,
       "phan_tram": 3.3
      },
      {
@@ -1747,7 +1747,7 @@
      "bo_osm": 0,
      "tu_kiem_tra": "34/40"
     },
-    "kich_thuoc": 312695
+    "kich_thuoc": 312635
    },
    "tram_duong": {
     "so_truong": 1701,
@@ -1765,14 +1765,14 @@
      "xang PVOIL": 17,
      "xang (chưa rõ hãng)": 142
     },
-    "so_doan": 8012,
+    "so_doan": 8018,
     "doan": {
      "cam_o_to (theo giờ)": 56,
-     "cam_o_to": 7919,
+     "cam_o_to": 7925,
      "cam_vuot": 37
     },
     "kich_thuoc_tram": 286991,
-    "kich_thuoc_doan": 1171356
+    "kich_thuoc_doan": 1172283
    }
   },
   {
@@ -5079,7 +5079,7 @@
      {
       "loai": "residential",
       "ten": "Đường khu dân cư",
-      "km": 18671.7,
+      "km": 18671.6,
       "km_co_gioi_han": 3.9,
       "phan_tram": 0.0
      },
